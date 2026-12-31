@@ -53,5 +53,10 @@
     "id": "R-011",
     "task": "Give first-time readers a short standalone offline guide and synthetic public notes to try leaving with a verifiable copy.",
     "accept": "Use all three existing CLIs without modifying or duplicating them. Run the guide end to end in a disposable checkout. Review and refuse with no final file, retain an independent inventory, then approve a copy. In a separate workspace without the provider, verify intact notes (exit 0), detect omitted dissent (exit 1) and edit a local copy while preserving the original. Distinguish comparison from history and permission to edit. State up front the public draft status, Python and filesystem requirements, steps needing no membership, account or network, trust limits and untested mobile use. Synthetic data only."
+  },
+  {
+    "id": "R-012",
+    "task": "Let readers keep using the offline notes tools after losing the original checkout.",
+    "accept": "Provide a small local bundling script or procedure. Copy only the three notes CLIs, their three guides, examples/notes README and fictional sample, and LICENSE by explicit allowlist into a new directory. Refuse existing destinations and commit no duplicate sources. Verify exact contents, working guide and license links, and absence of Git data, queues, logs and private files. With the disposable source checkout unavailable, use only bundled tools to verify intact notes (exit 0) and detect omitted dissent (exit 1). Document limits on authenticity and sensitive content review. Synthetic data only, no network, services or external distribution."
   }
 ]
