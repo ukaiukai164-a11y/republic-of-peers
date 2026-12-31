@@ -29,3 +29,4 @@
 {"at":"2026-12-31T19:12:21+00:00","id":"R-015","event":"claim","run":"8698c249ee319157","note":"started"}
 {"at":"2026-12-31T19:14:21+00:00","id":"R-015","event":"done","run":"8698c249ee319157","note":"decisions/R-015.md records only the pinned R-014 procedure. Commit and digest checked. Effective on verified remote publication. No PR or merge."}
 {"at":"2026-12-31T19:16:43+00:00","id":"R-016","event":"claim","run":"9931af88893431c1","note":"started"}
+{"at":"2026-12-31T19:18:43+00:00","id":"R-016","event":"done","run":"9931af88893431c1","note":"Candidate rop/governance-bootstrap ec66ae9083303ac174302a2856f5b93b838c99dc from main 1d4eef1242b276f8185dfe7bc6c75be529954d7d. Only AGENTS.md and OPERATIONS.md. 18 tests passed. Separate review required. Protection queries returned 403, merge email privacy unverified. No PR or merge."}
