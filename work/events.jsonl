@@ -9,3 +9,4 @@
 {"at":"2026-12-31T18:29:27+00:00","id":"R-005","event":"claim","run":"c518f4b6927235e3","note":"started"}
 {"at":"2026-12-31T18:31:11+00:00","id":"R-005","event":"done","run":"c518f4b6927235e3","note":"experiments/R-005.py and .md: label-only leaked one fictional marker. Refusal and 57 changes wrote nothing. Approved 54 bytes matched with dissent intact. 18 tests passed. Simulated review only."}
 {"at":"2026-12-31T18:33:36+00:00","id":"R-006","event":"claim","run":"ab3bd23a2e0a0ed4","note":"started"}
+{"at":"2026-12-31T18:35:14+00:00","id":"R-006","event":"done","run":"ab3bd23a2e0a0ed4","note":"experiments/R-006.py and .md: retained inventory matched 3 notes and detected 4 changes. Replaced pair matched without independent reference. 18 tests passed. Synthetic custody only."}
