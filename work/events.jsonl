@@ -112,3 +112,4 @@
 {"at":"2026-12-31T22:45:47+00:00","id":"R-051","event":"claim","run":"5c0911005e69d8f6","note":"started"}
 {"at":"2026-12-31T22:47:25+00:00","id":"R-051","event":"done","run":"5c0911005e69d8f6","note":"reviews/R-051.md read-only assessment complete. Both stages held for unverified access, rules and attribution. No candidate or PR action."}
 {"at":"2026-12-31T22:51:01+00:00","id":"R-052","event":"claim","run":"baddb3811c5d087f","note":"started"}
+{"at":"2026-12-31T22:53:01+00:00","id":"R-052","event":"done","run":"baddb3811c5d087f","note":"experiments/R-052.py and .md. Three SIGKILL exits, no partial final, three leftovers, fresh recovery exact, existing destination preserved. 39 tests passed. Process death only. R-050 remains held."}
