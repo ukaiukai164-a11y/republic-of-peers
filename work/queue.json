@@ -208,5 +208,10 @@
     "id": "R-042",
     "task": "Model read-only recovery after losing the response to a single normal merge request.",
     "accept": "Use a plain offline script and a comparison table of at least eight synthetic PR, ref and commit metadata cases. Record one attempt and zero resends in every case. Require closed and merged, exact ordered base/head parents, expected tree and main at the merge SHA for success. Hold on rejection with unchanged main (attempt exhausted) or missing response with open unmerged PR and unchanged main (no proof of non-execution or permission to retry). Stop on wrong parents or tree, advanced main, incomplete evidence, stop signal or unsafe or unknown privacy classification. Identify further read-only evidence needed. Assert zero duplicates and false successes. Describe rollback prerequisites only (new decision, new PR, verified scope). No rollback, real GitHub, API, push, actual consent, people, private data or credentials in the model. State retirement conditions and limits including unverified real write permission and signature verification. Run all 38 existing tests."
+  },
+  {
+    "id": "R-043",
+    "task": "Rehearse a first-parent merge revert and a conflicting rollback in disposable offline Git.",
+    "accept": "Create a fresh isolated local repository with fictional documents and a decision record. Make a normal merge changing one hunk in each of two documents, then change an unrelated path. On a new local branch revert the merge relative to parent one. Verify only the two intended hunks reverse, preserving later unrelated work, history and the decision record. In a separate case edit the same hunk after the merge, then verify the revert stops on conflict without automatic resolution, leaving the original branch and its contents unchanged. Publish a reproducible synthetic script and report with observations and limits. Run all 38 existing tests. A real rollback requires a new exact PR, verified scope and a fresh decision by both roles. No real repository refs or files in the experiment, network, credentials, external services, force operations, real PR or merge on main or rop/work."
   }
 ]
