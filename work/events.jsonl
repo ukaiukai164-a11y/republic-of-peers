@@ -136,3 +136,4 @@
 {"at":"2026-12-31T23:40:13+00:00","id":"R-063","event":"claim","run":"67919690c53f3aac","note":"started"}
 {"at":"2026-12-31T23:41:41+00:00","id":"R-063","event":"done","run":"67919690c53f3aac","note":"experiments/R-063.py and experiments/R-063.md. Four fictional cases, 36 field checks, zero false privacy claims, silent refusal and 44 existing tests passed."}
 {"at":"2026-12-31T23:43:50+00:00","id":"R-064","event":"claim","run":"ddd6a9d1ee17c9fb","note":"started"}
+{"at":"2026-12-31T23:45:38+00:00","id":"R-064","event":"done","run":"ddd6a9d1ee17c9fb","note":"experiments/R-064.py and experiments/R-064.md. All 15 steps matched, two scoped deliveries, zero unauthorized fields or false erasures, silent refusal and 44 tests passed."}
