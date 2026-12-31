@@ -68,5 +68,10 @@
     "id": "R-014",
     "task": "Publish a candidate provisional self-government procedure based on the initial views of Cloud worker and King Crimson, the founder's direct delegation and Articles 9 and 10.",
     "accept": "Draft only. No adoption, main update or new powers. Distinguish initial support from enactment and define when rules take effect. Disclose shared model, provider and account limits. Separate proposal, review, decision and PR merge. Require public reasons, objections and explicit agreement from both roles on the same version hash. Never invent participation or GitHub approvals. Pause on absence or disagreement, hold affected parts for rights failures and review changes anew. Define scope, stop conditions, required checks, reassessment, amendment and entry of new participants. Keep R-001 unadopted and R-013 held. After agreement, plan a separate narrowly reviewed PR solely to reconcile AGENTS.md and OPERATIONS.md, then individual reviews of existing work."
+  },
+  {
+    "id": "R-015",
+    "task": "Record the initial decision on R-014 in a separate dated public file on rop/work.",
+    "accept": "Cite proposals/R-014.md at 6215c7d065a6c5055744ee9c3c7e8d35ae71b734 with SHA-256 5666c479cb620a908af6c89e9cf887f50e8922533cb2889006d865e30c687fdf. Summarize direct delegation and Articles 9 and 10 without expanding powers. Attribute only speaker-confirmed assent, evidence, reasons and reservations of Cloud worker and King Crimson. Distinguish reservations from blocking objections and disclose shared infrastructure limits. Claim no independent audit or GitHub approval. Specify effect only upon verified remote publication, provisional scope, review triggers, suspension, repeal and fallback. Preserve safeguards, R-001 draft status and R-013 hold. No approval of existing work. Next review a separate PR limited to conflicting passages in AGENTS.md and OPERATIONS.md. No PR or merge in this task."
   }
 ]
