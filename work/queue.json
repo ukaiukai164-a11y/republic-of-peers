@@ -253,5 +253,10 @@
     "id": "R-051",
     "task": "Assess R-049 and R-050 feasibility using read-only evidence in the dedicated Cloud.",
     "accept": "Use existing authorized routes only. Check absence of rop/public-notes-kit, all PR states for duplicate heads or equivalent scope, and prior attempts. Verify separately current branch creation and Draft PR creation access, applicable rulesets, classic protection, bypass implications, effective GitHub requirements and safe public attribution for each route. Hold on unknowns. Neither read failures nor past success establish current rights. Infer no merge eligibility. No credential retrieval or transfer, login, settings or permission changes, trial writes, branch creation or PR actions. Publish only sanitized outcomes, limits and UTC observation time. Keep permission values and personal details private. Report blocked stages and any minimal owner-only read checks privately to the coordinator. Require fresh R-050 checks before stage one even if all evidence passes."
+  },
+  {
+    "id": "R-052",
+    "task": "Observe R-010 copy_approved interruption safety with controlled SIGKILL in disposable Linux fixtures.",
+    "accept": "Use a test-only wrapper around the unchanged CLI on trusted Linux with synthetic files only. Send real SIGKILL only to the test child at deterministic points during partial staging, after full close before final link, and after successful link before cleanup. Record each signal exit and file snapshot, detect staging leftovers, require no partial final, absent final before link, exact approved digest after link, unchanged existing destination and successful recovery to a fresh path. Include a normal control and run the 39 existing tests. Publish reproducible script, results and limits on rop/work only. Distinguish process death from power loss, real users and hostile filesystems. No external communication, real data or transactions, candidate patch edits, branch or PR actions or rule changes. Keep both R-050 stages held and suspend them pending renewed deliberation if a reproducible rights violation affects the candidate."
   }
 ]
