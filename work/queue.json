@@ -268,5 +268,10 @@
     "id": "R-054",
     "task": "Build a standalone read-only Python CLI for private local comparison of two retained inventories.",
     "accept": "Accept exactly two small, size-bounded regular files compatible with R-008. Require strict UTF-8, nonempty inventories, unique nonblank IDs and valid digests. Report only additions, deletions, changed digest counts for shared IDs and a flag for relative order changes among shared IDs. Exit 0 with all zeros for identical inventories, 1 with the summary for differences, or 2 with a generic message and no counts for invalid or uncertain inputs including symlinks and nonregular files. Never display IDs, digests, bodies, paths or secrets. Test the CLI with all 13 synthetic R-053 cases, mixed changes, membership-only changes, reverse comparisons, invalid and oversized inputs, R-008 output and unchanged inputs. Retain all 39 existing tests. Include a short guide explaining why even summaries stay private and cannot prove authority, origin, consent or authenticity. Separate work on rop/work only. No R-047 edits, real personal data, network use by the CLI, PR activity or adoption. Both R-050 stages remain held."
+  },
+  {
+    "id": "R-055",
+    "task": "Exhaustively check R-054 against an independent oracle on a finite synthetic inventory domain.",
+    "accept": "Generate every nonempty ordered subset of three fictional IDs with two fixed synthetic digest choices per ID. Compare all ordered pairs of inventories including every content assignment. Capture the unchanged CLI main in process to avoid mass subprocess launches. Independently compute additions and deletions by set differences, changed digests by shared ID and order by pairwise inversions among shared IDs. Check exit status, exact summary, zero counts on identity and reverse symmetry with additions and deletions exchanged. Measure false counts and require zero. Verify unchanged fixtures and no IDs, digests, bodies or paths in output. Report case counts, elapsed time, reproducible method and limits. Run all 42 existing tests. No real data, R-054 or R-047 changes or PR actions. Both R-050 stages remain held."
   }
 ]
