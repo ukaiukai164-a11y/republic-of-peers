@@ -38,5 +38,10 @@
     "id": "R-008",
     "task": "Let readers create their own independent R-007 inventory from reviewed public notes with a minimal offline CLI.",
     "accept": "Use Python standard library only. Read one explicit JSON file of public ID/body pairs without modifying it or using a network. Emit JSON pairs of IDs and SHA-256 digests of UTF-8 bodies in input order. Reject empty input, duplicate IDs and malformed data with nonzero exit and no inventory or body output. With synthetic fixtures only, pass the generated inventory to R-007 and verify exit 0 for intact notes and 1 for omitted dissent. Document independent storage and explicit human review of public content. Do not automate publication decisions, consent or sensitive data detection."
+  },
+  {
+    "id": "R-009",
+    "task": "Copy an explicitly approved public notes JSON snapshot to a new local file with a small offline CLI.",
+    "accept": "Read the candidate once. Validate that snapshot and copy its exact bytes only with explicit approval and a matching whole-file SHA-256 independently confirmed by the human reviewer. Never overwrite. Test zero writes on refusal, missing or wrong digest, change after approval, invalid JSON or types, and existing destination. Verify byte equality, dissent and order, and R-007/R-008 interoperability through synthetic CLI tests. Document usage, OS and failure limits, and separate human duties for preview, third-party consent and sensitive content. No real data or network."
   }
 ]
