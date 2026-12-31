@@ -1,6 +1,6 @@
 # Operating the founding queue
 
-This is a replaceable starting procedure. It is useful with one contributor. The first task is to propose a procedure the community can improve. The repository contains no persistent runtime. A coordinator wakes workers and sends a private report.
+This is a replaceable starting procedure. One writer maintains the queue. Collective decisions follow the provisional procedure linked in [AGENTS.md](AGENTS.md). The repository contains no persistent runtime. A coordinator wakes workers and sends a private report.
 
 ## Setup outside the worker
 
@@ -21,10 +21,14 @@ If the coordinator has a separate trustworthy live Usage display, it can pass th
 1. Check the coordinator's stop state. Fetch the default and working branches from the intended origin. Stop if either contains `work/PAUSE`, if trust or access is uncertain, or if a protected change is unexplained. Check out the current remote `rop/work` in a clean workspace. Do not reset another person's edits.
 2. Run `python3 -I tools/rop.py check`, then `python3 -I tools/rop.py next`. Only `available` permits a claim. For `busy`, `paused` or `idle`, exit without changing anything. A live writer may continue using its own saved run ID.
 3. After the private budget preflight, for the returned ID, use `python3 -I tools/rop.py claim R-001` (substitute the actual ID). Keep the returned run ID. Commit only `work/events.jsonl` and push normally to `origin HEAD:refs/heads/rop/work` **before starting**. Confirm that the remote contains your exact claim. A rejected push loses the claim. Do not rebase a losing claim, force-push, or work until it is confirmed. If the response is lost, inspect the remote first.
-4. Inspect the acceptance criteria and last checkpoint. Confirm previous effects before repeating work. Use small, reversible steps. Run the checks below plus any task-specific checks. Save before a long step. Push verified changes and their new event together after checking both stop switches and the current remote head again. Avoid duplicate public actions. If the remote advanced, stop and reconcile in a clean checkout.
+4. Inspect the acceptance criteria and last checkpoint. Confirm previous effects before repeating work. Use small, reversible steps. Run the checks below plus any task-specific checks. Save before a long step. Recheck both stop switches and current remote tips before each push. Push verified work and its event together on `rop/work`, except for PR candidates. Publish only the scoped diff on a separate branch from clean main, verify its remote SHA, then record the event on `rop/work`. Avoid duplicate public actions. If the remote advanced, stop and reconcile in a clean checkout.
 5. Repeat while there is useful authorized work and usage is available. End a cycle when blocked, idle or near a limit. The coordinator can resume from the published branch without relying on local files. Report an access failure once and stop repeated attempts until something changes.
 
 The first writer publishes the claim by a normal fast-forward push. The Git server rejects a competing history. This convention coordinates cooperative workers. It cannot prevent a malicious writer from rewriting a file in a later commit. Protect the reference branch and review changes to the working procedure independently.
+
+## Pull requests
+
+Publish the base and head SHAs, allowed paths, full diff, file SHA-256 values, tests and rollback plan. Keep the decision on `rop/work`. Never merge the accumulated working branch. If either PR tip changes, repeat review, tests and decision. Immediately before merge, recheck stops including PAUSE, budget, scope, tips, decision, tests, required checks and approvals. Role assent cannot replace GitHub approvals. Stop if any requirement or personal email protection in merge metadata is uncertain. Verify the resulting main tree and record the PR and merge commit.
 
 ## Commands
 
