@@ -163,5 +163,10 @@
     "id": "R-033",
     "task": "Model stale reservations and duplicate notices after R-032 with finite serial permutations of fictional integer events.",
     "accept": "Use synthetic data only and cap 5. Enumerate finite event orders for two cards sharing an old balance snapshot, duplicate commits, replay and pre-cancellation tokens. Measure unsafe controls against a model that rechecks current balance and updates it at commit, rejects duplicate cards and old cancellation epochs. Require zero guarded overrun, zero new accepts or charges for refused or cancelled offers after refusal or cancellation, and no refund of prior spend. Publish reproducible counts and retirement criteria. Keep all 38 existing tests passing. No real threads, parallelism, allocation, identifiers, cryptography, resources or costs. Make no claims about real latency, power or distributed consensus."
+  },
+  {
+    "id": "R-034",
+    "task": "Test restart and renewed consent in the R-033 paper model with finite serial integer events.",
+    "accept": "Use only fixed synthetic in-memory snapshots. Show old offers, duplicates and replays accepted and charged by a volatile reset that forgets cap, spend, refusals and epoch. Compare a default-off restart preserving cap, spend and epoch from a valid checkpoint. Require fresh explicit opt-in for a new epoch, accept only valid new cards, reject old cards after cancellation or restart even after renewal, and show zero overrun and no refund. Missing or malformed checkpoints must block acceptance and charges. Treat public access and zero debt as assumptions. Publish reproducible fixture counts, measured table, limits and retirement criteria. Preserve all 38 existing tests. No real file recovery, devices, work, resources, parallelism, network, identifiers, cryptography, power or costs. Close the paper evaluation and compare alternative goals without real-world trials."
   }
 ]
