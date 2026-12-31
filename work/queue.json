@@ -228,5 +228,10 @@
     "id": "R-046",
     "task": "Observe R-045 offline behavior with a missing promised blob in a disposable synthetic partial Git repository.",
     "accept": "Build a runnable local promisor fixture in a temporary directory. Use only a harmless local mock helper with a calibrated invocation counter. Require CLI exit 0 with all objects present. With a required promised blob missing, require nonzero exit, no source disclosure and zero retrieval attempts. Check the counter and compare full fixture file snapshots before and after each run. Record observations, limits and results of all 39 existing tests. Hold if Git lacks required features or evidence is inconclusive. If behavior fails, document the failure and a narrowly scoped proposed fix without claiming success. No network, real remote access, external services, real repository configuration or ref changes in the experiment, protected changes or rule changes."
+  },
+  {
+    "id": "R-047",
+    "task": "Reconstruct and review a narrowly scoped candidate for the current public notes kit on clean main in a disposable local checkout.",
+    "accept": "Use the individual R-021 and R-024 evaluations and R-025 through R-030 verification evidence. Start from main 7e73343b4c787e25de9b1f102dcf4c810483cf50. Use current kit sources only, never the old R-009 copy implementation. Justify each included path with exact source commit and SHA-256 of its bytes. Record the complete reproducible diff and its SHA-256. Exclude protected documents, ledger, unrelated experiments and R-044 through R-046 from the diff. Run existing main and candidate-specific tests, including synthetic nine-file handoff, refusal and tamper detection. Document rollback and limits in a public nonbinding candidate review on rop/work. No human or real personal data testing, real-world release assurance, actual candidate branch, PR, merge or rule adoption. Require separate deliberation and decision before proceeding. Split into bounded steps if needed."
   }
 ]
