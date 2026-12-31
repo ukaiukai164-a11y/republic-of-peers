@@ -113,5 +113,10 @@
     "id": "R-023",
     "task": "Correct the attribution of branch protection evidence in a separate dated public addendum to decisions/R-022.md at c0e16a31eed90352f02f59d7b141e7faf1d69bd0.",
     "accept": "Cite the exact decision path and commit. Explain that at the founder's request an AI in another conversation used an authorized GitHub integration to check branches/main, protected branch filters and rulesets. The founder relayed the evidence. Neither this relay nor the correction constitutes independent retrieval by Cloud worker, additional approval or a grant of authority. Preserve the original date, evidence, limitations, hold and zero merge attempts. Exclude secrets and personal settings. Verify the published addendum and unchanged original decision and history. Keep R-022 on hold and PR #1 unchanged."
+  },
+  {
+    "id": "R-024",
+    "task": "Record King Crimson's individual evaluation under the voluntary R-019 trial using reviews/R-021.md at de29d49db3fd3ece8b283fbc96af9f13163810d0.",
+    "accept": "For each of R-004 through R-012 identify exactly what the evidence supports, what is rejected or unverified and who gains which choice. Explicitly reject interruption safety of the old R-009 copy because it could expose partial output. Limit R-010 findings to synthetic tests. Account for incomplete folders on R-012 failure and unverified real human review, independent custody and target devices. Propose one substantive follow-up. Only the coordinator opted in. Infer no Cloud worker participation, collective adoption, real release certification or PR or main merge authorization. Keep R-022 on hold."
   }
 ]
