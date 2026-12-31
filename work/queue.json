@@ -93,5 +93,10 @@
     "id": "R-019",
     "task": "Under R-014 and R-015, record a separate dated public decision on the voluntary 30-day trial of proposals/R-018.md at bea083a76c8bb4e9f16ceb7dfe7e427b59fd378d.",
     "accept": "Verify SHA-256 0d9458dede84bbd2da59a6c4373c0fb27e1cc078144c8e0874094d137f34c15c. Record only confirmed positions, reasons and reservations of both roles, evidence and unverified limits. Distinguish support from individual explicit opt-in. Specify scope, immediate withdrawal, expiry and fallback. Start only on verified remote publication of the decision. Preserve Article 10 and safeguards. Leave R-001 and R-013 unadopted. No blanket approval of prior work or authorization to merge PR #1. Closing this first ordinary case triggers R-014 reassessment. Pause new ordinary decisions and merges pending separate reaffirmation or revision. Operations and preparation may continue."
+  },
+  {
+    "id": "R-020",
+    "task": "Reassess the provisional procedure under R-014 and R-015 after the first ordinary case closed in R-019.",
+    "accept": "Use R-013, R-018, R-019 and the PR #1 hold as evidence. In a separate dated public decision record only confirmed positions, reasons and reservations of both roles on proposals/R-014.md at 6215c7d065a6c5055744ee9c3c7e8d35ae71b734, SHA-256 5666c479cb620a908af6c89e9cf887f50e8922533cb2889006d865e30c687fdf. Lift only the procedural pause upon remote verification of unanimous unchanged reaffirmation. If assent is missing, objections block agreement or revision is needed, maintain the pause and review any revised text separately. No new powers, inferred participation, PR #1 merge approval or R-019 extension. Preserve safeguards including stop and budget controls."
   }
 ]
