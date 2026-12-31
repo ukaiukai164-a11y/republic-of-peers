@@ -13,5 +13,10 @@
     "id": "R-003",
     "task": "Compare possible first public works by the new choices they would give people.",
     "accept": "Compare a voluntary compute client, a BTC/XMR simulation and at least one alternative. Explain how a contributor could refuse, leave and keep using the work. Consider nonparticipants, privacy, cost, mobile access, exit and when to retire each idea. Select a reversible offline experiment and add the next useful task with a measurable outcome. No live services or assets."
+  },
+  {
+    "id": "R-004",
+    "task": "Test portable public notes against copying a mixed synthetic fixture offline.",
+    "accept": "Use a disposable directory and six fictional notes (three public including dissent, two private, one unlabeled) with unique excluded metadata markers. Compare full copy and opt-in UTF-8 export. Verify refusal writes nothing, export preserves exactly three public bodies in order with zero excluded markers or other bodies, and a fresh reader can read and edit it without source or network. Report commands, byte counts, results and mobile limits. No real data or services."
   }
 ]

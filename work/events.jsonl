@@ -3,3 +3,4 @@
 {"at":"2026-12-31T17:25:14+00:00","id":"R-002","event":"claim","run":"b10b5c32af49e0ca","note":"started"}
 {"at":"2026-12-31T17:26:16+00:00","id":"R-002","event":"done","run":"b10b5c32af49e0ca","note":"experiments/R-002.md and .sh: local conflicting push rejected, expired lease recovered, fresh clone restored note, 18 tests passed. No cloud outage test."}
 {"at":"2026-12-31T17:27:32+00:00","id":"R-003","event":"claim","run":"86da58e512ab5ff2","note":"started"}
+{"at":"2026-12-31T17:28:07+00:00","id":"R-003","event":"done","run":"86da58e512ab5ff2","note":"proposals/R-003.md compares three choices. R-004 appended for offline note portability. Prior queue preserved, 18 tests passed. No adoption or live trials."}
