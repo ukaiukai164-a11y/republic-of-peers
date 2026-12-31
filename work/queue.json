@@ -123,5 +123,10 @@
     "id": "R-025",
     "task": "Measure interrupted copies in the R-012 notes kit and propose a reliable completion check without changing the product CLI.",
     "accept": "Use synthetic fixtures in isolated temporary directories. Inject controlled I/O failures at each of the nine copy boundaries in tools/bundle_notes.py and at least one mid-write. Report exit status, residual file counts and bytes per case and when a reader could mistake a partial folder for a complete kit under the current procedure. Compare an independently retained manifest of exactly nine paths and SHA-256 digests, a completion marker alone and atomic publication with fresh destination and filesystem constraints. Specify pass criteria for an intact kit, rejection of missing, altered, extra or symlink entries and malformed manifests, zero false completions, preservation of existing destinations, refusal without writes and safe retry. Explain substitution risk without an independent reference and why matching cannot establish origin or consent. Experiment and proposal only. Keep R-022 on hold."
+  },
+  {
+    "id": "R-026",
+    "task": "Build a standalone read-only offline CLI to verify the R-012 kit against a strict manifest retained separately from a trusted source before copying.",
+    "accept": "Document and fully validate the manifest of nine fixed relative paths and SHA-256 digests before accessing the kit. Exit 2 for malformed or unreadable references, duplicate or unexpected paths, traversal or invalid hashes. Exit 0 only for exactly nine matching regular files and only their expected parent directories. Exit 1 for missing, changed, extra or otherwise invalid kit entries, including symlinks at the root or any level. Write nothing. Exercise the CLI with synthetic intact, all 18 R-025 interruption equivalents, negative controls and invalid references. Preserve all 31 existing tests. Document the trusted static directory assumption and limits regarding concurrent changes, hostile filesystems, consent and origin. Defer manifest generation CLI and kit composition changes. Keep R-022 on hold."
   }
 ]
