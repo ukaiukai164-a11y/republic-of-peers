@@ -173,5 +173,10 @@
     "id": "R-035",
     "task": "Compare disclosure in fictional itemized receipts and group totals using the R-003 visibility exercise.",
     "accept": "Use one small nameless offline fixture with integer amounts and synthetic consent flags. Filter out nonparticipants before either output. Compare public category, time bucket and amount rows with only count and sum per category. Count exposed fields and unique combinations, show how a singleton group reveals its exact amount, and verify refused records contribute nothing and all-refused input publishes nothing. Explain utility and limits. Provide a reproducible script, narrow phone-readable table, observations separate from assumptions and retirement criteria. Keep all 38 existing tests passing. No real people, lookups, tracking, addresses, blockchain data, payments, networks or assets. Make no anonymity or BTC/XMR safety claims."
+  },
+  {
+    "id": "R-036",
+    "task": "Test what overlapping fictional aggregate releases disclose despite suppressing groups smaller than two after R-035.",
+    "accept": "Use tiny synthetic receipts offline. Filter refusals before every release and verify zero output bytes if all refuse. Measure two negative controls: recover the one added amount by subtracting two group totals with counts >= 2 and otherwise unchanged rows, and recover a suppressed singleton from a grand total and its published complement. Compare a single fixed snapshot withholding risky updates and complementary releases. Report rows, cells and totals still available, assumptions, limits, irreversibility of earlier disclosures and retirement criteria in a narrow phone-readable table and short reproducible script. Preserve 38 existing tests. No real people, financial data, external information, tracking, addresses, network or assets. No anonymity guarantee from thresholds."
   }
 ]
