@@ -258,5 +258,10 @@
     "id": "R-052",
     "task": "Observe R-010 copy_approved interruption safety with controlled SIGKILL in disposable Linux fixtures.",
     "accept": "Use a test-only wrapper around the unchanged CLI on trusted Linux with synthetic files only. Send real SIGKILL only to the test child at deterministic points during partial staging, after full close before final link, and after successful link before cleanup. Record each signal exit and file snapshot, detect staging leftovers, require no partial final, absent final before link, exact approved digest after link, unchanged existing destination and successful recovery to a fresh path. Include a normal control and run the 39 existing tests. Publish reproducible script, results and limits on rop/work only. Distinguish process death from power loss, real users and hostile filesystems. No external communication, real data or transactions, candidate patch edits, branch or PR actions or rule changes. Keep both R-050 stages held and suspend them pending renewed deliberation if a reproducible rights violation affects the candidate."
+  },
+  {
+    "id": "R-053",
+    "task": "Compare independently retained and new synthetic inventories offline without coordinator assistance.",
+    "accept": "Contrast R-007/R-008 match, mismatch and invalid outcomes with a read-only synthetic model that counts additions, deletions and same-ID body digest changes and detects relative order changes among common IDs. Output no IDs, digests or bodies. Require zero changes for identical inputs and no false reordering from insertions or deletions alone. Cover mixed changes and explicitly decline comparison for empty, duplicate, malformed hash or ambiguous inputs. Record expected and observed outcomes per case, false counts, unchanged inputs and 39 existing tests. Keep summaries local because even aggregates can leak. Publish only a reproducible synthetic script and report. The model cannot prove origin, legitimacy, deliberation or consent. No production CLI adoption, R-047 candidate edits, real data or PR actions. Both R-050 stages remain held."
   }
 ]
