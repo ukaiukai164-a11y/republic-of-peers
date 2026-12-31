@@ -188,5 +188,10 @@
     "id": "R-038",
     "task": "Compare overwriting a fictional public note with appending a separate correction linked to its target version, inspired by R-023.",
     "accept": "Use only synthetic public-safe text with a factual error and dissent, no personal identifiers. Verify an offline reader can distinguish the current correction from the superseded text and find the original, objection, reason and exact target version. Preserve original and dissent bytes. A refused edit writes nothing. Hold as unresolved on missing or wrong targets and duplicate or conflicting corrections, with concrete counterexamples. Provide a reproducible script and comparison table. Preserve 38 existing tests. Never recommend retaining secrets or personal information in public history. Stop affected work and handle real disclosures or sensitive corrections privately. Real consent, distribution and anonymity remain unverified."
+  },
+  {
+    "id": "R-039",
+    "task": "Resolve two conflicting corrections to one fictional public-safe note offline without relying on arrival order.",
+    "accept": "Show both first-wins and last-wins change when arrival order reverses. Require a separate synthetic resolution binding exact hashes of the original and both corrections, selected version, reason and matching simulated role approvals. Verify the same current version in both orders and preserve original, both corrections, objection and dissenting vote rationale. Hold on absent decision, disagreement, changed targets, missing or unknown references, duplicate or conflicting resolutions. Refusal writes zero bytes. Provide a reproducible small script, comparison table and limits. Matching hashes establish neither truth nor authenticity. Preserve 38 existing tests. No real AI approval, vote, legal change, publication, external activity or personal data. Never retain secrets or personal information in public history. Stop affected work and handle actual exposures privately."
   }
 ]
