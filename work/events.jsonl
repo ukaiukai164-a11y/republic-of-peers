@@ -90,3 +90,4 @@
 {"at":"2026-12-31T21:58:01+00:00","id":"R-040","event":"claim","run":"b21f985d27817a7d","note":"started"}
 {"at":"2026-12-31T21:59:45+00:00","id":"R-040","event":"done","run":"b21f985d27817a7d","note":"reviews/R-040.md: pinned R-031 through R-039 reproduced, 9 successful scripts, 38 tests passed, no discrepancies observed."}
 {"at":"2026-12-31T22:02:01+00:00","id":"R-041","event":"claim","run":"5e5c99f7558adff8","note":"started"}
+{"at":"2026-12-31T22:04:26+00:00","id":"R-041","event":"done","run":"5e5c99f7558adff8","note":"examples/corrections: shuffled facts, key, both UNRESOLVED cases, UTF-8 offline files and license checked; 38 tests passed. Human comprehension and mobile usability unverified."}
