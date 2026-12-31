@@ -223,5 +223,10 @@
     "id": "R-045",
     "task": "Let readers independently verify the 12 pinned R-044 sources offline from an existing local Git object database.",
     "accept": "Provide a small standalone read-only CLI and an explicit separately trusted manifest listing each full commit SHA, repository-relative path and SHA-256 of raw blob contents. Use only the Python standard library and installed Git, reusing existing tools where practical. Require no coordinator, network, hooks, fetch, checkout or configuration changes. Verify all 12 R-044 pins through the CLI. Use synthetic fixtures to reject missing commits or paths, digest mismatches, abbreviated or invalid refs, duplicates and path traversal. Return nonzero for any unverified case without disclosing bodies or secrets. Verify source and working tree unchanged and run all 38 existing tests. Explain that matching bytes cannot establish manifest trust, historical authenticity, adoption or approval. No personal data, real PR actions or rule adoption."
+  },
+  {
+    "id": "R-046",
+    "task": "Observe R-045 offline behavior with a missing promised blob in a disposable synthetic partial Git repository.",
+    "accept": "Build a runnable local promisor fixture in a temporary directory. Use only a harmless local mock helper with a calibrated invocation counter. Require CLI exit 0 with all objects present. With a required promised blob missing, require nonzero exit, no source disclosure and zero retrieval attempts. Check the counter and compare full fixture file snapshots before and after each run. Record observations, limits and results of all 39 existing tests. Hold if Git lacks required features or evidence is inconclusive. If behavior fails, document the failure and a narrowly scoped proposed fix without claiming success. No network, real remote access, external services, real repository configuration or ref changes in the experiment, protected changes or rule changes."
   }
 ]
