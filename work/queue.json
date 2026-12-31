@@ -273,5 +273,10 @@
     "id": "R-055",
     "task": "Exhaustively check R-054 against an independent oracle on a finite synthetic inventory domain.",
     "accept": "Generate every nonempty ordered subset of three fictional IDs with two fixed synthetic digest choices per ID. Compare all ordered pairs of inventories including every content assignment. Capture the unchanged CLI main in process to avoid mass subprocess launches. Independently compute additions and deletions by set differences, changed digests by shared ID and order by pairwise inversions among shared IDs. Check exit status, exact summary, zero counts on identity and reverse symmetry with additions and deletions exchanged. Measure false counts and require zero. Verify unchanged fixtures and no IDs, digests, bodies or paths in output. Report case counts, elapsed time, reproducible method and limits. Run all 42 existing tests. No real data, R-054 or R-047 changes or PR actions. Both R-050 stages remain held."
+  },
+  {
+    "id": "R-056",
+    "task": "Compare early budget checks with strict pre-dispatch checks in an offline synthetic event model.",
+    "accept": "Observe the unchanged tools/reserve.py decide function with synthetic ages 119, 120 and 121 seconds, future observations, multiple windows at and around the 15 percent boundary and unknown inputs. Document the inclusive harness boundary versus the strict operational deadline. Count false passes for early-only and dispatch-time checks against expected outcomes. Even after an early pass, forbid simulated dispatch at age 120 or older, on intervening stop or PAUSE, or when conditions become unknown. Preserve manual rechecks and never substitute synthetic data for live readings. Publish only a reproducible synthetic script and report with limits and any narrow suggested fix. Run all 42 existing tests. No real dispatch, network access in the experiment, secrets, CLI or protected file changes, rule changes or PR actions. Both R-050 stages remain held."
   }
 ]
