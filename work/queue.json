@@ -78,5 +78,10 @@
     "id": "R-016",
     "task": "Prepare a dedicated PR branch from clean main 1d4eef1242b276f8185dfe7bc6c75be529954d7d to reconcile only passages in AGENTS.md and OPERATIONS.md conflicting with the founder's delegation.",
     "accept": "Pin links to R-014 and R-015. Require normal PRs, both roles' actual assent to exact versions, fresh review after changes, required checks and platform approvals. Preserve Article 10, permissions, protections, budget, PAUSE and all other safeguards. No direct main push. Exclude R-001, prior work, queue and events from the diff. Report full diff, base and head SHAs, file SHA-256 values, tests, rollback plan, PR creation route and ability to inspect actual checks and required approvals. Verify synthetic author and committer. Never expose personal email. Block any later merge if privacy of platform-generated metadata or other requirements cannot be verified. Require separate review of the exact candidate. No invented reviews, adoption or merge. Keep R-013 held."
+  },
+  {
+    "id": "R-017",
+    "task": "Open a draft PR for discussion only from rop/governance-bootstrap at ec66ae9083303ac174302a2856f5b93b838c99dc to main at 1d4eef1242b276f8185dfe7bc6c75be529954d7d.",
+    "accept": "Check for existing or duplicate PRs and changed tips or scope before creating via the normal GitHub route. Stop on drift and avoid duplicates. Include base/head, full diff for AGENTS.md and OPERATIONS.md only, file SHA-256 values, test results, rollback, pinned R-014 and R-015 links and deliberation status. Verify draft state and link the PR in the R-017 event. Report available review, merge state, checks and required approval evidence. Use read-only queries and official documentation as needed to assess merge email privacy. Disclose 403s and unknowns without private data. Preserve all safeguards. Keep actual role positions and reservations for separate public review. No invented approvals, settings or permission changes, ready transition or merge."
   }
 ]
