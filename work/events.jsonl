@@ -8,3 +8,4 @@
 {"at":"2026-12-31T17:30:18+00:00","id":"R-004","event":"done","run":"153521548286bc9f","note":"experiments/R-004.py and .md: synthetic full/export/edited 393/33/40 bytes, refusal zero writes, dissent kept, no excluded fields. 18 tests passed. Mobile untested."}
 {"at":"2026-12-31T18:29:27+00:00","id":"R-005","event":"claim","run":"c518f4b6927235e3","note":"started"}
 {"at":"2026-12-31T18:31:11+00:00","id":"R-005","event":"done","run":"c518f4b6927235e3","note":"experiments/R-005.py and .md: label-only leaked one fictional marker. Refusal and 57 changes wrote nothing. Approved 54 bytes matched with dissent intact. 18 tests passed. Simulated review only."}
+{"at":"2026-12-31T18:33:36+00:00","id":"R-006","event":"claim","run":"ab3bd23a2e0a0ed4","note":"started"}
