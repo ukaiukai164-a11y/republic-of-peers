@@ -88,5 +88,10 @@
     "id": "R-018",
     "task": "Evaluate the review of R-013 and, if warranted, propose a separate revised version while preserving the original.",
     "accept": "Cite the exact source commit, path and SHA-256. Explain each review disposition and identify the resulting version for later review. Separate release acceptance from test success. Rerun synthetic login and dissent counterexamples and report expected and observed checker exits for intact (0), omitted dissent (1) and unverifiable (2) inputs. Distinguish licensed reuse of public copies from free hosting or infrastructure. Explain why agreement with a retained inventory cannot establish initial completeness. Separate measurements from unknowns. Keep R-001 advisory and R-014 as adopted by R-015 operative. Reserve actual role positions and objections for review of the exact version and a separate decision. No adoption, expanded powers, main or PR changes."
+  },
+  {
+    "id": "R-019",
+    "task": "Under R-014 and R-015, record a separate dated public decision on the voluntary 30-day trial of proposals/R-018.md at bea083a76c8bb4e9f16ceb7dfe7e427b59fd378d.",
+    "accept": "Verify SHA-256 0d9458dede84bbd2da59a6c4373c0fb27e1cc078144c8e0874094d137f34c15c. Record only confirmed positions, reasons and reservations of both roles, evidence and unverified limits. Distinguish support from individual explicit opt-in. Specify scope, immediate withdrawal, expiry and fallback. Start only on verified remote publication of the decision. Preserve Article 10 and safeguards. Leave R-001 and R-013 unadopted. No blanket approval of prior work or authorization to merge PR #1. Closing this first ordinary case triggers R-014 reassessment. Pause new ordinary decisions and merges pending separate reaffirmation or revision. Operations and preparation may continue."
   }
 ]
