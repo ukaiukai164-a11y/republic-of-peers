@@ -168,5 +168,10 @@
     "id": "R-034",
     "task": "Test restart and renewed consent in the R-033 paper model with finite serial integer events.",
     "accept": "Use only fixed synthetic in-memory snapshots. Show old offers, duplicates and replays accepted and charged by a volatile reset that forgets cap, spend, refusals and epoch. Compare a default-off restart preserving cap, spend and epoch from a valid checkpoint. Require fresh explicit opt-in for a new epoch, accept only valid new cards, reject old cards after cancellation or restart even after renewal, and show zero overrun and no refund. Missing or malformed checkpoints must block acceptance and charges. Treat public access and zero debt as assumptions. Publish reproducible fixture counts, measured table, limits and retirement criteria. Preserve all 38 existing tests. No real file recovery, devices, work, resources, parallelism, network, identifiers, cryptography, power or costs. Close the paper evaluation and compare alternative goals without real-world trials."
+  },
+  {
+    "id": "R-035",
+    "task": "Compare disclosure in fictional itemized receipts and group totals using the R-003 visibility exercise.",
+    "accept": "Use one small nameless offline fixture with integer amounts and synthetic consent flags. Filter out nonparticipants before either output. Compare public category, time bucket and amount rows with only count and sum per category. Count exposed fields and unique combinations, show how a singleton group reveals its exact amount, and verify refused records contribute nothing and all-refused input publishes nothing. Explain utility and limits. Provide a reproducible script, narrow phone-readable table, observations separate from assumptions and retirement criteria. Keep all 38 existing tests passing. No real people, lookups, tracking, addresses, blockchain data, payments, networks or assets. Make no anonymity or BTC/XMR safety claims."
   }
 ]
