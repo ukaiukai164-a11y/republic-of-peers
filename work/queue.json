@@ -308,5 +308,10 @@
     "id": "R-062",
     "task": "Provide a small offline runner and guide for independent verification of the fixed public history in one local procedure.",
     "accept": "Use trusted local Git objects and code with explicit R-061, R-060 and R-059 pins. Compare founding and first ledger trees and bytes for absent log to exactly one initial claim, sole added path, correct parent, unchanged queue and protected pins. Reuse the R-059 auditor for 89 and 90 linear transitions and R-060 evidence checks for the separately approved synchronization. Report genesis and sync separately. Missing, altered or uncertain evidence must yield generic HOLD with no private output. Test at least three synthetic negatives with zero false passes and run all 43 existing tests. No replacement refs, lazy fetch, network, checkout, config edits or writes during verification. Document fixed snapshot limits, separate decisions for future transitions and no proof of authenticity, actual assent or authority. No harness, control or PR edits or operational integration. Split if needed and leave incomplete work open. Both R-050 stages remain held."
+  },
+  {
+    "id": "R-063",
+    "task": "Compare fictional ledger visibility for a public reader, counterparty and service operator in an offline teaching exercise.",
+    "accept": "Use invented labels, integers and explicit assumptions in 3 to 5 synthetic scenarios. Compare simple publication and selective withholding field by field. Show that withholding a public field does not erase counterparty knowledge. Record expected and observed visible and unknown counts per role, zero false privacy claims and refusal with nothing created and free exit. Provide a small reproducible pure toy script, readable Markdown tables, limits and MIT reuse terms. Run all 44 existing tests. No claims about current BTC or XMR protocols, anonymity or legal advice. No real wallets, addresses, people, transactions, fees, networks, services, individual tracking or evasion guidance. Results only on rop/work. No PR actions, adoption or existing artifact edits. Both R-050 stages remain held."
   }
 ]
