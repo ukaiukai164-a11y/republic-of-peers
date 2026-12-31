@@ -96,3 +96,4 @@
 {"at":"2026-12-31T22:10:57+00:00","id":"R-043","event":"claim","run":"56635d7c6f4aa0ce","note":"started"}
 {"at":"2026-12-31T22:12:44+00:00","id":"R-043","event":"done","run":"56635d7c6f4aa0ce","note":"experiments/R-043.py and .md: exact two-hunk inverse retained later work, decision and history. Same-line conflict stopped without commit. Original tips and files unchanged. 38 tests passed."}
 {"at":"2026-12-31T22:14:56+00:00","id":"R-044","event":"claim","run":"7571aa5b0ecb266e","note":"started"}
+{"at":"2026-12-31T22:18:09+00:00","id":"R-044","event":"done","run":"7571aa5b0ecb266e","note":"guides/R-044.md: checked 12 pinned sources and historical PR #1. Six synthetic holds, zero false approvals in manual walkthrough. 38 tests passed. Human comprehension and live use unverified."}
