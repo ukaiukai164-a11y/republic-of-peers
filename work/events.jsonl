@@ -138,3 +138,4 @@
 {"at":"2026-12-31T23:43:50+00:00","id":"R-064","event":"claim","run":"ddd6a9d1ee17c9fb","note":"started"}
 {"at":"2026-12-31T23:45:38+00:00","id":"R-064","event":"done","run":"ddd6a9d1ee17c9fb","note":"experiments/R-064.py and experiments/R-064.md. All 15 steps matched, two scoped deliveries, zero unauthorized fields or false erasures, silent refusal and 44 tests passed."}
 {"at":"2026-12-31T23:47:41+00:00","id":"R-065","event":"claim","run":"3381f9bbb2a01a1f","note":"started"}
+{"at":"2026-12-31T23:49:41+00:00","id":"R-065","event":"done","run":"3381f9bbb2a01a1f","note":"experiments/R-065.py and experiments/R-065.md. 17 requests, field-only control six extra deliveries, exact one-use zero false permits, prior copies retained, silent refusal and 44 tests passed."}
