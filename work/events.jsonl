@@ -89,3 +89,4 @@
 {"at":"2026-12-31T21:55:48+00:00","id":"R-039","event":"done","run":"f5c677554510691e","note":"experiments/R-039.md and R-039.py: same choice in both orders, 12 holds, zero refusal bytes, 38 tests passed."}
 {"at":"2026-12-31T21:58:01+00:00","id":"R-040","event":"claim","run":"b21f985d27817a7d","note":"started"}
 {"at":"2026-12-31T21:59:45+00:00","id":"R-040","event":"done","run":"b21f985d27817a7d","note":"reviews/R-040.md: pinned R-031 through R-039 reproduced, 9 successful scripts, 38 tests passed, no discrepancies observed."}
+{"at":"2026-12-31T22:02:01+00:00","id":"R-041","event":"claim","run":"5e5c99f7558adff8","note":"started"}
