@@ -143,5 +143,10 @@
     "id": "R-029",
     "task": "Build a standalone read-only CLI that generates an R-026 SHA-256 manifest from a trusted source for independent storage before copying the kit.",
     "accept": "Access only the nine fixed source paths and their required directories. Validate all nine regular files before emitting one complete deterministic manifest in the strict R-026 format. Reject missing, malformed, unreadable or nonregular inputs and symlinks at the root, intermediate directories or files with nonzero exit and empty stdout. Preserve source and existing contents. Use synthetic CLI tests to verify byte-identical output across two runs, no unrelated path access, unchanged inputs, failure cases and interoperability with R-026 (intact kit exits 0, all 18 interrupted copies rejected). Keep all 35 existing tests passing. Document independent custody of the reference, trusted static directories, TOCTOU limits and lack of proof of origin or consent. Leave kit composition unchanged."
+  },
+  {
+    "id": "R-030",
+    "task": "Demonstrate offline handoff of the nine-file notes kit to a new reader after loss of the source checkout.",
+    "accept": "Use synthetic data and separate disposable creator and recipient directories. Generate the R-029 reference before bundling with R-012. Retain the trusted R-026 standalone verifier, guide and reference separately. Remove the disposable source before recipient checks. Measure intact exit 0, missing, modified, extra and symlink cases 1, malformed reference 2. Show that replacing both kit and reference consistently can still match. Demonstrate refusal, recovery after failure, offline reading and editing of a copy, MIT notice retention and unchanged originals. Publish reproducible steps and observed results. Distinguish simulated people and custody from real devices, independent trust, human review and external distribution, all untested. Keep all 38 existing tests passing and leave CLI code and kit composition unchanged. After completion weigh further kit improvements against another republic goal."
   }
 ]
