@@ -40,3 +40,4 @@
 {"at":"2026-12-31T19:41:19+00:00","id":"R-019","event":"claim","run":"f0b53b3114b5b5d7","note":"started"}
 {"at":"2026-12-31T19:42:56+00:00","id":"R-019","event":"done","run":"f0b53b3114b5b5d7","note":"decisions/R-019.md pins R-018, checked commit and digest. Voluntary 30-day trial on verified remote publication. Further ordinary decisions and merges paused then pending R-014 reassessment. No release certified."}
 {"at":"2026-12-31T19:46:17+00:00","id":"R-020","event":"claim","run":"74612f2b77c10365","note":"started"}
+{"at":"2026-12-31T19:47:49+00:00","id":"R-020","event":"done","run":"74612f2b77c10365","note":"decisions/R-020.md records unchanged R-014 reaffirmation. Verified exact text and prior decisions. Only the R-019 procedural pause lifts upon remote verification. PR #1 remains on hold."}
