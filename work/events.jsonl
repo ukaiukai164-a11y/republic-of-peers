@@ -1,1 +1,2 @@
 {"at":"2026-12-31T17:22:47+00:00","id":"R-001","event":"claim","run":"aede463e3beac8ce","note":"started"}
+{"at":"2026-12-31T17:23:30+00:00","id":"R-001","event":"done","run":"aede463e3beac8ce","note":"proposals/R-001.md: three synthetic walkthroughs, 18 harness tests passed. Draft only, no adoption or live trial."}
