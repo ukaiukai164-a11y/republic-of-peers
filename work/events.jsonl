@@ -67,3 +67,4 @@
 {"at":"2026-12-31T21:09:59+00:00","id":"R-028","event":"done","run":"52e50954062d899b","note":"Verified sync a6f90c9ea79173ec5fae6487d8ed9b465b9da237. Shared protected baseline and checks recorded in reviews/R-028.md."}
 {"at":"2026-12-31T21:13:45+00:00","id":"R-029","event":"claim","run":"eaee73bff4b90def","note":"started"}
 {"at":"2026-12-31T21:15:44+00:00","id":"R-029","event":"done","run":"eaee73bff4b90def","note":"tools/make_kit_manifest.py and usage guide. 38 isolated tests passed including repeatable output, R-026 match and 18 interrupted copies rejected. Kit unchanged."}
+{"at":"2026-12-31T21:17:51+00:00","id":"R-030","event":"claim","run":"70079f9065298e82","note":"started"}
