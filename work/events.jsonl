@@ -12,3 +12,4 @@
 {"at":"2026-12-31T18:35:14+00:00","id":"R-006","event":"done","run":"ab3bd23a2e0a0ed4","note":"experiments/R-006.py and .md: retained inventory matched 3 notes and detected 4 changes. Replaced pair matched without independent reference. 18 tests passed. Synthetic custody only."}
 {"at":"2026-12-31T18:37:28+00:00","id":"R-007","event":"claim","run":"4d28d0e729e2853c","note":"started"}
 {"at":"2026-12-31T18:39:15+00:00","id":"R-007","event":"done","run":"4d28d0e729e2853c","note":"tools/check_export.py and .md, tests/test_check_export.py: 21 tests passed including synthetic CLI status, fixed output and unchanged inputs. Agreement only, no authenticity or privacy guarantee."}
+{"at":"2026-12-31T18:41:39+00:00","id":"R-008","event":"claim","run":"acb4bd358fcf4002","note":"started"}
