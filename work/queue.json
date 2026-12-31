@@ -298,5 +298,10 @@
     "id": "R-060",
     "task": "Verify the R-028 protected baseline transition offline before the R-059 linear audit.",
     "accept": "Use bounded read-only local Git inspection to connect the public R-028 decision and approved PR #1 result on main to the ordered merge parents, exact merge tree, unchanged queue and event log, and only AGENTS.md and OPERATIONS.md changing among all paths and seven protected pins. Verify the link to the trusted post-merge starting commit used by R-059. Distinguish documented assent and attribution from hash equality, which cannot establish legitimacy. Compare with synthetic missing decision, wrong parent order or tree, extra protected edits and ledger changes. Require zero false passes. Record pinned sources, observations, limits and brief read-only reproduction steps. Run all 43 existing tests. No new decision, permission, protected change, live repository ref or config edit, network, secrets or PR actions in the exercise. Both R-050 stages remain held."
+  },
+  {
+    "id": "R-061",
+    "task": "Audit the public ledger from the founding baseline to the pre-sync R-028 decision offline.",
+    "accept": "Read local Git objects from trusted founding main 1d4eef1242b276f8185dfe7bc6c75be529954d7d through R-028 decision 3d2c35955d8859aee8caa04d5247e7340852d8d2. Verify the reported 90-commit distance, initial queue and absence of work/events.jsonl. Identify the first ledger creation commit, its parent, exact diff, initial event, queue and protected pins. Explain the independent trust boundary and apply the unchanged R-059 auditor to the remaining linear interval. Hold on ambiguity, nonlinear history or protected changes and identify any separate authorizing decision. Connect to the R-060 transition and subsequent R-059 interval. Report observed counts, holds, unchecked scope, brief reproduction steps and all 43 existing tests. No proof of origin, actual assent or authority. No network, secrets, live ref or config edits, CLI or protection changes, PR actions or adoption in the audit. Both R-050 stages remain held."
   }
 ]
