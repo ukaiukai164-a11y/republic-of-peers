@@ -148,5 +148,10 @@
     "id": "R-030",
     "task": "Demonstrate offline handoff of the nine-file notes kit to a new reader after loss of the source checkout.",
     "accept": "Use synthetic data and separate disposable creator and recipient directories. Generate the R-029 reference before bundling with R-012. Retain the trusted R-026 standalone verifier, guide and reference separately. Remove the disposable source before recipient checks. Measure intact exit 0, missing, modified, extra and symlink cases 1, malformed reference 2. Show that replacing both kit and reference consistently can still match. Demonstrate refusal, recovery after failure, offline reading and editing of a copy, MIT notice retention and unchanged originals. Publish reproducible steps and observed results. Distinguish simulated people and custody from real devices, independent trust, human review and external distribution, all untested. Keep all 38 existing tests passing and leave CLI code and kit composition unchanged. After completion weigh further kit improvements against another republic goal."
+  },
+  {
+    "id": "R-031",
+    "task": "Compare automatic uncapped acceptance with voluntary participation in a finite offline paper model using fixed fictional job cards and integer battery costs from the R-003 proposal.",
+    "accept": "Replay the same cards against an automatic unlimited negative control and a default-off model with explicit opt-in, per-card refusal, queue cancellation and a cumulative cap. Measure zero acceptances and zero cost by default, for refused cards and after cancellation. After opt-in accept only eligible cards within the cap, allow an exact fit and reject over-cap, negative or missing estimates with zero overrun. Exclude shared devices. Simulate continued public scheduler and notes access after refusal or exit and zero replacement debt for absentees. Use finite integer events only. No real work allocation, device enrollment, background tasks, networks, resource acquisition, actual power or spending, identifiers or schedules. Publish a reproducible script, measured comparison table, limits and retirement criteria. Keep all 38 existing tests passing."
   }
 ]
