@@ -183,5 +183,10 @@
     "id": "R-037",
     "task": "Test a pre-publication review of fictional aggregate previews against prior releases, following R-005 and R-035 to R-036.",
     "accept": "Use 3-5 fixed offline synthetic candidates with known and unknown release histories. Filter by current permission before preview and recheck before simulated release. Explain each hold or refusal and emit zero payload bytes for overlap and complement risks, singletons, unknown history, refusal, revoked permission or changes after approval. Allow at least one valid fixed snapshot only after explicit review and exact byte match. Show eligible rows, totals and the choice to withhold contributions. Provide a small reproducible script and teaching table. Explain irreversible prior disclosure, need for human review and absence of anonymity guarantees. No real publication, personal data, tracking, network or assets. Preserve 38 existing tests. Summarize the privacy exercises and compare substantive next goals."
+  },
+  {
+    "id": "R-038",
+    "task": "Compare overwriting a fictional public note with appending a separate correction linked to its target version, inspired by R-023.",
+    "accept": "Use only synthetic public-safe text with a factual error and dissent, no personal identifiers. Verify an offline reader can distinguish the current correction from the superseded text and find the original, objection, reason and exact target version. Preserve original and dissent bytes. A refused edit writes nothing. Hold as unresolved on missing or wrong targets and duplicate or conflicting corrections, with concrete counterexamples. Provide a reproducible script and comparison table. Preserve 38 existing tests. Never recommend retaining secrets or personal information in public history. Stop affected work and handle real disclosures or sensitive corrections privately. Real consent, distribution and anonymity remain unverified."
   }
 ]
