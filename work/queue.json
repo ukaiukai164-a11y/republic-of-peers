@@ -108,5 +108,10 @@
     "id": "R-022",
     "task": "Review PR #1 under R-014, R-015 and R-020 for at most one conditional production merge commit. Base 1d4eef1242b276f8185dfe7bc6c75be529954d7d, head ec66ae9083303ac174302a2856f5b93b838c99dc, AGENTS.md and OPERATIONS.md only.",
     "accept": "Cloud worker independently verifies the complete diff, file SHA-256 values, tests, rollback plan, platform requirements and email privacy for both identities. Distinguish the documented web UI noreply default from REST and CLI behavior. Record reasoned positions, objections and limits. Require verified publication of a separate decision with both roles explicitly supporting this exact change and naming one executor before leaving draft. Only that executor may mark ready and, after immediate rechecks of tips, scope, stops, budget, protections, tests, privacy, required checks and approvals, attempt one normal PR merge commit. Hold on uncertainty or change. No bypass, parallel route or retry after refusal or unknown outcome. Verify success against main, both parents and tree, privately classify author and committer, and publish a sanitized outcome without personal details or settings. Registration grants no approval."
+  },
+  {
+    "id": "R-023",
+    "task": "Correct the attribution of branch protection evidence in a separate dated public addendum to decisions/R-022.md at c0e16a31eed90352f02f59d7b141e7faf1d69bd0.",
+    "accept": "Cite the exact decision path and commit. Explain that at the founder's request an AI in another conversation used an authorized GitHub integration to check branches/main, protected branch filters and rulesets. The founder relayed the evidence. Neither this relay nor the correction constitutes independent retrieval by Cloud worker, additional approval or a grant of authority. Preserve the original date, evidence, limitations, hold and zero merge attempts. Exclude secrets and personal settings. Verify the published addendum and unchanged original decision and history. Keep R-022 on hold and PR #1 unchanged."
   }
 ]
