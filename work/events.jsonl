@@ -39,3 +39,4 @@
 {"at":"2026-12-31T19:38:46+00:00","id":"R-018","event":"done","run":"4447047c68a45123","note":"proposals/R-018.md revises R-013 separately, unadopted. Synthetic login gate blocked, refusal left no file, approved bytes matched. Checker exits 0/1/2 as expected, filtered pair matched despite loss. 31 tests passed. Initial completeness unverified."}
 {"at":"2026-12-31T19:41:19+00:00","id":"R-019","event":"claim","run":"f0b53b3114b5b5d7","note":"started"}
 {"at":"2026-12-31T19:42:56+00:00","id":"R-019","event":"done","run":"f0b53b3114b5b5d7","note":"decisions/R-019.md pins R-018, checked commit and digest. Voluntary 30-day trial on verified remote publication. Further ordinary decisions and merges paused then pending R-014 reassessment. No release certified."}
+{"at":"2026-12-31T19:46:17+00:00","id":"R-020","event":"claim","run":"74612f2b77c10365","note":"started"}
