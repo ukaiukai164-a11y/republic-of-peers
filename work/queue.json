@@ -43,5 +43,10 @@
     "id": "R-009",
     "task": "Copy an explicitly approved public notes JSON snapshot to a new local file with a small offline CLI.",
     "accept": "Read the candidate once. Validate that snapshot and copy its exact bytes only with explicit approval and a matching whole-file SHA-256 independently confirmed by the human reviewer. Never overwrite. Test zero writes on refusal, missing or wrong digest, change after approval, invalid JSON or types, and existing destination. Verify byte equality, dissent and order, and R-007/R-008 interoperability through synthetic CLI tests. Document usage, OS and failure limits, and separate human duties for preview, third-party consent and sensitive content. No real data or network."
+  },
+  {
+    "id": "R-010",
+    "task": "Keep partial copies out of the final path without overwriting existing files in copy_approved.",
+    "accept": "Finish writing and closing the approved bytes in an exclusive temporary file in the destination directory before atomic no-overwrite publication (e.g. os.link). Fail without unsafe fallback on unsupported filesystems or errors. With synthetic files, inject an exception after a partial write and verify no final path. Preserve existing and racing destinations, verify exact bytes on success and retain R-007/R-008 interoperability and existing tests. Document tested OS/filesystem, trusted directory assumptions, possible temporary files after SIGKILL and limits on power-loss durability."
   }
 ]
