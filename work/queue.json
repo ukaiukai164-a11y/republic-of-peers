@@ -158,5 +158,10 @@
     "id": "R-032",
     "task": "Extend the R-031 offline paper model to separate estimates from fictional one-unit consumption steps and test cancellation during a card.",
     "accept": "Replay identical finite integer event sequences with a fixed cumulative cap. Compare an estimate-only control that finishes admitted cards without a step limit against a model that checks remaining capacity before every unit and interrupts when insufficient. Measure overruns and unused reservations for underestimates, overestimates, exact fits and mid-card cancellation. Show an underestimated card exceeding the cap in the control and zero overrun in every guarded fixture. Process cancellation in order and verify zero further charges and new acceptances in the guarded model. Reject missing or negative costs without charging. Label continued public access and zero debt after refusal or cancellation as assumptions. Exclude stale reservations and concurrency. No real jobs, compute allocation, devices, energy, networks, resource acquisition or spending. Publish a reproducible plain script, measured table, limits and retirement criteria. Keep all 38 existing tests passing."
+  },
+  {
+    "id": "R-033",
+    "task": "Model stale reservations and duplicate notices after R-032 with finite serial permutations of fictional integer events.",
+    "accept": "Use synthetic data only and cap 5. Enumerate finite event orders for two cards sharing an old balance snapshot, duplicate commits, replay and pre-cancellation tokens. Measure unsafe controls against a model that rechecks current balance and updates it at commit, rejects duplicate cards and old cancellation epochs. Require zero guarded overrun, zero new accepts or charges for refused or cancelled offers after refusal or cancellation, and no refund of prior spend. Publish reproducible counts and retirement criteria. Keep all 38 existing tests passing. No real threads, parallelism, allocation, identifiers, cryptography, resources or costs. Make no claims about real latency, power or distributed consensus."
   }
 ]
