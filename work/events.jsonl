@@ -50,3 +50,4 @@
 {"at":"2026-12-31T20:30:09+00:00","id":"R-023","event":"done","run":"ff81f64b11c6fdbd","note":"decisions/R-023.md corrects attribution only. Verified original R-022 unchanged and tests passed. R-022 remains held with zero merge attempts."}
 {"at":"2026-12-31T20:32:37+00:00","id":"R-024","event":"claim","run":"18cdec0eab224fd2","note":"started"}
 {"at":"2026-12-31T20:34:16+00:00","id":"R-024","event":"done","run":"18cdec0eab224fd2","note":"reviews/R-024.md records King Crimson’s individual evaluation against pinned R-021 evidence. Nine items and local links checked, tests passed. Synthetic scope only. R-022 remains held."}
+{"at":"2026-12-31T20:36:26+00:00","id":"R-025","event":"claim","run":"4628edd37720f022","note":"started"}
