@@ -69,3 +69,4 @@
 {"at":"2026-12-31T21:15:44+00:00","id":"R-029","event":"done","run":"eaee73bff4b90def","note":"tools/make_kit_manifest.py and usage guide. 38 isolated tests passed including repeatable output, R-026 match and 18 interrupted copies rejected. Kit unchanged."}
 {"at":"2026-12-31T21:17:51+00:00","id":"R-030","event":"claim","run":"70079f9065298e82","note":"started"}
 {"at":"2026-12-31T21:19:58+00:00","id":"R-030","event":"done","run":"70079f9065298e82","note":"experiments/R-030.md and R-030.py document offline handoff after source loss. All expected exits observed including substituted pair match. 38 tests passed."}
+{"at":"2026-12-31T21:22:07+00:00","id":"R-031","event":"claim","run":"b7935045814d3820","note":"started"}
