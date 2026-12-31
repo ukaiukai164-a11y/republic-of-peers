@@ -75,3 +75,4 @@
 {"at":"2026-12-31T21:27:52+00:00","id":"R-032","event":"done","run":"2ef0e0292ce36fd2","note":"experiments/R-032.py and R-032.md compare identical event sequences. Underestimate excess 2 vs 0, post-cancel units 2 vs 0. 38 existing tests passed."}
 {"at":"2026-12-31T21:30:49+00:00","id":"R-033","event":"claim","run":"f93ff7033894f6c6","note":"started"}
 {"at":"2026-12-31T21:32:40+00:00","id":"R-033","event":"done","run":"f93ff7033894f6c6","note":"experiments/R-033.md and R-033.py: 71 serial orders per model, guarded excess and late charges zero, 38 tests passed."}
+{"at":"2026-12-31T21:34:50+00:00","id":"R-034","event":"claim","run":"108f4d8b099354ec","note":"started"}
