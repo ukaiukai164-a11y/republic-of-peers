@@ -87,3 +87,4 @@
 {"at":"2026-12-31T21:51:48+00:00","id":"R-038","event":"done","run":"19f98872ede4fe35","note":"experiments/R-038.md and R-038.py: original and dissent preserved, refusal zero bytes, six ambiguous cases held, 38 tests passed."}
 {"at":"2026-12-31T21:54:01+00:00","id":"R-039","event":"claim","run":"f5c677554510691e","note":"started"}
 {"at":"2026-12-31T21:55:48+00:00","id":"R-039","event":"done","run":"f5c677554510691e","note":"experiments/R-039.md and R-039.py: same choice in both orders, 12 holds, zero refusal bytes, 38 tests passed."}
+{"at":"2026-12-31T21:58:01+00:00","id":"R-040","event":"claim","run":"b21f985d27817a7d","note":"started"}
