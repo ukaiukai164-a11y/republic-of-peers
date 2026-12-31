@@ -141,3 +141,4 @@
 {"at":"2026-12-31T23:49:41+00:00","id":"R-065","event":"done","run":"3381f9bbb2a01a1f","note":"experiments/R-065.py and experiments/R-065.md. 17 requests, field-only control six extra deliveries, exact one-use zero false permits, prior copies retained, silent refusal and 44 tests passed."}
 {"at":"2026-12-31T23:51:55+00:00","id":"R-066","event":"claim","run":"1ff994334194b32f","note":"started"}
 {"at":"2026-12-31T23:53:57+00:00","id":"R-066","event":"done","run":"1ff994334194b32f","note":"experiments/R-066.py and experiments/R-066.md. 12 cases, stale restore six unauthorized deliveries including two duplicates, guarded zero of each, no resend on uncertainty, 44 tests passed."}
+{"at":"2026-12-31T23:56:15+00:00","id":"R-067","event":"claim","run":"cf9254afdc7be085","note":"started"}
