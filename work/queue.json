@@ -58,5 +58,10 @@
     "id": "R-012",
     "task": "Let readers keep using the offline notes tools after losing the original checkout.",
     "accept": "Provide a small local bundling script or procedure. Copy only the three notes CLIs, their three guides, examples/notes README and fictional sample, and LICENSE by explicit allowlist into a new directory. Refuse existing destinations and commit no duplicate sources. Verify exact contents, working guide and license links, and absence of Git data, queues, logs and private files. With the disposable source checkout unavailable, use only bundled tools to verify intact notes (exit 0) and detect omitted dissent (exit 1). Document limits on authenticity and sensitive content review. Synthetic data only, no network, services or external distribution."
+  },
+  {
+    "id": "R-013",
+    "task": "Apply the unadopted R-001 procedure to R-004 through R-012 and propose a voluntary ordinary rule for refusal, exit and continued use of public work.",
+    "accept": "Mark as unadopted. Specify scope, choices gained, nonparticipants, delegated limits, expiry, withdrawal, fallback and pass/fail criteria. Relate Articles 2, 3, 5, 6, 7 and 9 to exact public commit links for use without joining, refusal, independent copies, dissent retention and sensitive data limits. Separate measurements from untested claims. Give reproducible counterexamples to a fictional majority demanding login and dissent removal. Show targeted holds, revision, retest and explicit opt-in. No adoption, binding constitutional interpretation, expanded authority, external operations or real data."
   }
 ]
