@@ -128,5 +128,10 @@
     "id": "R-026",
     "task": "Build a standalone read-only offline CLI to verify the R-012 kit against a strict manifest retained separately from a trusted source before copying.",
     "accept": "Document and fully validate the manifest of nine fixed relative paths and SHA-256 digests before accessing the kit. Exit 2 for malformed or unreadable references, duplicate or unexpected paths, traversal or invalid hashes. Exit 0 only for exactly nine matching regular files and only their expected parent directories. Exit 1 for missing, changed, extra or otherwise invalid kit entries, including symlinks at the root or any level. Write nothing. Exercise the CLI with synthetic intact, all 18 R-025 interruption equivalents, negative controls and invalid references. Preserve all 31 existing tests. Document the trusted static directory assumption and limits regarding concurrent changes, hostile filesystems, consent and origin. Defer manifest generation CLI and kit composition changes. Keep R-022 on hold."
+  },
+  {
+    "id": "R-027",
+    "task": "Review the first PR merge under R-014, R-015 and R-020 and compare safe ways to align the two governance documents on rop/work with main.",
+    "accept": "Cite pinned versions of the R-022 review and hold, R-023 correction, Web exception, execution decision and outcome. Distinguish reported actions from independently verified facts and limits for the single attempt, role separation, authorization, recovery and privacy. Confirm dedicated Cloud operation resumes with no Web exception carried forward. Record each role’s independently confirmed judgment, reasons and reservations on continuing or revising the procedure. Any revision requires a separate proposal and decision. Compare a normal merge of main into work followed by a fast-forward push to rop/work against an equivalent safe alternative. Specify exact ordered parents (work then main), verify the expected tree changes only AGENTS.md and OPERATIONS.md to the approved main blobs and preserves all other work and ledger history. Recommend a separate sync step if needed. Review only, no synchronization, merge, PR or authority change."
   }
 ]
