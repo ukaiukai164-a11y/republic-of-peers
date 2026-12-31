@@ -35,3 +35,4 @@
 {"at":"2026-12-31T19:26:43+00:00","id":"R-013","event":"retry","run":"-","note":"Verified decisions/R-015.md at 5ba50c22387230bf2f7931123f85057dc1030403. R-014 now governs. Reopen R-013 for a proposal only. R-001 remains an unadopted draft."}
 {"at":"2026-12-31T19:27:37+00:00","id":"R-013","event":"claim","run":"457ca8cb17257cfc","note":"started"}
 {"at":"2026-12-31T19:30:58+00:00","id":"R-013","event":"done","run":"457ca8cb17257cfc","note":"proposals/R-013.md is an unadopted proposal. Verified nine evidence commits. Prior isolated run passed 31 tests, intact exit 0 and omitted dissent exit 1. Synthetic evidence only."}
+{"at":"2026-12-31T19:36:54+00:00","id":"R-018","event":"claim","run":"4447047c68a45123","note":"started"}
