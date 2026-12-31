@@ -18,5 +18,10 @@
     "id": "R-004",
     "task": "Test portable public notes against copying a mixed synthetic fixture offline.",
     "accept": "Use a disposable directory and six fictional notes (three public including dissent, two private, one unlabeled) with unique excluded metadata markers. Compare full copy and opt-in UTF-8 export. Verify refusal writes nothing, export preserves exactly three public bodies in order with zero excluded markers or other bodies, and a fresh reader can read and edit it without source or network. Report commands, byte counts, results and mobile limits. No real data or services."
+  },
+  {
+    "id": "R-005",
+    "task": "Test whether approving an exact preview protects a bystander while preserving dissent in exported notes.",
+    "accept": "Offline synthetic fixtures only. As a negative control, show that label-only export leaks a fictional third-party marker embedded in a public objection. Verify zero writes on refusal and separately if any output byte changes after approval. After reviewed marker removal and explicit preview approval, require byte-for-byte UTF-8 equality with the approved preview, zero markers, unchanged objection substance and original note order. Report reproducible commands, write counts and byte comparisons. Do not infer third-party consent or universal PII detection. No real devices, data or services."
   }
 ]
