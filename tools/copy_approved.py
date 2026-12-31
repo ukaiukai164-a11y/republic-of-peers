@@ -1,6 +1,8 @@
 """Copy a single approved snapshot of reviewed public notes offline."""
 from hashlib import sha256
 import json
+import os
+from tempfile import NamedTemporaryFile
 from pathlib import Path
 import sys
 
@@ -31,9 +33,27 @@ def copy_approved(args):
     if sha256(snapshot).hexdigest() != digest:
         raise ValueError
     validate(snapshot)
-    with open(destination, "xb") as target:
-        if target.write(snapshot) != len(snapshot):
-            raise OSError
+    publish(Path(destination), snapshot)
+
+
+def write_snapshot(target, snapshot):
+    if target.write(snapshot) != len(snapshot):
+        raise OSError
+
+
+def publish(destination, snapshot):
+    if not hasattr(os, "link"):
+        raise OSError
+    # Keep temporary and final names disjoint even for dotfile destinations.
+    prefix = "_rop-" if destination.name.startswith(".") else ".rop-"
+    target = NamedTemporaryFile(dir=destination.parent, prefix=prefix, delete=False)
+    try:
+        with target:
+            write_snapshot(target, snapshot)
+        # Only a complete, closed file can acquire the final name.
+        os.link(target.name, destination)
+    finally:
+        os.unlink(target.name)
 
 
 if __name__ == "__main__":
@@ -43,5 +63,5 @@ if __name__ == "__main__":
         sys.exit("Approval, digest or public notes invalid.")
     except FileExistsError:
         sys.exit("Destination already exists.")
-    except OSError:
-        sys.exit("File error. Check for incomplete output.")
+    except (OSError, NotImplementedError):
+        sys.exit("File error. Check destination and temporary files before retrying.")

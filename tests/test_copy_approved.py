@@ -1,5 +1,8 @@
 from hashlib import sha256
 import json
+import os
+import runpy
+from unittest.mock import patch
 from pathlib import Path
 import subprocess
 import sys
@@ -63,3 +66,41 @@ class ApprovedCopy(unittest.TestCase):
         self.dest.write_bytes(b"keep")
         self.assertNotEqual(self.copy("--approve", DIGEST).returncode, 0)
         self.assertEqual(self.dest.read_bytes(), b"keep")
+
+    def test_partial_write(self):
+        publish = runpy.run_path(str(TOOLS / "copy_approved.py"))["publish"]
+
+        def interrupt(target, data):
+            target.write(data[:4])
+            target.flush()
+            self.assertEqual(Path(target.name).read_bytes(), data[:4])
+            self.assertFalse(self.dest.exists())
+            raise OSError("injected interruption")
+
+        with patch.dict(publish.__globals__, write_snapshot=interrupt):
+            with self.assertRaisesRegex(OSError, "injected interruption"):
+                publish(self.dest, RAW)
+        self.assertEqual(list(self.dest.parent.iterdir()), [self.source])
+
+    def test_competing_creator(self):
+        publish = runpy.run_path(str(TOOLS / "copy_approved.py"))["publish"]
+        link = os.link
+
+        def race(temp, final):
+            self.assertEqual(Path(temp).read_bytes(), RAW)
+            self.assertFalse(final.exists())
+            final.write_bytes(b"winner")
+            link(temp, final)
+
+        with patch.object(os, "link", side_effect=race):
+            with self.assertRaises(FileExistsError):
+                publish(self.dest, RAW)
+        self.assertEqual(self.dest.read_bytes(), b"winner")
+        self.assertEqual(set(self.dest.parent.iterdir()), {self.source, self.dest})
+
+    def test_link_unavailable(self):
+        publish = runpy.run_path(str(TOOLS / "copy_approved.py"))["publish"]
+        with patch.object(os, "link", side_effect=OSError("unsupported")):
+            with self.assertRaisesRegex(OSError, "unsupported"):
+                publish(self.dest, RAW)
+        self.assertEqual(list(self.dest.parent.iterdir()), [self.source])

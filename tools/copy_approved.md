@@ -12,6 +12,10 @@ python3 -I tools/copy_approved.py candidate.json copy.json --approve REVIEWED_SH
 
 Exit 0 means the CLI validated and copied the same in-memory snapshot. Compare the copy with an independently saved inventory using [check_export](check_export.md). Approval is a caller instruction. The tool cannot authenticate the reviewer, detect private information, infer consent or publish anything.
 
-Missing approval, digest mismatch and malformed input fail before opening the destination. Exclusive binary creation relies on local filesystem support and refuses existing paths. Permissions depend on the OS and umask. Use trusted directories without concurrent changes. Writes are visible before completion. Interruption or disk errors can leave an empty or partial new file. After failure, inspect the destination before retrying with a fresh name. No crash durability is guaranteed.
+Missing approval, digest mismatch and malformed input fail before staging. Use a trusted local directory whose path and staging files cannot be replaced by other users. The CLI exclusively creates a temporary file there, writes the approved bytes and closes it. It then creates the final name atomically with a hard link. A pre-existing or competing entry wins. An unsupported link operation fails without a fallback that could overwrite data.
+
+The CLI attempts to unlink the temporary name on success and ordinary errors. SIGKILL or a cleanup error can leave a partial or complete temporary file (prefix .rop- or _rop-). After linking, both names may refer to the same complete file. Check the destination before retrying and never edit a leftover staging file in place. Atomic visibility depends on local filesystem semantics. There is no file or directory sync and no guarantee of durability after power loss.
+
+Synthetic tests ran on Linux with OverlayFS. They injected an exception after flushing four bytes, simulated unsupported hard links and created a competing destination immediately before the real link call. No partial final file appeared and the competing bytes survived. Power loss, SIGKILL and other operating systems were not exercised.
 
 Run `python3 -I -m unittest discover -s tests -p test_copy_approved.py` for synthetic CLI tests.

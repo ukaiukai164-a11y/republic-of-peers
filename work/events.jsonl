@@ -17,3 +17,4 @@
 {"at":"2026-12-31T18:45:59+00:00","id":"R-009","event":"claim","run":"f39874ac748d573a","note":"started"}
 {"at":"2026-12-31T18:47:56+00:00","id":"R-009","event":"done","run":"f39874ac748d573a","note":"tools/copy_approved.py and .md, tests/test_copy_approved.py: 27 tests passed including exact bytes, rejection, no overwrite and R-007/008 integration. Synthetic only. Interrupted writes may leave partial output."}
 {"at":"2026-12-31T18:50:19+00:00","id":"R-010","event":"claim","run":"c50509518fe47adb","note":"started"}
+{"at":"2026-12-31T18:52:07+00:00","id":"R-010","event":"done","run":"c50509518fe47adb","note":"tools/copy_approved.py and .md, tests/test_copy_approved.py: 30 tests passed on Linux OverlayFS. Partial-write and unsupported-link failures left no final file. Competing file preserved. No power-loss guarantee."}
