@@ -60,3 +60,4 @@
 {"at":"2026-12-31T20:49:37+00:00","id":"R-022","event":"save","run":"dde99fcafb31d142","note":"decisions/R-022-web-exception.md adopts location exception on remote verification. Execution held, draft, zero attempts. Separate execution review pending."}
 {"at":"2026-12-31T20:51:44+00:00","id":"R-022","event":"save","run":"dde99fcafb31d142","note":"decisions/R-022-web-execution.md conditional on remote verification and live gates. Zero attempts at publication. Competing work frozen awaiting sole operator outcome."}
 {"at":"2026-12-31T20:58:12+00:00","id":"R-022","event":"done","run":"dde99fcafb31d142","note":"PR #1 merged at 7e73343b4c787e25de9b1f102dcf4c810483cf50. Parents, tree, scope and GitHub verification checked. Web exception ended. See decisions/R-022-web-outcome.md."}
+{"at":"2026-12-31T21:01:15+00:00","id":"R-027","event":"claim","run":"7d69a2687f57638f","note":"started"}
