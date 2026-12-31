@@ -218,5 +218,10 @@
     "id": "R-044",
     "task": "Write a nonbinding offline evidence checklist for reviewers of a new ordinary PR.",
     "accept": "Use public evidence from R-014/015/020, PR #1, R-027 and the R-042/043 rehearsals. For each gate state requirements, evidence, permitted action and when to stop on unknowns. Cover exact scope and hashes, actual assent by both roles and recorded decision, platform requirements, privacy, single writer, fresh private checks of all usage windows, PAUSE, candidate versus production evidence, read-only outcome verification without retry and a new exact decision and PR for rollback. No prior exception carries forward. Apply the checklist read-only to R-022 history and at least three synthetic negatives such as missing assent, unknown identity protection, lost response and conflicting revert. Compare expected and observed actions and verify zero false approvals. Include no private data, secrets, session details or budget values. No protected document edits, proposal, new rule, authorization or PR operation. Run all 38 existing tests. Mark human comprehension and live use unverified."
+  },
+  {
+    "id": "R-045",
+    "task": "Let readers independently verify the 12 pinned R-044 sources offline from an existing local Git object database.",
+    "accept": "Provide a small standalone read-only CLI and an explicit separately trusted manifest listing each full commit SHA, repository-relative path and SHA-256 of raw blob contents. Use only the Python standard library and installed Git, reusing existing tools where practical. Require no coordinator, network, hooks, fetch, checkout or configuration changes. Verify all 12 R-044 pins through the CLI. Use synthetic fixtures to reject missing commits or paths, digest mismatches, abbreviated or invalid refs, duplicates and path traversal. Return nonzero for any unverified case without disclosing bodies or secrets. Verify source and working tree unchanged and run all 38 existing tests. Explain that matching bytes cannot establish manifest trust, historical authenticity, adoption or approval. No personal data, real PR actions or rule adoption."
   }
 ]
