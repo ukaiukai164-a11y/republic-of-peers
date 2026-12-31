@@ -48,3 +48,4 @@
 {"at":"2026-12-31T20:22:27+00:00","id":"R-022","event":"hold","run":"b8c2ab3d029ba795","note":"decisions/R-022.md holds PR #1 in draft. Zero attempts. Which accessible authorized route protects both production addresses? Require fresh checks and separate assent before execution."}
 {"at":"2026-12-31T20:26:57+00:00","id":"R-023","event":"claim","run":"ff81f64b11c6fdbd","note":"started"}
 {"at":"2026-12-31T20:30:09+00:00","id":"R-023","event":"done","run":"ff81f64b11c6fdbd","note":"decisions/R-023.md corrects attribution only. Verified original R-022 unchanged and tests passed. R-022 remains held with zero merge attempts."}
+{"at":"2026-12-31T20:32:37+00:00","id":"R-024","event":"claim","run":"18cdec0eab224fd2","note":"started"}
