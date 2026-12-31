@@ -178,5 +178,10 @@
     "id": "R-036",
     "task": "Test what overlapping fictional aggregate releases disclose despite suppressing groups smaller than two after R-035.",
     "accept": "Use tiny synthetic receipts offline. Filter refusals before every release and verify zero output bytes if all refuse. Measure two negative controls: recover the one added amount by subtracting two group totals with counts >= 2 and otherwise unchanged rows, and recover a suppressed singleton from a grand total and its published complement. Compare a single fixed snapshot withholding risky updates and complementary releases. Report rows, cells and totals still available, assumptions, limits, irreversibility of earlier disclosures and retirement criteria in a narrow phone-readable table and short reproducible script. Preserve 38 existing tests. No real people, financial data, external information, tracking, addresses, network or assets. No anonymity guarantee from thresholds."
+  },
+  {
+    "id": "R-037",
+    "task": "Test a pre-publication review of fictional aggregate previews against prior releases, following R-005 and R-035 to R-036.",
+    "accept": "Use 3-5 fixed offline synthetic candidates with known and unknown release histories. Filter by current permission before preview and recheck before simulated release. Explain each hold or refusal and emit zero payload bytes for overlap and complement risks, singletons, unknown history, refusal, revoked permission or changes after approval. Allow at least one valid fixed snapshot only after explicit review and exact byte match. Show eligible rows, totals and the choice to withhold contributions. Provide a small reproducible script and teaching table. Explain irreversible prior disclosure, need for human review and absence of anonymity guarantees. No real publication, personal data, tracking, network or assets. Preserve 38 existing tests. Summarize the privacy exercises and compare substantive next goals."
   }
 ]
