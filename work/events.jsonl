@@ -83,3 +83,4 @@
 {"at":"2026-12-31T21:44:10+00:00","id":"R-036","event":"done","run":"0bd33bb89633c225","note":"experiments/R-036.md and R-036.py: overlapping totals reveal 4 and 8, fixed snapshot retains one row, all refused zero bytes, 38 tests passed."}
 {"at":"2026-12-31T21:46:16+00:00","id":"R-037","event":"claim","run":"878a6eaa4696bf18","note":"started"}
 {"at":"2026-12-31T21:47:59+00:00","id":"R-037","event":"done","run":"878a6eaa4696bf18","note":"experiments/R-037.md and R-037.py: four candidates, one exact 10-byte preview allowed, eight zero-payload cases, 38 tests passed."}
+{"at":"2026-12-31T21:50:07+00:00","id":"R-038","event":"claim","run":"19f98872ede4fe35","note":"started"}
