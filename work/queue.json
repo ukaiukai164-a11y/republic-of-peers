@@ -203,5 +203,10 @@
     "id": "R-041",
     "task": "Create a self-contained offline Markdown or plain-text worksheet on corrections and dissent from R-038 and R-039.",
     "accept": "Provide two shuffled fictional packets with identical facts, questions and a separate answer key. Distinguish original, both corrections, objection, dissent rationale and synthetic resolution with exact references and selection reason. Require UNRESOLVED for missing resolution and a wrong or unknown reference. Include LICENSE and pinned source commits. Copies must work without Python or Internet. Participation is optional and readers may refuse or leave. Use only public-safe fiction, never recommend retaining personal data or secrets. No real vote, authorization or publication beyond repository examples. Independently check packet facts, answers, UNRESOLVED cases, required files, UTF-8 and absence of external dependencies. Report results and run all 38 existing tests. Human comprehension and mobile usability remain unverified."
+  },
+  {
+    "id": "R-042",
+    "task": "Model read-only recovery after losing the response to a single normal merge request.",
+    "accept": "Use a plain offline script and a comparison table of at least eight synthetic PR, ref and commit metadata cases. Record one attempt and zero resends in every case. Require closed and merged, exact ordered base/head parents, expected tree and main at the merge SHA for success. Hold on rejection with unchanged main (attempt exhausted) or missing response with open unmerged PR and unchanged main (no proof of non-execution or permission to retry). Stop on wrong parents or tree, advanced main, incomplete evidence, stop signal or unsafe or unknown privacy classification. Identify further read-only evidence needed. Assert zero duplicates and false successes. Describe rollback prerequisites only (new decision, new PR, verified scope). No rollback, real GitHub, API, push, actual consent, people, private data or credentials in the model. State retirement conditions and limits including unverified real write permission and signature verification. Run all 38 existing tests."
   }
 ]
