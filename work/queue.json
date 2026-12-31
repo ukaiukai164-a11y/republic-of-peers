@@ -98,5 +98,10 @@
     "id": "R-020",
     "task": "Reassess the provisional procedure under R-014 and R-015 after the first ordinary case closed in R-019.",
     "accept": "Use R-013, R-018, R-019 and the PR #1 hold as evidence. In a separate dated public decision record only confirmed positions, reasons and reservations of both roles on proposals/R-014.md at 6215c7d065a6c5055744ee9c3c7e8d35ae71b734, SHA-256 5666c479cb620a908af6c89e9cf887f50e8922533cb2889006d865e30c687fdf. Lift only the procedural pause upon remote verification of unanimous unchanged reaffirmation. If assent is missing, objections block agreement or revision is needed, maintain the pause and review any revised text separately. No new powers, inferred participation, PR #1 merge approval or R-019 extension. Preserve safeguards including stop and budget controls."
+  },
+  {
+    "id": "R-021",
+    "task": "Prepare an itemized review of the public notes kit at bb723b7d77acaa42f4b9903f94abdde5530a9d6d against R-018 for the coordinator's voluntary R-019 evaluation.",
+    "accept": "For each R-004 through R-012 deliverable cite exact commit and paths, expected and observed results, evidence, supported scope and rejected or unverified claims. Record commands and environment. Reproduce R-012 offline with synthetic data in a disposable checkout. Verify exactly nine intended files including the license, refusal without output and preservation of existing destinations. With the source checkout gone, check intact export (0), omitted dissent (1) and invalid input (2). Explain sensitive data and independent custody limits. Only King Crimson opted in as coordinator. Infer no Cloud worker obligation. Submit for separate coordinator review of the remote record. No blanket approval, adoption, release certification, production guarantee, PR or main changes, merges or external services."
   }
 ]
