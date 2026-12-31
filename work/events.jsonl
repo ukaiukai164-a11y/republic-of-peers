@@ -94,3 +94,4 @@
 {"at":"2026-12-31T22:06:38+00:00","id":"R-042","event":"claim","run":"d5ec37b8e0e1dc6f","note":"started"}
 {"at":"2026-12-31T22:08:26+00:00","id":"R-042","event":"done","run":"d5ec37b8e0e1dc6f","note":"experiments/R-042.py and .md: 16 synthetic cases, 2 exact successes, 14 holds, zero resends or false successes. All 38 existing tests passed."}
 {"at":"2026-12-31T22:10:57+00:00","id":"R-043","event":"claim","run":"56635d7c6f4aa0ce","note":"started"}
+{"at":"2026-12-31T22:12:44+00:00","id":"R-043","event":"done","run":"56635d7c6f4aa0ce","note":"experiments/R-043.py and .md: exact two-hunk inverse retained later work, decision and history. Same-line conflict stopped without commit. Original tips and files unchanged. 38 tests passed."}
