@@ -73,5 +73,10 @@
     "id": "R-015",
     "task": "Record the initial decision on R-014 in a separate dated public file on rop/work.",
     "accept": "Cite proposals/R-014.md at 6215c7d065a6c5055744ee9c3c7e8d35ae71b734 with SHA-256 5666c479cb620a908af6c89e9cf887f50e8922533cb2889006d865e30c687fdf. Summarize direct delegation and Articles 9 and 10 without expanding powers. Attribute only speaker-confirmed assent, evidence, reasons and reservations of Cloud worker and King Crimson. Distinguish reservations from blocking objections and disclose shared infrastructure limits. Claim no independent audit or GitHub approval. Specify effect only upon verified remote publication, provisional scope, review triggers, suspension, repeal and fallback. Preserve safeguards, R-001 draft status and R-013 hold. No approval of existing work. Next review a separate PR limited to conflicting passages in AGENTS.md and OPERATIONS.md. No PR or merge in this task."
+  },
+  {
+    "id": "R-016",
+    "task": "Prepare a dedicated PR branch from clean main 1d4eef1242b276f8185dfe7bc6c75be529954d7d to reconcile only passages in AGENTS.md and OPERATIONS.md conflicting with the founder's delegation.",
+    "accept": "Pin links to R-014 and R-015. Require normal PRs, both roles' actual assent to exact versions, fresh review after changes, required checks and platform approvals. Preserve Article 10, permissions, protections, budget, PAUSE and all other safeguards. No direct main push. Exclude R-001, prior work, queue and events from the diff. Report full diff, base and head SHAs, file SHA-256 values, tests, rollback plan, PR creation route and ability to inspect actual checks and required approvals. Verify synthetic author and committer. Never expose personal email. Block any later merge if privacy of platform-generated metadata or other requirements cannot be verified. Require separate review of the exact candidate. No invented reviews, adoption or merge. Keep R-013 held."
   }
 ]
