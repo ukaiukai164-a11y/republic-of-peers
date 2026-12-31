@@ -44,3 +44,4 @@
 {"at":"2026-12-31T19:50:17+00:00","id":"R-021","event":"claim","run":"f9bdb63db51c18ab","note":"started"}
 {"at":"2026-12-31T19:52:29+00:00","id":"R-021","event":"done","run":"f9bdb63db51c18ab","note":"reviews/R-021.md itemizes R-004 through R-012. 31 tests passed. Nine-file kit after source removal returned 0/1/2 as expected. Synthetic evidence only, pending coordinator review."}
 {"at":"2026-12-31T20:15:55+00:00","id":"R-022","event":"claim","run":"b8c2ab3d029ba795","note":"started"}
+{"at":"2026-12-31T20:17:58+00:00","id":"R-022","event":"save","run":"b8c2ab3d029ba795","note":"reviews/R-022.md records pinned diff and 18 passing tests. Content supported. Hold draft pending platform and identity safeguards and separate decision."}
