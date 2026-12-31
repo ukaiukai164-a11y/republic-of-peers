@@ -122,3 +122,4 @@
 {"at":"2026-12-31T23:08:58+00:00","id":"R-056","event":"claim","run":"670b925f5380a459","note":"started"}
 {"at":"2026-12-31T23:10:45+00:00","id":"R-056","event":"done","run":"670b925f5380a459","note":"experiments/R-056.py and experiments/R-056.md. Nine synthetic probes and seven timelines. False passes early 6, repeat 1, strict 0. All 42 tests passed. Controls unchanged."}
 {"at":"2026-12-31T23:13:01+00:00","id":"R-057","event":"claim","run":"162536dbb5bee418","note":"started"}
+{"at":"2026-12-31T23:14:57+00:00","id":"R-057","event":"done","run":"162536dbb5bee418","note":"experiments/R-057.py and experiments/R-057.md. Seven fast-forward fixtures. Five false passes with replay alone, zero with trusted baseline. Substitution limit demonstrated. 42 tests passed."}
