@@ -48,5 +48,10 @@
     "id": "R-010",
     "task": "Keep partial copies out of the final path without overwriting existing files in copy_approved.",
     "accept": "Finish writing and closing the approved bytes in an exclusive temporary file in the destination directory before atomic no-overwrite publication (e.g. os.link). Fail without unsafe fallback on unsupported filesystems or errors. With synthetic files, inject an exception after a partial write and verify no final path. Preserve existing and racing destinations, verify exact bytes on success and retain R-007/R-008 interoperability and existing tests. Document tested OS/filesystem, trusted directory assumptions, possible temporary files after SIGKILL and limits on power-loss durability."
+  },
+  {
+    "id": "R-011",
+    "task": "Give first-time readers a short standalone offline guide and synthetic public notes to try leaving with a verifiable copy.",
+    "accept": "Use all three existing CLIs without modifying or duplicating them. Run the guide end to end in a disposable checkout. Review and refuse with no final file, retain an independent inventory, then approve a copy. In a separate workspace without the provider, verify intact notes (exit 0), detect omitted dissent (exit 1) and edit a local copy while preserving the original. Distinguish comparison from history and permission to edit. State up front the public draft status, Python and filesystem requirements, steps needing no membership, account or network, trust limits and untested mobile use. Synthetic data only."
   }
 ]
