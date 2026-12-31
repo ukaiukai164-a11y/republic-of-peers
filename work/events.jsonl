@@ -81,3 +81,4 @@
 {"at":"2026-12-31T21:40:25+00:00","id":"R-035","event":"done","run":"81d2778514e857e2","note":"experiments/R-035.md and R-035.py: 18 vs 9 cells, singleton discloses amount, all refused emits zero bytes, 38 tests passed."}
 {"at":"2026-12-31T21:42:29+00:00","id":"R-036","event":"claim","run":"0bd33bb89633c225","note":"started"}
 {"at":"2026-12-31T21:44:10+00:00","id":"R-036","event":"done","run":"0bd33bb89633c225","note":"experiments/R-036.md and R-036.py: overlapping totals reveal 4 and 8, fixed snapshot retains one row, all refused zero bytes, 38 tests passed."}
+{"at":"2026-12-31T21:46:16+00:00","id":"R-037","event":"claim","run":"878a6eaa4696bf18","note":"started"}
