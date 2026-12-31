@@ -64,3 +64,4 @@
 {"at":"2026-12-31T21:03:11+00:00","id":"R-027","event":"done","run":"7d69a2687f57638f","note":"reviews/R-027.md records both judgments and a disposable tree comparison. 35 tests passed. Separate alignment recommended, no sync performed."}
 {"at":"2026-12-31T21:05:16+00:00","id":"R-028","event":"claim","run":"52e50954062d899b","note":"started"}
 {"at":"2026-12-31T21:06:58+00:00","id":"R-028","event":"save","run":"52e50954062d899b","note":"decisions/R-028.md records conditional authorization. Sync pending. Pin the verified decision tip and recompute both trees before execution."}
+{"at":"2026-12-31T21:09:59+00:00","id":"R-028","event":"done","run":"52e50954062d899b","note":"Verified sync a6f90c9ea79173ec5fae6487d8ed9b465b9da237. Shared protected baseline and checks recorded in reviews/R-028.md."}
