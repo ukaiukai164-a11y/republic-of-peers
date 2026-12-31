@@ -83,5 +83,10 @@
     "id": "R-017",
     "task": "Open a draft PR for discussion only from rop/governance-bootstrap at ec66ae9083303ac174302a2856f5b93b838c99dc to main at 1d4eef1242b276f8185dfe7bc6c75be529954d7d.",
     "accept": "Check for existing or duplicate PRs and changed tips or scope before creating via the normal GitHub route. Stop on drift and avoid duplicates. Include base/head, full diff for AGENTS.md and OPERATIONS.md only, file SHA-256 values, test results, rollback, pinned R-014 and R-015 links and deliberation status. Verify draft state and link the PR in the R-017 event. Report available review, merge state, checks and required approval evidence. Use read-only queries and official documentation as needed to assess merge email privacy. Disclose 403s and unknowns without private data. Preserve all safeguards. Keep actual role positions and reservations for separate public review. No invented approvals, settings or permission changes, ready transition or merge."
+  },
+  {
+    "id": "R-018",
+    "task": "Evaluate the review of R-013 and, if warranted, propose a separate revised version while preserving the original.",
+    "accept": "Cite the exact source commit, path and SHA-256. Explain each review disposition and identify the resulting version for later review. Separate release acceptance from test success. Rerun synthetic login and dissent counterexamples and report expected and observed checker exits for intact (0), omitted dissent (1) and unverifiable (2) inputs. Distinguish licensed reuse of public copies from free hosting or infrastructure. Explain why agreement with a retained inventory cannot establish initial completeness. Separate measurements from unknowns. Keep R-001 advisory and R-014 as adopted by R-015 operative. Reserve actual role positions and objections for review of the exact version and a separate decision. No adoption, expanded powers, main or PR changes."
   }
 ]
