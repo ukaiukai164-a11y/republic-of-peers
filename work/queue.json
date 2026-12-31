@@ -33,5 +33,10 @@
     "id": "R-007",
     "task": "Turn R-006 into a read-only offline CLI for checking reviewed public exports against an independently retained inventory.",
     "accept": "Use only the Python standard library and two explicit file paths. Test the CLI with synthetic R-005 reviewed public content in R-006 format. Exit 0 for a match, 1 for omission, duplication, reordering or body changes, 2 for unverifiable input including malformed JSON, invalid UTF-8, wrong types or an empty inventory. Verify unchanged inputs and no bodies or secrets in output. Document usage and limits: a match establishes only agreement with a trusted independent reference, without guarantees of authenticity or privacy. No real data or external services."
+  },
+  {
+    "id": "R-008",
+    "task": "Let readers create their own independent R-007 inventory from reviewed public notes with a minimal offline CLI.",
+    "accept": "Use Python standard library only. Read one explicit JSON file of public ID/body pairs without modifying it or using a network. Emit JSON pairs of IDs and SHA-256 digests of UTF-8 bodies in input order. Reject empty input, duplicate IDs and malformed data with nonzero exit and no inventory or body output. With synthetic fixtures only, pass the generated inventory to R-007 and verify exit 0 for intact notes and 1 for omitted dissent. Document independent storage and explicit human review of public content. Do not automate publication decisions, consent or sensitive data detection."
   }
 ]
