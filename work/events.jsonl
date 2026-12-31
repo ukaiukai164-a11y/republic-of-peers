@@ -19,3 +19,4 @@
 {"at":"2026-12-31T18:50:19+00:00","id":"R-010","event":"claim","run":"c50509518fe47adb","note":"started"}
 {"at":"2026-12-31T18:52:07+00:00","id":"R-010","event":"done","run":"c50509518fe47adb","note":"tools/copy_approved.py and .md, tests/test_copy_approved.py: 30 tests passed on Linux OverlayFS. Partial-write and unsupported-link failures left no final file. Competing file preserved. No power-loss guarantee."}
 {"at":"2026-12-31T18:54:29+00:00","id":"R-011","event":"claim","run":"a1be6e672d688a05","note":"started"}
+{"at":"2026-12-31T18:56:18+00:00","id":"R-011","event":"done","run":"a1be6e672d688a05","note":"examples/notes/README.md and reviewed.json: ran all guide blocks in disposable checkout. Refusal left no file, intact 0, omitted dissent 1, edited separately and verified unchanged original. 30 tests passed. Mobile untested."}
