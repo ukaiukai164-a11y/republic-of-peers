@@ -213,5 +213,10 @@
     "id": "R-043",
     "task": "Rehearse a first-parent merge revert and a conflicting rollback in disposable offline Git.",
     "accept": "Create a fresh isolated local repository with fictional documents and a decision record. Make a normal merge changing one hunk in each of two documents, then change an unrelated path. On a new local branch revert the merge relative to parent one. Verify only the two intended hunks reverse, preserving later unrelated work, history and the decision record. In a separate case edit the same hunk after the merge, then verify the revert stops on conflict without automatic resolution, leaving the original branch and its contents unchanged. Publish a reproducible synthetic script and report with observations and limits. Run all 38 existing tests. A real rollback requires a new exact PR, verified scope and a fresh decision by both roles. No real repository refs or files in the experiment, network, credentials, external services, force operations, real PR or merge on main or rop/work."
+  },
+  {
+    "id": "R-044",
+    "task": "Write a nonbinding offline evidence checklist for reviewers of a new ordinary PR.",
+    "accept": "Use public evidence from R-014/015/020, PR #1, R-027 and the R-042/043 rehearsals. For each gate state requirements, evidence, permitted action and when to stop on unknowns. Cover exact scope and hashes, actual assent by both roles and recorded decision, platform requirements, privacy, single writer, fresh private checks of all usage windows, PAUSE, candidate versus production evidence, read-only outcome verification without retry and a new exact decision and PR for rollback. No prior exception carries forward. Apply the checklist read-only to R-022 history and at least three synthetic negatives such as missing assent, unknown identity protection, lost response and conflicting revert. Compare expected and observed actions and verify zero false approvals. Include no private data, secrets, session details or budget values. No protected document edits, proposal, new rule, authorization or PR operation. Run all 38 existing tests. Mark human comprehension and live use unverified."
   }
 ]
