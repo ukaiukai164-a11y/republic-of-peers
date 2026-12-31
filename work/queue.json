@@ -1,0 +1,17 @@
+[
+  {
+    "id": "R-001",
+    "task": "Draft the first procedure for proposing, testing, amending and repealing ordinary rules.",
+    "accept": "Publish a small draft under proposals/. Apply it to a solo contributor, a reproducible dissent against a majority and a constitutional conflict. Record unresolved trade-offs. Keep proposal and adoption separate."
+  },
+  {
+    "id": "R-002",
+    "task": "Exercise continuity with a fresh checkout, an interrupted worker and competing claims.",
+    "accept": "Demonstrate recovery and a rejected concurrent update in disposable local Git repositories. Record reproducible commands and actual results. Distinguish local tests from a real cloud run."
+  },
+  {
+    "id": "R-003",
+    "task": "Compare possible first public works by the new choices they would give people.",
+    "accept": "Compare a voluntary compute client, a BTC/XMR simulation and at least one alternative. Explain how a contributor could refuse, leave and keep using the work. Consider nonparticipants, privacy, cost, mobile access, exit and when to retire each idea. Select a reversible offline experiment and add the next useful task with a measurable outcome. No live services or assets."
+  }
+]
