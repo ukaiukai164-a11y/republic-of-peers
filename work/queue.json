@@ -318,5 +318,10 @@
     "id": "R-064",
     "task": "Show how withdrawing consent stops future disclosures while recipients may retain earlier copies.",
     "accept": "Use R-063 fictional roles and fields in a finite offline timeline. Deny by default. Compare prior refusal, one explicitly permitted disclosure, withdrawal and repeated requests without renewed consent, then explicit renewal limited to the exact recipient and fields. Measure new disclosures and retained knowledge at each step. Require zero new output on refusal or after withdrawal without renewed permission and zero false erasure guarantees. Show that earlier copies may persist and readers may leave freely. Provide a pure local toy script and readable Markdown explaining the assumptions and limits of simulated human choices and why real service behavior is unverified. Run all 44 existing tests. No real people, communications, currency, tracking, deletion procedures, evasion advice or secrets. No operational rule changes or PR actions. Both R-050 stages remain held."
+  },
+  {
+    "id": "R-065",
+    "task": "Compare one-time consent for an exact preview with continuing permission in a fictional disclosure exercise extending R-005 and R-064.",
+    "accept": "Use two invented versions with changed values under the same field names. Contrast a standing field-name-only grant with explicit one-use consent bound to exact preview bytes, version, recipient and fields. Test replay, changed content, another recipient, expiry, withdrawal and fresh explicit consent. Deny on stop, ambiguity or unknown state. Continuing permission requires a separate explicit choice. Record expected and observed disclosure counts per case, including negative control failures. Require zero unauthorized deliveries under the exact model, zero output on refusal and preservation of prior knowledge. Provide a pure offline script, readable Markdown, assumptions, limits and MIT reuse terms. Run all 44 existing tests. No real consent, secrets, communications, people, currency, tracking or evasion guidance. No operational adoption, existing artifact edits or PR actions. Both R-050 stages remain held."
   }
 ]
