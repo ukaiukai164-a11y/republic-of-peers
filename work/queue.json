@@ -278,5 +278,10 @@
     "id": "R-056",
     "task": "Compare early budget checks with strict pre-dispatch checks in an offline synthetic event model.",
     "accept": "Observe the unchanged tools/reserve.py decide function with synthetic ages 119, 120 and 121 seconds, future observations, multiple windows at and around the 15 percent boundary and unknown inputs. Document the inclusive harness boundary versus the strict operational deadline. Count false passes for early-only and dispatch-time checks against expected outcomes. Even after an early pass, forbid simulated dispatch at age 120 or older, on intervening stop or PAUSE, or when conditions become unknown. Preserve manual rechecks and never substitute synthetic data for live readings. Publish only a reproducible synthetic script and report with limits and any narrow suggested fix. Run all 42 existing tests. No real dispatch, network access in the experiment, secrets, CLI or protected file changes, rule changes or PR actions. Both R-050 stages remain held."
+  },
+  {
+    "id": "R-057",
+    "task": "Test whether fast-forward ledger updates preserve prior records using an independently retained baseline.",
+    "accept": "In disposable offline Git fixtures with fictional ledgers, verify fast-forward ancestry for a valid append, prior event deletion and replacement, changed queue definitions, reordered tasks and protected file changes. Compare unchanged rop.Board/load validation with a proposed read-only check of independently retained queue and event prefixes and protected blobs. Report each result, require valid append acceptance and zero anomalous passes for the combined model. Show the limit when the trusted baseline itself is substituted. No proof of historical origin or adoption. Run all 42 existing tests. Publish only a reproducible synthetic script and report. No real repository ref or configuration changes in the experiment, external communication, existing tool or control edits, permission or PR actions. Both R-050 stages remain held."
   }
 ]
