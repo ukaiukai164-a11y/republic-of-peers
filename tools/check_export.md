@@ -6,7 +6,7 @@ Use Python 3.10+ from the repository root. Supply the independently retained inv
 python3 -I tools/check_export.py inventory.json export.json
 ```
 
-Both local files use UTF-8 JSON arrays in [R-006](../experiments/R-006.md) order. Each export row is a pair of strings such as `["D","異議：実名の強制に反対。"]`. Each inventory row pairs the same nonblank ID with the 64 lowercase hexadecimal digits of SHA-256 over the decoded body encoded as UTF-8, without normalization or an added newline. Use only reviewed public content. Keep private identifiers and digests out of both files.
+Both local files use UTF-8 JSON arrays in the original reviewed order (R-006). Each export row is a pair of strings such as `["D","異議：実名の強制に反対。"]`. Each inventory row pairs the same nonblank ID with the 64 lowercase hexadecimal digits of SHA-256 over the decoded body encoded as UTF-8, without normalization or an added newline. Use only reviewed public content. Keep private identifiers and digests out of both files.
 
 | Exit | Output | Meaning |
 | --- | --- | --- |
