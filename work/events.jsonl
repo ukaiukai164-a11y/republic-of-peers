@@ -102,3 +102,4 @@
 {"at":"2026-12-31T22:24:28+00:00","id":"R-046","event":"claim","run":"d87bd8f438fbd809","note":"started"}
 {"at":"2026-12-31T22:26:25+00:00","id":"R-046","event":"done","run":"d87bd8f438fbd809","note":"experiments/R-046.py and .md: calibrated one local fetch and helper call. Complete CLI exit 0, missing promised blob exit 1. Both zero fetch/helper/connect, no bodies, unchanged snapshots. 39 tests passed."}
 {"at":"2026-12-31T22:28:47+00:00","id":"R-047","event":"claim","run":"9f869edb16908af8","note":"started"}
+{"at":"2026-12-31T22:30:53+00:00","id":"R-047","event":"done","run":"9f869edb16908af8","note":"reviews/R-047.md: 20 additions, full patch reproduced twice. Base 18 and candidate 38 tests passed. Nine-file handoff, refusal and tampering checked. Nonbinding only."}
