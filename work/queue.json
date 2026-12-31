@@ -313,5 +313,10 @@
     "id": "R-063",
     "task": "Compare fictional ledger visibility for a public reader, counterparty and service operator in an offline teaching exercise.",
     "accept": "Use invented labels, integers and explicit assumptions in 3 to 5 synthetic scenarios. Compare simple publication and selective withholding field by field. Show that withholding a public field does not erase counterparty knowledge. Record expected and observed visible and unknown counts per role, zero false privacy claims and refusal with nothing created and free exit. Provide a small reproducible pure toy script, readable Markdown tables, limits and MIT reuse terms. Run all 44 existing tests. No claims about current BTC or XMR protocols, anonymity or legal advice. No real wallets, addresses, people, transactions, fees, networks, services, individual tracking or evasion guidance. Results only on rop/work. No PR actions, adoption or existing artifact edits. Both R-050 stages remain held."
+  },
+  {
+    "id": "R-064",
+    "task": "Show how withdrawing consent stops future disclosures while recipients may retain earlier copies.",
+    "accept": "Use R-063 fictional roles and fields in a finite offline timeline. Deny by default. Compare prior refusal, one explicitly permitted disclosure, withdrawal and repeated requests without renewed consent, then explicit renewal limited to the exact recipient and fields. Measure new disclosures and retained knowledge at each step. Require zero new output on refusal or after withdrawal without renewed permission and zero false erasure guarantees. Show that earlier copies may persist and readers may leave freely. Provide a pure local toy script and readable Markdown explaining the assumptions and limits of simulated human choices and why real service behavior is unverified. Run all 44 existing tests. No real people, communications, currency, tracking, deletion procedures, evasion advice or secrets. No operational rule changes or PR actions. Both R-050 stages remain held."
   }
 ]
