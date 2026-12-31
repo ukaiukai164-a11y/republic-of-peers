@@ -23,5 +23,10 @@
     "id": "R-005",
     "task": "Test whether approving an exact preview protects a bystander while preserving dissent in exported notes.",
     "accept": "Offline synthetic fixtures only. As a negative control, show that label-only export leaks a fictional third-party marker embedded in a public objection. Verify zero writes on refusal and separately if any output byte changes after approval. After reviewed marker removal and explicit preview approval, require byte-for-byte UTF-8 equality with the approved preview, zero markers, unchanged objection substance and original note order. Report reproducible commands, write counts and byte comparisons. Do not infer third-party consent or universal PII detection. No real devices, data or services."
+  },
+  {
+    "id": "R-006",
+    "task": "Test whether a reader who has left can detect a coordinator omitting dissent from a public export.",
+    "accept": "Use synthetic data and standard tools offline, without provider access, networks, real devices or assets. Compare against an independently retained trusted inventory of reviewed public IDs in order and body digests only. Exclude all private IDs, digests and metadata. Match three public notes including dissent. Separately detect omission of the objection, duplication, reordering and body alteration. Report results and explain why consistent replacement of both files by the coordinator is undetectable without an independent reference. Claim neither anonymity nor real-world authenticity."
   }
 ]
