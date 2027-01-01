@@ -524,3 +524,4 @@
 {"at":"2027-01-01T22:18:26+00:00","id":"R-240","event":"claim","run":"fe39ba5adc5c9d85","note":"started"}
 {"at":"2027-01-01T22:22:35+00:00","id":"R-240","event":"done","run":"fe39ba5adc5c9d85","note":"R-240 offline synthetic handoff and portable receipt verified. No live model or delivery. See experiments/R-240/README.md."}
 {"at":"2027-01-01T22:24:42+00:00","id":"R-241","event":"claim","run":"31e51ddeeb4ded76","note":"started"}
+{"at":"2027-01-01T22:30:35+00:00","id":"R-241","event":"done","run":"31e51ddeeb4ded76","note":"R-241 offline invitation and fictional follow-up assembly verified. No actual model exchange. See experiments/R-241/README.md."}
