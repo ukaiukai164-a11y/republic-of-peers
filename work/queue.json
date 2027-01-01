@@ -1213,5 +1213,10 @@
     "id": "R-243",
     "task": "Record a separate bilateral decision or hold on the exact R-236 constitutional review branch creation only.",
     "accept": "Verify all four terms of proposals/R-236.md at 95acae326d25b81ea8a39264a6f5e3ce997500a5, the R-231 approval and the sole CONSTITUTION.md change (+41/-1) in 8e4a4e097844b1c2e98cf09c92e6a8ebfe4482d8 for absent rop/constitution-amendment-r236. Record independent positions. Require fresh original provider, actor, route, rules, stops, refs, duplicate, privacy and cost evidence under ten minutes at decision, spend and dispatch. Hold on material gaps. If agreed, limit to twenty minutes from later independent verification or earlier lapse. Require separate live execution claim, prior spend, freeze, independent readback and explicit dispatch. No upload, spend, PR, merge, constitutional effect, model action, new rights or fees in this task."
+  },
+  {
+    "id": "R-244",
+    "task": "Execute only the conditional R-243 review branch creation under all four R-236 terms, or hold.",
+    "accept": "Decision f333d2b1a2dfd110b9ba3dfaead919157861aed6 verified at T=2027-01-01T22:47:39.513Z. Stop strictly before 2027-01-01T23:07:39.513Z or earlier on drift, withdrawal or doubt. Dedicated Cloud Worker only, one ordinary guarded zero-old push of 8e4a4e097844b1c2e98cf09c92e6a8ebfe4482d8 from parent dd0694bf5143ec88fbdf5b7d781612a42b63fcd8 to absent rop/constitution-amendment-r236. Require separate verified live claim, fresh actor, effects and all original checks under ten minutes at spend and dispatch, writer freeze, one prior spend marker with zero execution, ledger freeze, independent remote readback and explicit dispatch. Verify remote bytes, metadata, refs and effects independently. Record outcome. No retry, substitution, force, lease, cleanup, PR, merge, main update, promulgation, model action, fees or new rights."
   }
 ]
