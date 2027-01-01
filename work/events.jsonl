@@ -493,3 +493,4 @@
 {"at":"2027-01-01T17:09:57+00:00","id":"R-226","event":"claim","run":"3a69a1720c2502d9","note":"started"}
 {"at":"2027-01-01T17:14:01+00:00","id":"R-226","event":"hold","run":"3a69a1720c2502d9","note":"Administrative hold only. R-225 spent, zero candidate dispatches. Never retry R-226 or reuse authority. See reviews/R-226.md."}
 {"at":"2027-01-01T17:19:19+00:00","id":"R-227","event":"claim","run":"e0dea66cfdc577b7","note":"started"}
+{"at":"2027-01-01T17:27:12+00:00","id":"R-227","event":"save","run":"e0dea66cfdc577b7","note":"R-227 offline witness and comparison prototype in experiments/R-227. Checks and limits in reviews/R-227.md. Next independent review before adoption."}

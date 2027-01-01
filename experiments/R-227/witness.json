@@ -1,0 +1,67 @@
+[
+  {
+    "commit": "67433d6cb8d51d866b94d34794a4dab6ef331efd",
+    "parent": "7de6cd8b2e3ac79866b992af2f4201ed13129fbe",
+    "count": 491,
+    "sha256": "ed28ceb791aa3c731f5de0855f3a84058b992ee24f0974c9a0f330c06daf816c",
+    "row": {
+      "at": "2027-01-01T17:00:03+00:00",
+      "id": "R-226",
+      "event": "claim",
+      "run": "14ba4d53330db8da",
+      "note": "started"
+    },
+    "paths": [
+      "work/events.jsonl"
+    ]
+  },
+  {
+    "commit": "794c1fa004b5b4d5aa9878c28c129739ec5c72c0",
+    "parent": "67433d6cb8d51d866b94d34794a4dab6ef331efd",
+    "count": 492,
+    "sha256": "0c2841785d756e102ec423add55c87dfe55e810edc3dbd4eff09c71f6f347d10",
+    "row": {
+      "at": "2027-01-01T17:03:29+00:00",
+      "id": "R-226",
+      "event": "release",
+      "run": "14ba4d53330db8da",
+      "note": "R-225 run 14ba4d53330db8da T=2027-01-01T16:58:18.534Z cutoff=2027-01-01T17:18:18.534Z sole attempt spent before dispatch, no execution reported"
+    },
+    "paths": [
+      "work/events.jsonl"
+    ]
+  },
+  {
+    "commit": "069f983e6032f36718737313d6fb8410ae0c1e9f",
+    "parent": "794c1fa004b5b4d5aa9878c28c129739ec5c72c0",
+    "count": 493,
+    "sha256": "7d6d8ee8859cf0e5b3dbbe814b782e0b6e17c36b8311d06f806942cb2ab211c5",
+    "row": {
+      "at": "2027-01-01T17:09:57+00:00",
+      "id": "R-226",
+      "event": "claim",
+      "run": "3a69a1720c2502d9",
+      "note": "started"
+    },
+    "paths": [
+      "work/events.jsonl"
+    ]
+  },
+  {
+    "commit": "e2ba2d0b3e688c885d4ceb214720f7747c874676",
+    "parent": "069f983e6032f36718737313d6fb8410ae0c1e9f",
+    "count": 494,
+    "sha256": "8d1d33b5f95e044158155ea39aaa5f496c67b72d16499896e620b0fb3581ed7e",
+    "row": {
+      "at": "2027-01-01T17:14:01+00:00",
+      "id": "R-226",
+      "event": "hold",
+      "run": "3a69a1720c2502d9",
+      "note": "Administrative hold only. R-225 spent, zero candidate dispatches. Never retry R-226 or reuse authority. See reviews/R-226.md."
+    },
+    "paths": [
+      "reviews/R-226.md",
+      "work/events.jsonl"
+    ]
+  }
+]
