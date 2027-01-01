@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare public notes offline</title>
+<style>
+body{background:#f6f5ef;color:#173936;font:1rem/1.55 system-ui;margin:6vh auto;padding:0 5%;max-width:38rem}
+h1{line-height:1.1;letter-spacing:-.035em}small{font-weight:700;letter-spacing:.14em}
+label{display:block;background:white;border:1px solid #b9cbc4;border-radius:.6rem;padding:1rem;margin:.8rem 0;font-weight:650}
+input{display:block;font:inherit;font-weight:400;margin-top:.6rem;max-width:100%}
+button,output{font:bold 1.1rem system-ui;padding:.7rem 1rem}
+button{border:none;border-radius:.45rem;background:#15564d;color:white;cursor:pointer}
+button:disabled{opacity:.6}output{display:inline-block}details{margin:1.5rem 0}summary{cursor:pointer}
+</style>
+<main>
+<small>OFFLINE / R-177</small>
+<h1>Compare public notes</h1>
+<p>Use fictional public data only. Select two UTF-8 JSON files, up to 1 MiB each. Keep the earlier reference separately. Replacing both files can hide a missing note.</p>
+<label>1 · Earlier reference (ID, SHA-256)<input type="file" id="ref"></label>
+<label>2 · Later export (ID, note)<input type="file" id="exp"></label>
+<button id="go" disabled>Compare</button><output aria-live="polite" id="result"></output>
+<noscript>unverifiable</noscript>
+<details><summary>Format and results</summary>
+<p>Use an array of two-string arrays with nonblank IDs. The reference needs at least one row, unique IDs and 64 lowercase hexadecimal digits per digest.</p>
+<p><b>match</b> means the ordered IDs and note digests agree. <b>mismatch</b> means valid inputs differ. <b>unverifiable</b> means the files or browser could not support this check.</p>
+</details>
+<p>No upload or clipboard needed. File names may be visible. The picker cannot verify file paths. Agreement cannot prove identity, origin or consent.</p>
+</main>
+<script>
+"use strict";
+async function rows(file) {
+  if (!file || file.size < 1 || file.size > 1048576) throw Error();
+  const bytes = await file.arrayBuffer();
+  if (bytes.byteLength !== file.size) throw Error();
+  const text = new TextDecoder("utf-8", {fatal:true, ignoreBOM:true}).decode(bytes);
+  const data = JSON.parse(text);
+  if (!Array.isArray(data)) throw Error();
+  for (const row of data) {
+    if (!Array.isArray(row) || row.length !== 2 ||
+        row.some(s => typeof s !== "string" || /[\ud800-\udfff]/u.test(s)) ||
+        !/[^\p{White_Space}\x1c-\x1f]/u.test(row[0])) throw Error();
+  }
+  return data;
+}
+
+async function compare(reference, exported) {
+  try {
+    const left = await rows(reference);
+    const right = await rows(exported);
+    const ids = new Set();
+    for (const [id, hash] of left) {
+      if (ids.has(id) || !/^[a-f0-9]{64}$/.test(hash)) throw Error();
+      ids.add(id);
+    }
+    if (!left.length) throw Error();
+    const encoder = new TextEncoder();
+    const digest = async s => {
+      const raw = await crypto.subtle.digest("SHA-256", encoder.encode(s));
+      return Array.from(new Uint8Array(raw), b => b.toString(16).padStart(2,"0")).join("");
+    };
+    // Exercise Web Crypto even when the arrays have different lengths.
+    if (await digest("") !== "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855") throw Error();
+    if (left.length !== right.length) return "mismatch";
+    for (const [i, [id, note]] of right.entries()) {
+      if (id !== left[i][0] || await digest(note) !== left[i][1]) return "mismatch";
+    }
+    return "match";
+  } catch {
+    return "unverifiable";
+  }
+}
+</script>
+<script>
+"use strict";
+const [ref, exp, go, result] = ["ref","exp","go","result"].map(id => document.getElementById(id));
+for (const field of [ref, exp]) field.onchange = () => {
+  result.textContent = "";
+  go.disabled = !(ref.files.length && exp.files.length);
+};
+go.onclick = async () => {
+  ref.disabled = exp.disabled = go.disabled = true;
+  result.textContent = "unverifiable";
+  try {
+    result.textContent = await compare(ref.files[0], exp.files[0]);
+  } finally {
+    ref.disabled = exp.disabled = go.disabled = false;
+  }
+};
+</script>
+</html>
