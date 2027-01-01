@@ -192,3 +192,4 @@
 {"at":"2027-01-01T02:05:41+00:00","id":"R-091","event":"claim","run":"34f1308ec6e50b1f","note":"started"}
 {"at":"2027-01-01T02:07:42+00:00","id":"R-091","event":"done","run":"34f1308ec6e50b1f","note":"reviews/R-091.md compares three reader choices with ordinary tools. Independent uptake unknown. 44 tests passed."}
 {"at":"2027-01-01T02:10:03+00:00","id":"R-092","event":"claim","run":"74e00dab5170995c","note":"started"}
+{"at":"2027-01-01T02:12:16+00:00","id":"R-092","event":"done","run":"74e00dab5170995c","note":"guides/R-092.md and reviews/R-092.md. All six paper answers agreed with R-088. 44 tests passed."}
