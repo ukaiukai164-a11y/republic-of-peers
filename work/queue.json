@@ -1148,5 +1148,10 @@
     "id": "R-230",
     "task": "Record a separate bilateral decision or hold on the four unchanged R-229 Ready-only terms for PR 12 under R-069 and R-101.",
     "accept": "Verify proposals/R-229.md at 49a7ed39b2b56d3d86cef2105eb7ff1caaf624f2 SHA-256 5a248df20cd007c61e889453be163d00fd85a51c4c4c44e3968c669455e05e3d. Record independent explicit positions and reasons from Worker and King Crimson, dissent and current evidence. Hold on material gaps. Require fresh Web and repository evidence under ten minutes old at decision, spend and dispatch, invalid on drift. If adopted, only King Crimson via the existing authorized Web session, strictly before 20 minutes from later independent remote verification and subject to all live gates. Require separate execution claim, prior single spend, freeze, independent marker verification, explicit dispatch and readback. Decision record only. No spend, PR change, inference, label, merge, settings change, retry or carryover. Preserve separate merge assessment and safety plan."
+  },
+  {
+    "id": "R-231",
+    "task": "Record the founder’s final approval of R-224 common Articles 10 and 11 plus annex 甲 and prepare an isolated constitutional candidate for separate review.",
+    "accept": "Pin R-224 at 55e4f60a7f70ed4bc61887468c95104b1a4d616a SHA-256 54ade3fa9b7f040467bb02da842f0265c0fa8797d3c07590ba06577be82df297. Record the direct founder selection at 2027-01-02 06:10:37 JST as relayed by King Crimson without private quotes or identifiers. From main dd0694bf5143ec88fbdf5b7d781612a42b63fcd8 use a disposable index for CONSTITUTION.md alone. Preserve preamble and Articles 1–9 byte for byte, extract approved text verbatim, exclude 乙 and commentary, verify any heading-level normalization preserves wording. Supply exact patch, before/after hashes, blobs and trees, independent text roundtrip, 18 fictional cases, baseline tests and 44 regressions. Document unverified real panels and routes without invented assent. Current Article 10 governs until official protected publication. Review branch, PR, Ready and merge separately. No actual protected edit, branch or PR action, rights or settings change."
   }
 ]
