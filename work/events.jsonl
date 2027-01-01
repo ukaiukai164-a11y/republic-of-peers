@@ -188,3 +188,4 @@
 {"at":"2027-01-01T01:56:59+00:00","id":"R-089","event":"claim","run":"3f1e297f18621fb6","note":"started"}
 {"at":"2027-01-01T01:58:58+00:00","id":"R-089","event":"done","run":"3f1e297f18621fb6","note":"reviews/R-089.md verified three portable files, 8162 bytes, four exact offline outcomes and unchanged inputs. 44 tests passed."}
 {"at":"2027-01-01T02:01:19+00:00","id":"R-090","event":"claim","run":"fd16a292fe8b7855","note":"started"}
+{"at":"2027-01-01T02:03:16+00:00","id":"R-090","event":"done","run":"fd16a292fe8b7855","note":"guides/R-089.sha256 and reviews/R-090.md verified three pins. Intact, altered, missing and restored exits 0/1/1/0. 44 tests passed."}
