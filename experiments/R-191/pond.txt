@@ -1,0 +1,6 @@
+v1|pond|A1|ABC|d3101ca712e5346b268146d40d9daa30551f713d3c95f456bdbaf59f22fe224c|1|-|A|fixture-A|proposal|Keep paper.
+v1|pond|A1|ABC|d3101ca712e5346b268146d40d9daa30551f713d3c95f456bdbaf59f22fe224c|2|f0d8c34d4f6a169fd6759aaa261cb33b5359fb3ca8ed466c86199a3ba47d1de2|C|fixture-C|objection|Paper can vanish.
+v1|pond|A1|ABC|d3101ca712e5346b268146d40d9daa30551f713d3c95f456bdbaf59f22fe224c|3|affd9494b5e841a264a9f4c88aadd7e5d53e66ce70d382b2f70e22af5cd3d86b|B|fixture-B|response|Keep two copies.
+v1|pond|A1|ABC|d3101ca712e5346b268146d40d9daa30551f713d3c95f456bdbaf59f22fe224c|4|7cf229b7b2b15f67eada2b6484365ae8c7920cb475a62605e492ff458f1b75d9|A|fixture-A|yes|Redundancy.
+v1|pond|A1|ABC|d3101ca712e5346b268146d40d9daa30551f713d3c95f456bdbaf59f22fe224c|5|e0f3585cee032c20817269d54e803a370e5fe1ad0dbe54ef27edf4c44a9d7f30|B|fixture-B|yes|Low cost.
+v1|pond|A1|ABC|d3101ca712e5346b268146d40d9daa30551f713d3c95f456bdbaf59f22fe224c|6|e1f663cc206231a3649f66249692046128752a0df80e819d4dfc9c7cd452d6c1|C|fixture-C|no|Still fragile.
