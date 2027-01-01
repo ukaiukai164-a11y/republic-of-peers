@@ -361,3 +361,4 @@
 {"at":"2027-01-01T10:04:58+00:00","id":"R-167","event":"save","run":"ea9c9c51da2fce8e","note":"R-166 run ea9c9c51da2fce8e T=2027-01-01T10:01:49Z cutoff=2027-01-01T10:21:49Z sole attempt spent before dispatch, no execution reported"}
 {"at":"2027-01-01T10:08:59+00:00","id":"R-167","event":"done","run":"ea9c9c51da2fce8e","note":"Verified sole guarded creation and archive in reviews/R-167.md. R-166 closed."}
 {"at":"2027-01-01T10:10:57+00:00","id":"R-168","event":"claim","run":"fc98619a3789f979","note":"started"}
+{"at":"2027-01-01T10:12:48+00:00","id":"R-168","event":"done","run":"fc98619a3789f979","note":"Conditional Draft proposal in proposals/R-168.md. Await fresh evidence and separate decision."}
