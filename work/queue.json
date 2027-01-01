@@ -1188,5 +1188,10 @@
     "id": "R-238",
     "task": "Build a minimal offline AI response review and export prototype in experiments/R-238/ using bounded synthetic fixtures only.",
     "accept": "Compare reproducible tests against the R-229 first-part parser mock. Extract the complete final answer across non-thought parts, preserving refusal and dissent without inferring assent. Suppress output for malformed, empty, whitespace-only, truncated, mention-bearing or known sensitive cases. Show an exact local preview and digest for eligible text. Require explicit review bound to those bytes before local export. Document in a README that screening cannot rule out secrets or personal data and a human or authorized agent must review before any publication. No network, external packages, real credentials, model invocation, simulated participant claims, workflow changes, labels, PR actions or actual publication of model output. The real exchange remains separate."
+  },
+  {
+    "id": "R-239",
+    "task": "Prototype an offline pre-dispatch authorization and replay check with synthetic fixtures in experiments/R-239/.",
+    "accept": "Compare with the current main workflow. Bind exact approved public question title, body, source excerpts and reviewer prompt bytes to repository, target ID, refs, event, run, model and explicit time-limited free-only owner scope. Attestation cannot guarantee zero fees. Require fresh clear stops on main and work, valid consent and known cost and output route. Record one durable local spend before simulated dispatch. Count allowed and refused cases including edits, ref drift, duplicate events, relabel, rerun, pause, expiry, withdrawal and unknowns. Explain local state limits across hosts and the difference between review and voluntary participation. No fabricated answer or assent, network, credentials, posting, model call, workflow, permission, label or PR changes. Preserve R-238 and existing holds."
   }
 ]
