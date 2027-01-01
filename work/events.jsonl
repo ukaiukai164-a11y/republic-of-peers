@@ -426,3 +426,4 @@
 {"at":"2027-01-01T13:01:08+00:00","id":"R-195","event":"done","run":"b0e91b60494ef5c6","note":"Conditional branch proposal only. See proposals/R-195.md."}
 {"at":"2027-01-01T13:03:29+00:00","id":"R-196","event":"claim","run":"85eb4a33cd6dffe8","note":"started"}
 {"at":"2027-01-01T13:06:58+00:00","id":"R-196","event":"done","run":"85eb4a33cd6dffe8","note":"Conditional decision on R-195 only. See decisions/R-196.md. No dispatch."}
+{"at":"2027-01-01T13:09:11+00:00","id":"R-197","event":"claim","run":"14d3c18d764a1510","note":"started"}
