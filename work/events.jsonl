@@ -322,3 +322,4 @@
 {"at":"2027-01-01T08:26:40+00:00","id":"R-150","event":"claim","run":"9742f12c25c80269","note":"started"}
 {"at":"2027-01-01T08:28:23+00:00","id":"R-150","event":"done","run":"9742f12c25c80269","note":"Conditional Draft proposal in proposals/R-150.md. Fresh Web and connector evidence required before decision. No PR action."}
 {"at":"2027-01-01T08:30:26+00:00","id":"R-151","event":"claim","run":"b5879b86ae781061","note":"started"}
+{"at":"2027-01-01T08:33:37+00:00","id":"R-151","event":"done","run":"b5879b86ae781061","note":"Conditional decision decisions/R-151.md pending independent remote verification. No spend or PR action."}
