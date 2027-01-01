@@ -461,3 +461,4 @@
 {"at":"2027-01-01T14:57:23+00:00","id":"R-211","event":"claim","run":"7ad82ab619aa9828","note":"started"}
 {"at":"2027-01-01T15:02:46+00:00","id":"R-211","event":"done","run":"7ad82ab619aa9828","note":"Verified reproducible offline kit and workspace continuity. See reviews/R-211.md."}
 {"at":"2027-01-01T15:05:20+00:00","id":"R-212","event":"claim","run":"bfab4c987005152d","note":"started"}
+{"at":"2027-01-01T15:12:49+00:00","id":"R-212","event":"done","run":"bfab4c987005152d","note":"Offline voluntary feedback helper verified. See reviews/R-212.md."}

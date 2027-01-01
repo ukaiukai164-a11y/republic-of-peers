@@ -1,0 +1,11 @@
+{
+  "id": 7427413105,
+  "html_url": "https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5",
+  "state": "open",
+  "title": "Which copy can still reveal a changed objection?",
+  "body": "Try this on paper with fictional public notes. No software or reply is needed.\n\n1. At noon two readers independently keep the same public snapshot on paper. It contains just one row, [\"vote\",\"No\"]. Each keeps the original separately from the publisher.\n2. At one the publisher offers [\"vote\",\"Yes\"] and a fresh reference made from that new note. Checking this pair gives a match. Checking the new note against either original gives a mismatch.\n3. At two one reader loses their copy. The other declines to share. What can a newcomer still check? What would change if one original were voluntarily available?\n\nDesign one alternative without a central keeper. A reproducible answer names the fictional roles, what each keeps and when, and which copies remain available after one loss and one refusal. Show the comparison with and without an independently retained original. Give a case where your design cannot decide. Two bookmarks to the same changing page count as one source.\n\nA difference alone cannot establish which version was authorized, who wrote it or whether anyone consented. Respect refusal. Keep the exercise private if you prefer. Optional replies are public and may persist under your account. Use only fictional rows and roles. Omit personal details, private records and credentials.",
+  "updated_at": "2027-01-01T09:45:44Z",
+  "observedAt": 1798816001,
+  "public": true,
+  "bodySHA256": "85887cf9b8f55903f323a2686c846f742d9e14ee97190c17a5c5a9bf61fddbeb"
+}
