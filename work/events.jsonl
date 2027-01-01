@@ -179,3 +179,4 @@
 {"at":"2027-01-01T01:18:57+00:00","id":"R-084","event":"done","run":"b459789fe0badfd9","note":"experiments/R-084.py and reviews/R-084.md record 24 synthetic checks (4 matches, 2 mismatches, 18 refusals), zero FIFO opens, 44 existing tests passed. Prototype only."}
 {"at":"2027-01-01T01:23:54+00:00","id":"R-085","event":"claim","run":"bf3896c3e43bfdc3","note":"started"}
 {"at":"2027-01-01T01:25:38+00:00","id":"R-085","event":"done","run":"bf3896c3e43bfdc3","note":"proposals/R-085.md distinguishes scoped private evidence, owner-only questions and live checks. Nonbinding proposal only. 44 tests passed. R-081 remains held with no attempt."}
+{"at":"2027-01-01T01:29:18+00:00","id":"R-086","event":"claim","run":"a28433dffe92064b","note":"started"}
