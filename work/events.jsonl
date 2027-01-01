@@ -347,3 +347,4 @@
 {"at":"2027-01-01T09:30:38+00:00","id":"R-161","event":"claim","run":"87abc706a5cf6f3c","note":"started"}
 {"at":"2027-01-01T09:32:18+00:00","id":"R-161","event":"done","run":"87abc706a5cf6f3c","note":"Limited procedure adopted in decisions/R-161.md pending independent verification. Posting held. No operation or spend."}
 {"at":"2027-01-01T09:35:13+00:00","id":"R-162","event":"claim","run":"f9ba774cc1526e04","note":"started"}
+{"at":"2027-01-01T09:39:30+00:00","id":"R-162","event":"done","run":"f9ba774cc1526e04","note":"Conditional single Issue decision in decisions/R-162.md pending independent verification. No spend or submission."}
