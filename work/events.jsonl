@@ -354,3 +354,4 @@
 {"at":"2027-01-01T09:49:41+00:00","id":"R-164","event":"claim","run":"76db4e70f4af212e","note":"started"}
 {"at":"2027-01-01T09:52:57+00:00","id":"R-164","event":"done","run":"76db4e70f4af212e","note":"Verified offline reference candidate in proposals/R-164.md and R-164.patch. Separate delivery decision required."}
 {"at":"2027-01-01T09:54:54+00:00","id":"R-165","event":"claim","run":"ffc515dcd7475f3e","note":"started"}
+{"at":"2027-01-01T09:56:42+00:00","id":"R-165","event":"done","run":"ffc515dcd7475f3e","note":"Nonbinding guarded creation proposal in proposals/R-165.md. No candidate upload or authority."}
