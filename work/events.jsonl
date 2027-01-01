@@ -474,3 +474,4 @@
 {"at":"2027-01-01T15:48:02+00:00","id":"R-217","event":"done","run":"39b211eefad9b07f","note":"Nonbinding intake proposal only. R-214 held. No slot consumed. See proposals/R-217.md."}
 {"at":"2027-01-01T15:52:49+00:00","id":"R-218","event":"claim","run":"35138c93816445fc","note":"started"}
 {"at":"2027-01-01T15:55:58+00:00","id":"R-218","event":"done","run":"35138c93816445fc","note":"Conditional first case decision. Effect requires both remote checks. No spend or dispatch. See decisions/R-218.md."}
+{"at":"2027-01-01T15:58:04+00:00","id":"R-219","event":"claim","run":"8af129fd4d02861d","note":"started"}
