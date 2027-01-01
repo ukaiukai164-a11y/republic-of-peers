@@ -154,3 +154,4 @@
 {"at":"2027-01-01T00:21:44+00:00","id":"R-072","event":"claim","run":"f39afd0aa4985291","note":"started"}
 {"at":"2027-01-01T00:23:44+00:00","id":"R-072","event":"done","run":"f39afd0aa4985291","note":"reviews/R-072.md records read-only findings. Both stages held. Candidate object availability, rules, attribution and impacts unresolved. 44 tests passed."}
 {"at":"2027-01-01T00:25:55+00:00","id":"R-073","event":"claim","run":"202657b8285c0230","note":"started"}
+{"at":"2027-01-01T00:27:59+00:00","id":"R-073","event":"done","run":"202657b8285c0230","note":"reviews/R-073.md compares three routes. All held. R-047 patch verified and 44 tests passed. No candidate operations."}
