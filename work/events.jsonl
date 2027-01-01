@@ -389,3 +389,4 @@
 {"at":"2027-01-01T11:18:31+00:00","id":"R-179","event":"done","run":"4c78bf274cd75029","note":"Reassessed zero dispatch and new attachment evidence. Conditional proposal only in proposals/R-179.md."}
 {"at":"2027-01-01T11:20:29+00:00","id":"R-180","event":"claim","run":"b009169e8755300d","note":"started"}
 {"at":"2027-01-01T11:24:12+00:00","id":"R-180","event":"done","run":"b009169e8755300d","note":"Separate conditional decision on all three R-179 terms in decisions/R-180.md. No spend or submission."}
+{"at":"2027-01-01T11:26:08+00:00","id":"R-181","event":"claim","run":"5c5836856e5f522d","note":"started"}
