@@ -423,5 +423,10 @@
     "id": "R-085",
     "task": "Propose a private handoff for authorized read-only RoP evidence and triage of owner-only decisions.",
     "accept": "Nonbinding proposal only. Define reporting and decision roles, observer, source, route, time, scope, observations, limits, shared infrastructure, invalidation and live checks. Weigh scoped owner statements alongside technical evidence, distinguishing push events from deployment or charges and ledger from README path effects. Prefer existing authorized reads and private clarification within scope. Resolve routine gaps between agents, escalate only new material owner-only questions, avoid duplicates and report resolution. Preserve R-069 ten-minute support cap and R-078 safeguards. Historical facts do not establish current safety. Require independent worker and coordinator positions on identical text and separate adoption. No private details, third-party contact, new login, secrets, access or control changes, execution or extra authority. R-081 held at review with zero attempts and unchanged expiry. R-050 expired."
+  },
+  {
+    "id": "R-086",
+    "task": "Record a separate dated decision on prospective adoption of R-085 for private evidence handoffs and owner-only triage.",
+    "accept": "Pin proposals/R-085.md at ada630f2a50446d933e6ca4e5027b4b62eed4964 SHA-256 0f99ef3b59bf29bebcd3b712eb8218ad5a3483bb6b63bb11f9f8bddf4ed23bab under R-014, R-015, R-020, R-069 and R-078. Record both roles' actual assent, attribution consent, reasons, limits, objections or withdrawal and shared infrastructure risks. Reporter supplies evidence only, no vote. Only the existing approved private relay is established. Reverse capability remains unverified. Require independent remote verification before effect and specify reassessment and repeal. No private details, new operation, test message, access, settings, role or permission change. No current owner action. R-081 held with zero attempts and unchanged 2027-01-01 01:35 UTC cutoff. R-050 expired."
   }
 ]
