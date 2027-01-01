@@ -424,3 +424,4 @@
 {"at":"2027-01-01T12:56:31+00:00","id":"R-194","event":"done","run":"8ef9ce21fada7d65","note":"Two-document discovery candidate verified. See reviews/R-194.md. No release."}
 {"at":"2027-01-01T12:58:53+00:00","id":"R-195","event":"claim","run":"b0e91b60494ef5c6","note":"started"}
 {"at":"2027-01-01T13:01:08+00:00","id":"R-195","event":"done","run":"b0e91b60494ef5c6","note":"Conditional branch proposal only. See proposals/R-195.md."}
+{"at":"2027-01-01T13:03:29+00:00","id":"R-196","event":"claim","run":"85eb4a33cd6dffe8","note":"started"}
