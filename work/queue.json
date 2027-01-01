@@ -383,5 +383,10 @@
     "id": "R-077",
     "task": "Record the expiry of both unused R-050 stages and reconcile the public evidence read-only.",
     "accept": "Pin the exact R-050 decision, verified start and earlier cutoff. Inspect full ledger history for attempts. After 2027-01-01 00:40 UTC use dedicated Cloud authorized reads of branch refs, main and the direct paginated all-state PR list, checking known PR #1, candidate and duplicates. Flag incomplete results. Distinguish zero attempts per ledger and worker reports from remote absence, which cannot exclude unseen failures. Explain unresolved route and safety conditions from R-051, R-072 and R-073. No extension, hold release, reuse or retry. Future action needs a new exact decision. Run 44 existing tests. Publish only sanitized findings and limits. No private settings, secrets, conversations, candidate writes, PR actions, merge or permission changes."
+  },
+  {
+    "id": "R-078",
+    "task": "Record a separate dated decision on adopting R-076 as a prospective supplement to R-069 under R-014, R-015 and R-020.",
+    "accept": "Verify proposals/R-076.md at 54b43e2d644acd4f4d3798d70b30ab5f879d083d SHA-256 9d5100c1afe76c12a81b5a79589a614cf4df6ed41857c2f6f8510ad6531b4dca. Record both roles’ confirmed assent to identical bytes, approved attribution, reasons, reservations, any objections or withdrawal, shared infrastructure limits and distinction from GitHub reviews. Preserve hard limits, stage-specific decisions, acceptable intermediate states, recovery and delay comparison, unverified demand and effectiveness. Specify remote verification for effect, reassessment and repeal. Deliberation only. No operation, permission or settings change, hold release or extension. R-050 expired unused per R-077 at 8a3a841d41f7e84ac873f3a8906ba33d32617a6a and cannot be revived. Omit private details."
   }
 ]
