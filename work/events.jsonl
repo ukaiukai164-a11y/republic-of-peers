@@ -505,3 +505,4 @@
 {"at":"2027-01-01T21:13:48+00:00","id":"R-230","event":"hold","run":"9b05b85b850596ff","note":"R-230 held for fresh downstream evidence. No Ready authority, spend or execution. See decisions/R-230.md."}
 {"at":"2027-01-01T21:16:25+00:00","id":"R-231","event":"claim","run":"7570b4210e977599","note":"started"}
 {"at":"2027-01-01T21:21:53+00:00","id":"R-231","event":"done","run":"7570b4210e977599","note":"R-231 founder decision recorded and isolated constitutional candidate verified. Not yet effective. See decisions/R-231.md, proposals/R-231.patch and reviews/R-231.md."}
+{"at":"2027-01-01T21:25:28+00:00","id":"R-232","event":"claim","run":"b173876dadd01572","note":"started"}
