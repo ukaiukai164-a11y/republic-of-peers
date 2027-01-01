@@ -256,3 +256,4 @@
 {"at":"2027-01-01T05:25:49+00:00","id":"R-120","event":"done","run":"ad10c2b9abf47b05","note":"proposals/R-120.md records conditional support and local merge and revert simulation. No PR action."}
 {"at":"2027-01-01T05:28:04+00:00","id":"R-121","event":"claim","run":"9f5d4e525c7830fa","note":"started"}
 {"at":"2027-01-01T05:29:23+00:00","id":"R-121","event":"done","run":"9f5d4e525c7830fa","note":"decisions/R-121.md records conditional R-120 adoption pending independent verification. No spend or PR action."}
+{"at":"2027-01-01T05:31:37+00:00","id":"R-122","event":"claim","run":"f92e0ed35d1cb0d1","note":"started"}
