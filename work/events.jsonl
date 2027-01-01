@@ -377,3 +377,4 @@
 {"at":"2027-01-01T10:42:54+00:00","id":"R-174","event":"claim","run":"17b77371c82ac025","note":"started"}
 {"at":"2027-01-01T10:44:52+00:00","id":"R-174","event":"done","run":"17b77371c82ac025","note":"Conditional ordinary merge proposal in proposals/R-174.md. No authority or submission."}
 {"at":"2027-01-01T10:47:00+00:00","id":"R-175","event":"claim","run":"2cc52dadb8adb669","note":"started"}
+{"at":"2027-01-01T10:50:27+00:00","id":"R-175","event":"done","run":"2cc52dadb8adb669","note":"Conditional ordinary merge decision in decisions/R-175.md pending independent remote verification. No spend or merge."}
