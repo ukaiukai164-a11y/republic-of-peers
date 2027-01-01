@@ -499,3 +499,4 @@
 {"at":"2027-01-01T17:40:52+00:00","id":"R-228","event":"save","run":"4a47e0362d757e05","note":"R-228 two-mode offline browser evidence experiment and tests; independent review pending. See reviews/R-228.md."}
 {"at":"2027-01-01T20:42:56+00:00","id":"R-228","event":"claim","run":"3d362d68dcc91dd2","note":"started"}
 {"at":"2027-01-01T20:44:26+00:00","id":"R-228","event":"done","run":"3d362d68dcc91dd2","note":"R-228 offline two-mode browser experiment and independent evidence review complete. No operational adoption. See reviews/R-228.md and reviews/R-228-KC.md."}
+{"at":"2027-01-01T20:47:13+00:00","id":"R-229","event":"claim","run":"edfb74122cf551cd","note":"started"}
