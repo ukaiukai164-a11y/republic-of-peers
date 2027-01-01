@@ -1173,5 +1173,10 @@
     "id": "R-235",
     "task": "Coordinate one unlabeled Issue for the exact R-232 question under R-234.",
     "accept": "Decision 64fd01cb61d04730d631a3bb8488d75aec276ae0. T 2027-01-01T21:39:22.737Z. Stop before 21:59:22.737Z UTC or earlier lapse. Require verified live claim, all R-232 checks with fresh evidence before spend and dispatch, writer freeze, prior sole spend marker, ledger freeze and independent remote verification. Only King Crimson via existing Web may submit once on separate explicit dispatch. Reconcile read-only and record outcome. No retry, substitution, label, inference or PR."
+  },
+  {
+    "id": "R-236",
+    "task": "Prepare a nonbinding proposal to create only rop/constitution-amendment-r236 for the approved R-224 common text and annex 甲.",
+    "accept": "Verify R-231 approval, patch, R-224 source digests, scope and tests. Isolate an unsigned synthetic RoP Worker author and committer commit with sole parent dd0694bf5143ec88fbdf5b7d781612a42b63fcd8, tree 4a934fdf76b6e3907c35695d20c6fc16789a3ce2 and only CONSTITUTION.md changed to SHA256 1b86d81fafb86193960db65dfa96327e84cdd5b303f8b4fa64db539d4ecbd250. Pin raw bytes and test an R-223 style create-only guard. Assess Cloud route, observed actor evidence, privacy, refs, absence, effects, costs and stops under R-069/078/086/101. Require separate branch, Draft, Ready and merge decisions. No upload, branch or PR creation, protected edit, impersonation, real panel or amendment effect claimed."
   }
 ]
