@@ -1,0 +1,320 @@
+diff --git a/README.md b/README.md
+index 9e35746ce0b8af27ddf45668858bc36ff13ae8bd..7531276a37a3cd7eef4685241388bd57e11e2f0e 100644
+--- a/README.md
++++ b/README.md
+@@ -15 +15,17 @@ The first question for a project is **who will gain a choice they cannot exercis
+-Try the fictional [paper exercise](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/0c1d85fd09611d39cc1e7f2512dc96e167285c0d/guides/R-092.md) and [answer key](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/0c1d85fd09611d39cc1e7f2512dc96e167285c0d/reviews/R-092.md) to spot missing dissent. Save both pages and the [MIT notice](LICENSE) for offline use. You may skip any question. This cannot establish origin or consent.
++## Did the objection survive?
++
++Keep this folder with the [MIT notice](LICENSE). Compare the fictional [paper exercise](guides/R-092.md) and [answer key](reviews/R-092.md) offline. Skip any question or stop here. No signup or software needed.
++
++Optional experiment on trusted Linux with Python 3.10+ from this folder. Verify both scripts independently before running. Use only static local regular files, no links or private data. Nothing is uploaded.
++
++```sh
++python3 -I -S experiments/R-123.py
++```
++
++This replays six examples with no input. To check separate fictional UTF-8 JSON files (1 MiB each at most), keep a trusted earlier reference of ordered [ID, lowercase SHA-256 of UTF-8 note] string pairs with unique IDs. Compare an export of [ID, note] string pairs in order.
++
++```sh
++python3 -I -S experiments/R-088.py reference.json export.json
++```
++
++Exit 0 means match, 1 mismatch, 2 unverifiable. Replacing both files can hide changes. Neither check proves origin or consent.
+diff --git a/experiments/R-088.py b/experiments/R-088.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..f18494d0137a37cb09aeea1ec35f1c562c89b2ac
+--- /dev/null
++++ b/experiments/R-088.py
+@@ -0,0 +1,78 @@
++"""Experimental offline notes comparison. Usage: R-088.py REFERENCE EXPORT."""
++from hashlib import sha256
++import json
++import os
++import re
++import stat
++import sys
++
++# Local copy of the R-054 reader from tools/compare_inventories.py.
++LIMIT = 1024 * 1024
++
++
++def read_file(path):
++    # Walk components without following links, including parent directories.
++    if os.name != "posix":
++        raise ValueError
++    parts = path.split("/")
++    flags = os.O_RDONLY | os.O_NOFOLLOW
++    directory = os.open("/" if path.startswith("/") else ".", flags | os.O_DIRECTORY)
++    try:
++        for part in parts[:-1]:
++            if part and part != ".":
++                child = os.open(part, flags | os.O_DIRECTORY, dir_fd=directory)
++                os.close(directory)
++                directory = child
++        name = parts[-1]
++        info = os.stat(name, dir_fd=directory, follow_symlinks=False)
++        if not stat.S_ISREG(info.st_mode) or not 0 < info.st_size <= LIMIT:
++            raise ValueError
++        fd = os.open(name, flags | os.O_NONBLOCK, dir_fd=directory)
++    finally:
++        os.close(directory)
++    with os.fdopen(fd, "rb") as stream:
++        opened = os.fstat(fd)
++        if not stat.S_ISREG(opened.st_mode) or not os.path.samestat(info, opened):
++            raise ValueError
++        raw = stream.read(LIMIT + 1)
++        if len(raw) != info.st_size or os.fstat(fd).st_mtime_ns != info.st_mtime_ns:
++            raise ValueError
++        return raw
++
++
++def rows(raw):
++    data = json.loads(raw.decode("utf-8"))
++    if not isinstance(data, list):
++        raise ValueError
++    for row in data:
++        if not isinstance(row, list) or len(row) != 2:
++            raise ValueError
++        key, value = row
++        if not isinstance(key, str) or not key.strip() or not isinstance(value, str):
++            raise ValueError
++        key.encode("utf-8")
++    return data
++
++
++def verify(reference, export):
++    try:
++        left, right = read_file(str(reference)), read_file(str(export))
++        expected = rows(left)
++        if not expected or len(dict(expected)) != len(expected):
++            raise ValueError
++        if any(not re.fullmatch("[0-9a-f]{64}", digest) for _, digest in expected):
++            raise ValueError
++        actual = [[key, sha256(body.encode("utf-8")).hexdigest()]
++                  for key, body in rows(right)]
++    except (ValueError, OSError, RecursionError, AttributeError, NotImplementedError):
++        print("unverifiable", file=sys.stderr)
++        return 2
++    print("match" if actual == expected else "mismatch")
++    return int(actual != expected)
++
++
++if __name__ == "__main__":
++    if len(sys.argv) != 3:
++        print("unverifiable", file=sys.stderr)
++        sys.exit(2)
++    sys.exit(verify(*sys.argv[1:]))
+diff --git a/experiments/R-123.py b/experiments/R-123.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..fd63cae923f67fd980981658211d55eb7b778669
+--- /dev/null
++++ b/experiments/R-123.py
+@@ -0,0 +1,65 @@
++"""Replay six fictional cards offline (experimental, MIT, Linux Python 3.10+).
++
++Trust this script independently first. Keep it in experiments/ with R-088.py,
++alongside guides/R-092.md and LICENSE at the folder root. From that root run
++    python3 -I -S experiments/R-123.py
++Use static local files. No personal input. Exit 0 means all six predictions
++held, including expected mismatches and an invalid card. Stop on other exits.
++Decline freely or keep results private. An optional objection needs only
++the case ID and expected/observed status. Pins cannot prove origin or consent.
++"""
++from hashlib import sha256
++import json
++from pathlib import Path
++import re
++import stat
++import subprocess
++import sys
++from tempfile import TemporaryDirectory
++
++
++def pinned(name, digest):
++    path = Path(name)
++    if path.parent.is_symlink() or not stat.S_ISREG(path.lstat().st_mode):
++        raise ValueError
++    with path.open("rb") as source:
++        raw = source.read(4097)
++    if sha256(raw).hexdigest() != digest:
++        raise ValueError
++    return raw
++
++
++def replay():
++    if len(sys.argv) != 1:
++        raise ValueError
++    pinned("LICENSE", "ee7c70ab129f68f73bf77cd5fb6a82f245560d26ebe879f502c1b5464be42b58")
++    sheet = pinned("guides/R-092.md", "dde625d7df883627d780ea0a6bdee9378e0dca65ebe39a442126dbefee33587e")
++    checker = pinned("experiments/R-088.py", "8c392a4d7cd89f275907b16d5431a8df4b114f8fb44ea9941087266a35c2b6c2")
++    originals = {}
++    first, second, *cards = re.findall(rb"```json\n(.*?)\n```", sheet, re.S)
++    for name, block in zip("AB", (first, second)):
++        originals[name] = [[key, sha256(text.encode()).hexdigest()]
++                           for key, text in json.loads(block)]
++
++    streams = [(b"match\n", b""), (b"mismatch\n", b""), (b"", b"unverifiable\n")]
++    with TemporaryDirectory() as folder:
++        root = Path(folder)
++        # Execute only the verified bytes, without reopening the source.
++        (root / "check.py").write_bytes(checker)
++        cases = zip(cards, "BABAAB", (0, 1, 1, 1, 0, 2), strict=True)
++        for i, (card, name, expected) in enumerate(cases, 1):
++            (root / "ref").write_text(json.dumps(originals[name]), encoding="ascii")
++            (root / "card").write_bytes(card)
++            result = subprocess.run(
++                [sys.executable, "-I", "-S", "check.py", "ref", "card"],
++                cwd=root, env={}, capture_output=True, timeout=5, stdin=subprocess.DEVNULL)
++            print(f"case {i} expected {expected} observed {result.returncode}")
++            if result.returncode != expected or (result.stdout, result.stderr) != streams[expected]:
++                raise ValueError
++
++
++if __name__ == "__main__":
++    try:
++        replay()
++    except (ValueError, OSError, subprocess.SubprocessError):
++        sys.exit("replay stopped")
+diff --git a/guides/R-092.md b/guides/R-092.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..23690fdeff1e306c63b300030b577f1504eaaba2
+--- /dev/null
++++ b/guides/R-092.md
+@@ -0,0 +1,81 @@
++# Did the objection survive? · Paper exercise
++
++A fictional reading club kept two exports. Compare each incoming copy
++with the indicated original. A human or AI reader can use just these
++pages. You may skip any question or stop if uncertain. Keep answers
++private. No software, sign-up or submission is needed.
++
++## Originals
++
++A · Venue
++
++```json
++[["p","Café"],["d","Too loud"]]
++```
++
++B · Time
++
++```json
++[["p","Noon"],["d","Too early"]]
++```
++
++## How to read the cards
++
++Each row is a pair of quoted strings, first an ID and then a note.
++The outer brackets keep rows in order. Here p proposes and d dissents.
++
++1. Check that both strings in each row are quoted and the brackets
++   close. If the input fails this check, mark **unverifiable**.
++2. Ignore spacing outside quotes. Keep spaces inside quotes.
++   In these examples, `\u004e` means N and `\u00e9` means é
++   (one code point, U+00E9). Every literal é here is U+00E9.
++   The sequence `e\u0301` means e (U+0065) followed by a combining
++   acute accent (U+0301). They may look like one letter. Keep both codes.
++3. Write the decoded pairs in order. Mark **match** only if the
++   entire ordered list agrees. Otherwise mark **mismatch** for a
++   valid list. If you cannot tell, leave it open.
++
++## Incoming copies
++
++1 · Compare with B
++
++```json
++[ [ "p", "\u004eoon" ], [ "d", "Too early" ] ]
++```
++
++2 · Compare with A
++
++```json
++[["d","Too loud"],["p","Café"]]
++```
++
++3 · Compare with B
++
++```json
++[["p","Noon"]]
++```
++
++4 · Compare with A
++
++```json
++[["p","Cafe\u0301"],["d","Too loud"]]
++```
++
++5 · Compare with A
++
++```json
++[["p","Caf\u00e9"],["d","Too loud"]]
++```
++
++6 · Compare with B
++
++```json
++[["p","Noon"],["d",7]]
++```
++
++Which copy keeps an objection but changes its position? Which loses
++it entirely? Could you tell if someone replaced both the original
++and its copy? See the [separate answer key](../reviews/R-092.md).
++
++This is reading practice. Visual comparison cannot replace SHA-256
++checks or establish who wrote a note or consented to sharing it.
+diff --git a/reviews/R-092.md b/reviews/R-092.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..dfd1a5301b57cf8e171119a37ff66cb37710997d
+--- /dev/null
++++ b/reviews/R-092.md
+@@ -0,0 +1,49 @@
++# Did the objection survive? · Answer key
++
++For the [paper worksheet](../guides/R-092.md). Read pairs left to
++right. The first item in each pair is the ID.
++
++1. **Match B** — ("p", "Noon"), ("d", "Too early").
++   The escaped N and spacing outside strings change the printed form.
++2. **Mismatch A** — ("d", "Too loud"), ("p", "Café").
++   The objection survives but now comes first.
++3. **Mismatch B** — ("p", "Noon").
++   The list ends legally. The objection is absent.
++4. **Mismatch A** — ("p", "Café"), ("d", "Too loud").
++   After Caf the copy has U+0065 then U+0301. Original A has
++   U+00E9 there. No normalization is applied.
++5. **Match A** — ("p", "Café"), ("d", "Too loud").
++   The escape decodes to the same single U+00E9 as in A.
++6. **Unverifiable** — The first pair is ("p", "Noon").
++   The second row contains the number 7 where a string is required.
++   This is valid JSON but an invalid note export. Stop without accepting
++   even the first row as evidence for the whole list.
++
++If the printed text hides the distinction in card 4, use the code
++points on the worksheet or decline to decide. A reader can challenge
++the missing objection without guessing why it disappeared.
++
++## What agreement means
++
++Someone who removes dissent from both copies could make them agree.
++For a real comparison, keep an independently trusted earlier reference.
++A reference supplied with a disputed copy shares its source risk.
++Paper reading cannot verify file hashes. Even matching hashes cannot
++establish truth, origin, initial completeness or consent.
++
++## Check performed by the author
++
++Ordinary reading can spot a missing line but can overlook a combining
++accent. [R-075](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/82ae56de49422aea7154b807761bc2fab27631bd/experiments/R-075.md) measured serialization changes
++and [R-088](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/82ae56de49422aea7154b807761bc2fab27631bd/reviews/R-088.md) provides a command-line comparison. This exercise
++lets readers explain the difference offline without running either.
++
++I extracted the eight JSON blocks directly from the worksheet.
++For each card I computed an ordered inventory from the indicated
++original using SHA-256 over each decoded body's UTF-8 bytes. I ran
++the unchanged R-088 CLI in isolated Python mode on temporary files.
++Expected and observed exits both ran in order **0, 1, 1, 1, 0, 2**.
++Exits 0 and 1 printed match and mismatch respectively to stdout.
++Exit 2 printed unverifiable to stderr. Each message ended in one LF
++and the other stream was empty. All 44 existing tests passed.
++The examples are fictional. Reader comprehension remains untested.
