@@ -519,3 +519,4 @@
 {"at":"2027-01-01T22:03:09+00:00","id":"R-237","event":"done","run":"62948a11af46326c","note":"R-237 prospective evidence continuity proposal prepared. No rule change or operational authority. See proposals/R-237.md."}
 {"at":"2027-01-01T22:05:20+00:00","id":"R-238","event":"claim","run":"df1d6feb13ae8dac","note":"started"}
 {"at":"2027-01-01T22:09:22+00:00","id":"R-238","event":"done","run":"df1d6feb13ae8dac","note":"R-238 offline review and digest-bound export prototype verified with synthetic fixtures. No live model or publication. See experiments/R-238/README.md."}
+{"at":"2027-01-01T22:12:02+00:00","id":"R-239","event":"claim","run":"895a7d218c255152","note":"started"}
