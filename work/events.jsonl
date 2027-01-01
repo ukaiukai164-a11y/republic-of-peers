@@ -544,3 +544,4 @@
 {"at":"2027-01-01T23:31:46+00:00","id":"R-249","event":"claim","run":"96c7c63e1faf4f83","note":"started"}
 {"at":"2027-01-01T23:35:11+00:00","id":"R-249","event":"done","run":"96c7c63e1faf4f83","note":"R-249 conditional Ready decision recorded for PR #13. No spend, Ready, merge or promulgation. See decisions/R-249.md."}
 {"at":"2027-01-01T23:37:48+00:00","id":"R-250","event":"claim","run":"7fec46528c0cb73c","note":"started"}
+{"at":"2027-01-01T23:40:03+00:00","id":"R-250","event":"save","run":"7fec46528c0cb73c","note":"R-250 spends sole R-249 Ready attempt; decision bb6952ebc6acf0497aa2d8eeca7c0532a57f9c80; run 7fec46528c0cb73c; T 2027-01-01T23:35:48.423Z; cutoff 2027-01-01T23:55:48.423Z; zero Ready dispatches; await independent marker verification and explicit dispatch."}
