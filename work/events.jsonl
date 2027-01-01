@@ -313,3 +313,4 @@
 {"at":"2027-01-01T08:03:23+00:00","id":"R-146","event":"claim","run":"b04849a57a9e9f06","note":"started"}
 {"at":"2027-01-01T08:05:16+00:00","id":"R-146","event":"done","run":"b04849a57a9e9f06","note":"proposals/R-146.md and R-146.patch document direct offline comparison and input limits."}
 {"at":"2027-01-01T08:08:12+00:00","id":"R-147","event":"claim","run":"745e4dbe77b4b4f6","note":"started"}
+{"at":"2027-01-01T08:10:16+00:00","id":"R-147","event":"done","run":"745e4dbe77b4b4f6","note":"proposals/R-147.md records local collision tests and conditional creation only."}
