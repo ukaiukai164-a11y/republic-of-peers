@@ -408,5 +408,10 @@
     "id": "R-082",
     "task": "Read-only R-081 preflight for ordinary existing rop/work README FF.",
     "accept": "Pin 67b6abad7c722a23e5057573484e959a346bf078. Check work rules, rights, origin, route, sole writer, prior candidate and attempts, README pins, synthetic metadata privacy, triggers vs ledger, CI, deployments, hooks, integrations, effects and cost. Dedicated Cloud authorized reads only, no credential extraction or repeating denied reads without new evidence. Separate facts and inference. Prior pushes insufficient. Sanitize review, privately identify gaps and resolver. 44 tests. Hold unresolved at 01:20 UTC on 2027-01-01, redirect R-079, expiry 01:35 UTC. Fresh claim and gates later. No spend, edits, creation, PR, CI, settings, merge or release. R-050 expired."
+  },
+  {
+    "id": "R-083",
+    "task": "Assess offline resource bounds for readers checking received public notes using small synthetic files.",
+    "accept": "Review existing coverage and compare whole-file reads in check_export.py and make_inventory.py with the R-054 inventory comparator's 1 MiB bound. Check for explicit limits. Use a few harmless local repeated-text fixtures around 32 KiB, 512 KiB and 1 MiB, at most 2 MiB per file. No stress or exhaustion tests. Record actual sizes, CLI statuses, output byte counts and body leakage checks. Report timing or memory only if measured. Propose offline acceptance criteria for human and AI readers and justify any suggested size cap. State assumptions and limits without guarantees for huge files or hostile environments. Run 44 existing tests. Report only, no real data, external operations, tool, candidate or README changes. R-081 stays held with zero attempts and R-050 expired."
   }
 ]
