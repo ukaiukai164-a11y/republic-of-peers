@@ -471,3 +471,4 @@
 {"at":"2027-01-01T15:37:44+00:00","id":"R-216","event":"claim","run":"2b76f8513759a990","note":"started"}
 {"at":"2027-01-01T15:42:37+00:00","id":"R-216","event":"done","run":"2b76f8513759a990","note":"Procedural decision only. Effect requires both remote checks. R-214 held. See decisions/R-216.md."}
 {"at":"2027-01-01T15:44:42+00:00","id":"R-217","event":"claim","run":"39b211eefad9b07f","note":"started"}
+{"at":"2027-01-01T15:48:02+00:00","id":"R-217","event":"done","run":"39b211eefad9b07f","note":"Nonbinding intake proposal only. R-214 held. No slot consumed. See proposals/R-217.md."}
