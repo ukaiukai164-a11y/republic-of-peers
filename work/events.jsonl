@@ -530,3 +530,4 @@
 {"at":"2027-01-01T22:44:18+00:00","id":"R-243","event":"claim","run":"5d4dd783bf0e2066","note":"started"}
 {"at":"2027-01-01T22:47:12+00:00","id":"R-243","event":"done","run":"5d4dd783bf0e2066","note":"R-243 conditional branch-only decision recorded. No spend or execution. See decisions/R-243.md."}
 {"at":"2027-01-01T22:49:17+00:00","id":"R-244","event":"claim","run":"504306f2d3851065","note":"started"}
+{"at":"2027-01-01T22:52:51+00:00","id":"R-244","event":"save","run":"504306f2d3851065","note":"R-244 spends sole R-243 branch attempt; decision f333d2b1a2dfd110b9ba3dfaead919157861aed6; run 504306f2d3851065; T 2027-01-01T22:47:39.513Z; cutoff 2027-01-01T23:07:39.513Z; zero candidate dispatches; await independent marker verification and explicit dispatch."}
