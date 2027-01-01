@@ -400,3 +400,4 @@
 {"at":"2027-01-01T11:49:56+00:00","id":"R-184","event":"done","run":"eb391224cad8bd8b","note":"Hold recorded in decisions/R-184.md pending current dedicated push actor evidence. No authority."}
 {"at":"2027-01-01T11:52:53+00:00","id":"R-185","event":"claim","run":"42d9b00fb0e2f3ec","note":"started"}
 {"at":"2027-01-01T11:56:02+00:00","id":"R-185","event":"done","run":"42d9b00fb0e2f3ec","note":"Conditional decision in decisions/R-185.md pending independent remote verification. No spend or upload."}
+{"at":"2027-01-01T11:58:11+00:00","id":"R-186","event":"claim","run":"3da224bda0f7b9d8","note":"started"}
