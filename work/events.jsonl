@@ -365,3 +365,4 @@
 {"at":"2027-01-01T10:14:45+00:00","id":"R-169","event":"claim","run":"7bd5844a7ed2a2b6","note":"started"}
 {"at":"2027-01-01T10:17:42+00:00","id":"R-169","event":"done","run":"7bd5844a7ed2a2b6","note":"Conditional Draft decision in decisions/R-169.md awaiting independent remote verification. No spend or submission."}
 {"at":"2027-01-01T10:19:36+00:00","id":"R-170","event":"claim","run":"ab64b057181f2b47","note":"started"}
+{"at":"2027-01-01T10:22:14+00:00","id":"R-170","event":"save","run":"ab64b057181f2b47","note":"R-169 run ab64b057181f2b47 T=2027-01-01T10:18:07Z cutoff=2027-01-01T10:38:07Z sole KC Web Draft attempt spent before dispatch, no execution reported"}
