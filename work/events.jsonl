@@ -225,3 +225,4 @@
 {"at":"2027-01-01T03:41:44+00:00","id":"R-107","event":"claim","run":"fcc3b12a193ad593","note":"started"}
 {"at":"2027-01-01T03:45:33+00:00","id":"R-107","event":"done","run":"fcc3b12a193ad593","note":"decisions/R-107.md records conditional stage two pending independent verification. No spend or dispatch. 44 tests passed."}
 {"at":"2027-01-01T03:47:50+00:00","id":"R-108","event":"claim","run":"3b9d8a986c8bf9ae","note":"started"}
+{"at":"2027-01-01T03:52:54+00:00","id":"R-108","event":"save","run":"3b9d8a986c8bf9ae","note":"R-107 run 3b9d8a986c8bf9ae T=2027-01-01T03:46:02Z cutoff=2027-01-01T04:06:02Z sole attempt spent before dispatch, no execution reported"}
