@@ -22,7 +22,7 @@ Optional experiment on trusted Linux with Python 3.10+ from this folder. Verify 
 python3 -I -S experiments/R-123.py
 ```
 
-This replays six examples with no input. To check separate fictional UTF-8 JSON files (1 MiB each at most), keep a trusted earlier reference of ordered [ID, lowercase SHA-256 of UTF-8 note] string pairs with unique IDs. Compare an export of [ID, note] string pairs in order.
+This replays six examples with no input. To check separate fictional UTF-8 JSON files (1 MiB each at most), keep a trusted earlier nonempty reference array of ordered [ID, lowercase SHA-256 of UTF-8 note] string pairs with unique IDs. Compare an export of [ID, note] string pairs in order. IDs in both arrays must contain a non-whitespace character. Duplicate IDs invalidate the reference. An otherwise valid export with repeated IDs or no rows gives a mismatch.
 
 ```sh
 python3 -I -S experiments/R-088.py reference.json export.json
@@ -30,7 +30,28 @@ python3 -I -S experiments/R-088.py reference.json export.json
 
 Exit 0 means match, 1 mismatch, 2 unverifiable. Replacing both files can hide changes. Neither check proves origin or consent.
 
+### Try one objection
+
+From this folder on the trusted system above, read the block first. Paste it once into a Linux shell. A fresh temporary folder holds only fictional files. The reference fixes one note, `No` (no newline). Predict what happens when the export loses that note or its ID becomes blank.
+
+```sh
+(
+  d=$(mktemp -d) || exit 1
+  printf '%s\n' '[["vote","1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d"]]' > "$d/ref" || exit 1
+  for rows in '[["vote","No"]]' '[]' '[[" ","No"]]'; do
+    printf '%s\n' "$rows" > "$d/out" || exit 1
+    status=0
+    python3 -I -S experiments/R-088.py "$d/ref" "$d/out" || status=$?
+    echo "exit $status"
+  done
+)
+```
+
+Expect `match` (0), then `mismatch` (1, missing objection), then `unverifiable` (2 on stderr, invalid ID). Treat other results as inconclusive. The two practice files remain in temporary storage. Keep a counterexample privately if you like. To share one voluntarily, give only the example version, fictional change, expected and actual result.
+
 ## 共和国に参加する
+
+初めての方は、すぐ上の「Try one objection」で、架空の反対意見が消えた場合（1）と、ID が空白で検証できない場合（2）を比べられます。手元で試すだけでも、紙の問題だけでも構いません。
 
 私たちは、少数の者がすべての人の生き方を決められる社会を防ぐために、個人が実際に使える選択肢を増やします。参加したい人は、いま誰が何を選べずにいるか、ほかの方法を試すと何が変わるかを Issue や Pull Request で教えてください。再現できる反例も歓迎します。実名、私的な会話、秘密鍵などを公開する必要はありません。
 
