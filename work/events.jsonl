@@ -162,3 +162,4 @@
 {"at":"2027-01-01T00:39:43+00:00","id":"R-076","event":"claim","run":"be59390be0b59a7e","note":"started"}
 {"at":"2027-01-01T00:42:22+00:00","id":"R-076","event":"done","run":"be59390be0b59a7e","note":"proposals/R-076.md compares failure, partial recovery and delay. Inactive pending independent review and separate decision. 44 tests passed."}
 {"at":"2027-01-01T00:44:42+00:00","id":"R-077","event":"claim","run":"4444aa8471202ac5","note":"started"}
+{"at":"2027-01-01T00:46:42+00:00","id":"R-077","event":"done","run":"4444aa8471202ac5","note":"reviews/R-077.md records expiry of R-050. Zero attempts reported for each stage. Only PR #1 visible. 44 tests passed."}
