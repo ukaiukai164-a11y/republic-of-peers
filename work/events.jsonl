@@ -146,3 +146,4 @@
 {"at":"2027-01-01T00:01:09+00:00","id":"R-068","event":"claim","run":"2a41b49682e75888","note":"started"}
 {"at":"2027-01-01T00:03:18+00:00","id":"R-068","event":"done","run":"2a41b49682e75888","note":"proposals/R-068.md compares reads, necessary operations and isolated probes against R-051 and R-022. Proposal only. No adoption or execution. Both R-050 holds and expiry unchanged."}
 {"at":"2027-01-01T00:06:49+00:00","id":"R-069","event":"claim","run":"7b050d8ab43c0630","note":"started"}
+{"at":"2027-01-01T00:08:18+00:00","id":"R-069","event":"done","run":"7b050d8ab43c0630","note":"decisions/R-069.md records the standing procedure only. No execution authority. Both R-050 stages remain held."}
