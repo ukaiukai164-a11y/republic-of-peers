@@ -491,3 +491,4 @@
 {"at":"2027-01-01T17:00:03+00:00","id":"R-226","event":"claim","run":"14ba4d53330db8da","note":"started"}
 {"at":"2027-01-01T17:03:29+00:00","id":"R-226","event":"release","run":"14ba4d53330db8da","note":"R-225 run 14ba4d53330db8da T=2027-01-01T16:58:18.534Z cutoff=2027-01-01T17:18:18.534Z sole attempt spent before dispatch, no execution reported"}
 {"at":"2027-01-01T17:09:57+00:00","id":"R-226","event":"claim","run":"3a69a1720c2502d9","note":"started"}
+{"at":"2027-01-01T17:14:01+00:00","id":"R-226","event":"hold","run":"3a69a1720c2502d9","note":"Administrative hold only. R-225 spent, zero candidate dispatches. Never retry R-226 or reuse authority. See reviews/R-226.md."}
