@@ -380,3 +380,4 @@
 {"at":"2027-01-01T10:50:27+00:00","id":"R-175","event":"done","run":"2cc52dadb8adb669","note":"Conditional ordinary merge decision in decisions/R-175.md pending independent remote verification. No spend or merge."}
 {"at":"2027-01-01T10:52:36+00:00","id":"R-176","event":"claim","run":"55d4f293d683a45e","note":"started"}
 {"at":"2027-01-01T10:55:14+00:00","id":"R-176","event":"save","run":"55d4f293d683a45e","note":"R-175 run 55d4f293d683a45e T=2027-01-01T10:50:56Z cutoff=2027-01-01T11:10:56Z sole KC Web merge attempt spent before dispatch, no execution reported"}
+{"at":"2027-01-01T10:59:28+00:00","id":"R-176","event":"done","run":"55d4f293d683a45e","note":"Held before Confirm. Zero merge submissions. R-175 consumed, no retry. See reviews/R-176.md."}
