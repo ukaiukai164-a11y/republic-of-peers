@@ -434,3 +434,4 @@
 {"at":"2027-01-01T13:26:19+00:00","id":"R-199","event":"claim","run":"e0e8a54bd89dafc5","note":"started"}
 {"at":"2027-01-01T13:29:52+00:00","id":"R-199","event":"done","run":"e0e8a54bd89dafc5","note":"Conditional decision in decisions/R-199.md. No submission."}
 {"at":"2027-01-01T13:33:26+00:00","id":"R-200","event":"claim","run":"e55685978994082a","note":"started"}
+{"at":"2027-01-01T13:36:25+00:00","id":"R-200","event":"save","run":"e55685978994082a","note":"R-199 run e55685978994082a T=2027-01-01T13:30:21Z cutoff=2027-01-01T13:50:21Z sole KC Web Draft attempt spent before dispatch, no execution reported"}
