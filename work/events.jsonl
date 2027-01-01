@@ -159,3 +159,4 @@
 {"at":"2027-01-01T00:32:07+00:00","id":"R-074","event":"done","run":"0aa7ac7c8af34c97","note":"experiments/R-074.md records 20 source matches and 9-file walkthrough check exits 0/0, 0/1, 0/0. Both references unchanged. 44 tests passed."}
 {"at":"2027-01-01T00:34:28+00:00","id":"R-075","event":"claim","run":"c85a48c3811ef2ab","note":"started"}
 {"at":"2027-01-01T00:36:25+00:00","id":"R-075","event":"done","run":"c85a48c3811ef2ab","note":"experiments/R-075.md and R-075.py: nine synthetic Unicode cases matched expected CLI outputs, exit codes and raw digest comparisons. 44 tests passed."}
+{"at":"2027-01-01T00:39:43+00:00","id":"R-076","event":"claim","run":"be59390be0b59a7e","note":"started"}
