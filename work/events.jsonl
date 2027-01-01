@@ -520,3 +520,4 @@
 {"at":"2027-01-01T22:05:20+00:00","id":"R-238","event":"claim","run":"df1d6feb13ae8dac","note":"started"}
 {"at":"2027-01-01T22:09:22+00:00","id":"R-238","event":"done","run":"df1d6feb13ae8dac","note":"R-238 offline review and digest-bound export prototype verified with synthetic fixtures. No live model or publication. See experiments/R-238/README.md."}
 {"at":"2027-01-01T22:12:02+00:00","id":"R-239","event":"claim","run":"895a7d218c255152","note":"started"}
+{"at":"2027-01-01T22:16:11+00:00","id":"R-239","event":"done","run":"895a7d218c255152","note":"R-239 offline authorization and replay gate verified with synthetic local state. No live model dispatch. See experiments/R-239/README.md."}
