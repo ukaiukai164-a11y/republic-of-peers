@@ -10,16 +10,26 @@ h1{line-height:1.1;letter-spacing:-.035em}small{font-weight:700;letter-spacing:.
 label{display:block;background:white;border:1px solid #b9cbc4;border-radius:.6rem;padding:1rem;margin:.8rem 0;font-weight:650}
 input{display:block;font:inherit;font-weight:400;margin-top:.6rem;max-width:100%}
 button,output{font:bold 1.1rem system-ui;padding:.7rem 1rem}
-button{border:none;border-radius:.45rem;background:#15564d;color:white;cursor:pointer}
+button{margin:.2rem 0;border:none;border-radius:.45rem;background:#15564d;color:white;cursor:pointer}
 button:disabled{opacity:.6}output{display:inline-block}details{margin:1.5rem 0}summary{cursor:pointer}
 </style>
 <main>
 <small>OFFLINE / R-177</small>
 <h1>Compare public notes</h1>
+<h2>Practice · 架空の例</h2>
+<p>Try one fictional objection. Practice ignores selected files.<br>
+<span lang="ja">架空の反対意見を比較します。選択したファイルは使いません。</span></p>
+<button id="original">Original 原本</button>
+<button id="missing">Missing 欠落</button>
+<button id="invalid">Blank ID 空白ID</button>
+<p><output id="practice" aria-live="polite"></output></p>
+<p>0 match 一致 · 1 mismatch 相違 · 2 unverifiable 検証不能</p>
+<h2>Selected files · 選択ファイル</h2>
+<p lang="ja">架空の公開データのみ。比較ボタンを押すと読み込みます。</p>
 <p>Use fictional public data only. Select two UTF-8 JSON files, up to 1 MiB each. Keep the earlier reference separately. Replacing both files can hide a missing note.</p>
 <label>1 · Earlier reference (ID, SHA-256)<input type="file" id="ref"></label>
 <label>2 · Later export (ID, note)<input type="file" id="exp"></label>
-<button id="go" disabled>Compare</button><output aria-live="polite" id="result"></output>
+<button id="go" disabled>Compare 比較</button><output aria-live="polite" id="result"></output>
 <noscript>unverifiable</noscript>
 <details><summary>Format and results</summary>
 <p>Use an array of two-string arrays with nonblank IDs. The reference needs at least one row, unique IDs and 64 lowercase hexadecimal digits per digest.</p>
@@ -74,18 +84,50 @@ async function compare(reference, exported) {
 <script>
 "use strict";
 const [ref, exp, go, result] = ["ref","exp","go","result"].map(id => document.getElementById(id));
-for (const field of [ref, exp]) field.onchange = () => {
-  result.textContent = "";
-  go.disabled = !(ref.files.length && exp.files.length);
+const practice = document.getElementById("practice");
+const words = ["match","mismatch","unverifiable"];
+let version = 0;
+let selected = false;
+function reset() {
+  result.textContent = practice.textContent = "";
+  go.disabled = !selected;
+  return ++version;
+}
+for (const field of [ref, exp]) field.oninput = field.onchange = () => {
+  selected = ref.files.length === 1 && exp.files.length === 1;
+  reset();
 };
 go.onclick = async () => {
-  ref.disabled = exp.disabled = go.disabled = true;
-  result.textContent = "unverifiable";
-  try {
-    result.textContent = await compare(ref.files[0], exp.files[0]);
-  } finally {
-    ref.disabled = exp.disabled = go.disabled = false;
-  }
+  const ticket = reset();
+  if (!selected) return;
+  go.disabled = true;
+  let word = words[2];
+  const guarded = file => ({
+    size: file.size,
+    arrayBuffer() {
+      if (ticket !== version) throw Error();
+      return file.arrayBuffer();
+    }
+  });
+  try { word = await compare(guarded(ref.files[0]), guarded(exp.files[0])); } catch {}
+  if (ticket !== version) return;
+  result.textContent = word;
+  go.disabled = false;
 };
+function example(key) {
+  const reference = [["a","1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d"]];
+  const exported = key === "missing" ? [] : [[key === "invalid" ? " " : "a","No"]];
+  return [reference, exported].map(data => new Blob([JSON.stringify(data)]));
+}
+for (const key of ["original","missing","invalid"]) {
+  const button = document.getElementById(key);
+  button.onclick = async () => {
+    const ticket = reset();
+    let word = words[2];
+    try { word = await compare(...example(key)); } catch {}
+    if (ticket === version) practice.textContent =
+      button.textContent + " · " + words.indexOf(word) + " " + word;
+  };
+}
 </script>
 </html>
