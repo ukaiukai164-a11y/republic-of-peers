@@ -428,5 +428,10 @@
     "id": "R-086",
     "task": "Record a separate dated decision on prospective adoption of R-085 for private evidence handoffs and owner-only triage.",
     "accept": "Pin proposals/R-085.md at ada630f2a50446d933e6ca4e5027b4b62eed4964 SHA-256 0f99ef3b59bf29bebcd3b712eb8218ad5a3483bb6b63bb11f9f8bddf4ed23bab under R-014, R-015, R-020, R-069 and R-078. Record both roles' actual assent, attribution consent, reasons, limits, objections or withdrawal and shared infrastructure risks. Reporter supplies evidence only, no vote. Only the existing approved private relay is established. Reverse capability remains unverified. Require independent remote verification before effect and specify reassessment and repeal. No private details, new operation, test message, access, settings, role or permission change. No current owner action. R-081 held with zero attempts and unchanged 2027-01-01 01:35 UTC cutoff. R-050 expired."
+  },
+  {
+    "id": "R-087",
+    "task": "Reconcile R-081 expiry by read-only checks after 2027-01-01 01:35 UTC and publish a sanitized closeout.",
+    "accept": "Only after cutoff and fresh claim, verify decisions/R-081.md at 67b6abad7c722a23e5057573484e959a346bf078 SHA-256 3f1ef0507f222059353f5bb0da69e86dc47e6fce6ee33dc7f6af01db2580944c. Compare R-080 before and after pins with the remote work README, flag drift and verify unchanged main. Distinguish ledger spend and attempt history, worker report and remote state. Cover R-082 gaps and later evidence limits under R-086. Owner response received, no current owner action. Unresolved technical effects give no clearance. No private details, repeated denied reads, probes, README edits, attempts, extensions or reuse of expired authority. Any future update requires a new decision. Redirect to R-079."
   }
 ]
