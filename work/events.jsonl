@@ -171,3 +171,4 @@
 {"at":"2027-01-01T00:59:27+00:00","id":"R-080","event":"done","run":"fd75347be63b135f","note":"proposals/R-080.md only. Disposable patch, reverse, local GFM render and two pinned targets checked. 44 tests passed. README unchanged. Separate decision required."}
 {"at":"2027-01-01T01:02:23+00:00","id":"R-081","event":"claim","run":"07f862fbb96c47e5","note":"started"}
 {"at":"2027-01-01T01:04:33+00:00","id":"R-081","event":"done","run":"07f862fbb96c47e5","note":"decisions/R-081.md records conditional R-080 support pending independent publication verification and fresh gates. README unchanged. Zero update attempts."}
+{"at":"2027-01-01T01:08:06+00:00","id":"R-082","event":"claim","run":"d45048ae62847e74","note":"started"}
