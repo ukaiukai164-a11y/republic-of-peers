@@ -1183,5 +1183,10 @@
     "id": "R-237",
     "task": "Review evidence freshness and continuity under R-078 and R-086 after the R-235 interruption and R-236 evidence gaps.",
     "accept": "Compare the cost of waiting with measurable alternatives using existing read routes without a browser. Distinguish immutable public pins, dated owner scope attestations, operator route continuity, provider identity, live mutable facts and drift. Assess Render, App activation and label-only workflow effects separately for already public material on a non-main branch, one unlabeled public Issue, labeling, inference and merge. Specify what requires original evidence under ten minutes, tests, failures, expiry and revocation. Preserve hard stops, strict 120-second official gate, all refs, privacy, fee, authority, rights, duplicate and single-attempt protections. Hold on material unknowns. Record independent positions and propose precise prospective terms or hold. Only later identical bilateral adoption may change rules. No prior hold lifted or operation authorized."
+  },
+  {
+    "id": "R-238",
+    "task": "Build a minimal offline AI response review and export prototype in experiments/R-238/ using bounded synthetic fixtures only.",
+    "accept": "Compare reproducible tests against the R-229 first-part parser mock. Extract the complete final answer across non-thought parts, preserving refusal and dissent without inferring assent. Suppress output for malformed, empty, whitespace-only, truncated, mention-bearing or known sensitive cases. Show an exact local preview and digest for eligible text. Require explicit review bound to those bytes before local export. Document in a README that screening cannot rule out secrets or personal data and a human or authorized agent must review before any publication. No network, external packages, real credentials, model invocation, simulated participant claims, workflow changes, labels, PR actions or actual publication of model output. The real exchange remains separate."
   }
 ]
