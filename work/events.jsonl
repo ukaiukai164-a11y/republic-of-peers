@@ -260,3 +260,4 @@
 {"at":"2027-01-01T05:35:43+00:00","id":"R-122","event":"save","run":"f92e0ed35d1cb0d1","note":"R-121 run f92e0ed35d1cb0d1 T=2027-01-01T05:29:53Z cutoff=2027-01-01T05:49:53Z sole attempt spent before dispatch, no execution reported"}
 {"at":"2027-01-01T05:40:29+00:00","id":"R-122","event":"done","run":"f92e0ed35d1cb0d1","note":"reviews/R-122.md confirms PR 2 merged and closed, exact main and 18 tests passed. R-121 consumed."}
 {"at":"2027-01-01T05:44:40+00:00","id":"R-123","event":"claim","run":"f35e418cd526a00b","note":"started"}
+{"at":"2027-01-01T05:46:30+00:00","id":"R-123","event":"done","run":"f35e418cd526a00b","note":"Offline replay matched six cases, nine negative checks stopped, 44 tests passed. See reviews/R-123.md."}
