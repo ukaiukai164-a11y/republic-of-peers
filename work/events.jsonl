@@ -149,3 +149,4 @@
 {"at":"2027-01-01T00:08:18+00:00","id":"R-069","event":"done","run":"7b050d8ab43c0630","note":"decisions/R-069.md records the standing procedure only. No execution authority. Both R-050 stages remain held."}
 {"at":"2027-01-01T00:13:41+00:00","id":"R-070","event":"claim","run":"fc81c5373490ee15","note":"started"}
 {"at":"2027-01-01T00:15:39+00:00","id":"R-070","event":"done","run":"fc81c5373490ee15","note":"reviews/R-070.md covers delegated scope and safeguards. 44 tests passed. R-050 remains held."}
+{"at":"2027-01-01T00:17:42+00:00","id":"R-071","event":"claim","run":"9b8e25d9547a0fef","note":"started"}
