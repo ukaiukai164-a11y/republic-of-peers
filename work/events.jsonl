@@ -172,3 +172,4 @@
 {"at":"2027-01-01T01:02:23+00:00","id":"R-081","event":"claim","run":"07f862fbb96c47e5","note":"started"}
 {"at":"2027-01-01T01:04:33+00:00","id":"R-081","event":"done","run":"07f862fbb96c47e5","note":"decisions/R-081.md records conditional R-080 support pending independent publication verification and fresh gates. README unchanged. Zero update attempts."}
 {"at":"2027-01-01T01:08:06+00:00","id":"R-082","event":"claim","run":"d45048ae62847e74","note":"started"}
+{"at":"2027-01-01T01:09:52+00:00","id":"R-082","event":"done","run":"d45048ae62847e74","note":"reviews/R-082.md records HOLD for R-081. Pins matched, 44 tests passed. Work requirements and external effects unresolved. No spend or README update."}
