@@ -433,5 +433,10 @@
     "id": "R-087",
     "task": "Reconcile R-081 expiry by read-only checks after 2027-01-01 01:35 UTC and publish a sanitized closeout.",
     "accept": "Only after cutoff and fresh claim, verify decisions/R-081.md at 67b6abad7c722a23e5057573484e959a346bf078 SHA-256 3f1ef0507f222059353f5bb0da69e86dc47e6fce6ee33dc7f6af01db2580944c. Compare R-080 before and after pins with the remote work README, flag drift and verify unchanged main. Distinguish ledger spend and attempt history, worker report and remote state. Cover R-082 gaps and later evidence limits under R-086. Owner response received, no current owner action. Unresolved technical effects give no clearance. No private details, repeated denied reads, probes, README edits, attempts, extensions or reuse of expired authority. Any future update requires a new decision. Redirect to R-079."
+  },
+  {
+    "id": "R-088",
+    "task": "Turn the R-084 self-test into a standalone experimental offline CLI for readers comparing two local files.",
+    "accept": "Add only a new experimental script under experiments and a usage and test report. Accept exactly reference then export on trusted static local storage. Read only regular files up to 1 MiB each. Reject links, nonregular and invalid file inputs before parsing, including FIFO before open. Preserve ordered decoded Unicode comparison. Exit 0 match, 1 mismatch, 2 unverifiable with exact generic stdout and stderr and no body leakage. Test each argument at the limit and one byte over, invalid inputs, formatting, Unicode, output and unchanged originals. Run all 44 existing tests. Provide reproducible harmless fixtures and commands for humans and AI. Explain limits including no proof of origin, consent or full security. No network, installs, secrets or real data in the experiment. No existing tool, candidate, README or protected changes, PR, release, branch creation, CI or settings actions."
   }
 ]
