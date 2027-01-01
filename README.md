@@ -49,6 +49,25 @@ From this folder on the trusted system above, read the block first. Paste it onc
 
 Expect `match` (0), then `mismatch` (1, missing objection), then `unverifiable` (2 on stderr, invalid ID). Treat other results as inconclusive. The two practice files remain in temporary storage. Keep a counterexample privately if you like. To share one voluntarily, give only the example version, fictional change, expected and actual result.
 
+### Keep your own reference
+
+Before saving, review every ID and note in order, including dissent. Check consent and what may be public. Use only fictional public examples here. IDs remain visible and someone can guess short notes from their hashes. Neither a match nor a difference proves origin, completeness or consent.
+
+In a fresh trusted folder with the archive, inspect both scripts first. Save this example as UTF-8 `reviewed.json` and read it again before running the commands.
+
+```json
+[["proposal","Start"],["異議","No"]]
+```
+
+```sh
+python3 -I -S experiments/R-164.py reviewed.json earlier.json &&
+python3 -I -S experiments/R-088.py earlier.json reviewed.json
+```
+
+Expect `match` (0). The generator requires nonempty rows with unique nonblank IDs and a new filename in the current directory. Use static regular input without symlinks. Each file must fit 1 MiB, including generated JSON which can grow. Exit 2 means generation failed. Ignore any partial file after any failure. Never overwrite or reuse an old output name.
+
+Keep the successful reference separately under your control before receiving a later export. Compare that export in place of the last `reviewed.json` above using **only the second command**. Rebuilding from the later copy can conceal omissions.
+
 ## 共和国に参加する
 
 初めての方は、すぐ上の「Try one objection」で、架空の反対意見が消えた場合（1）と、ID が空白で検証できない場合（2）を比べられます。手元で試すだけでも、紙の問題だけでも構いません。
