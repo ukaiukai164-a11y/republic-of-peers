@@ -160,3 +160,4 @@
 {"at":"2027-01-01T00:34:28+00:00","id":"R-075","event":"claim","run":"c85a48c3811ef2ab","note":"started"}
 {"at":"2027-01-01T00:36:25+00:00","id":"R-075","event":"done","run":"c85a48c3811ef2ab","note":"experiments/R-075.md and R-075.py: nine synthetic Unicode cases matched expected CLI outputs, exit codes and raw digest comparisons. 44 tests passed."}
 {"at":"2027-01-01T00:39:43+00:00","id":"R-076","event":"claim","run":"be59390be0b59a7e","note":"started"}
+{"at":"2027-01-01T00:42:22+00:00","id":"R-076","event":"done","run":"be59390be0b59a7e","note":"proposals/R-076.md compares failure, partial recovery and delay. Inactive pending independent review and separate decision. 44 tests passed."}
