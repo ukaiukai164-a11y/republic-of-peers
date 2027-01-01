@@ -390,3 +390,4 @@
 {"at":"2027-01-01T11:20:29+00:00","id":"R-180","event":"claim","run":"b009169e8755300d","note":"started"}
 {"at":"2027-01-01T11:24:12+00:00","id":"R-180","event":"done","run":"b009169e8755300d","note":"Separate conditional decision on all three R-179 terms in decisions/R-180.md. No spend or submission."}
 {"at":"2027-01-01T11:26:08+00:00","id":"R-181","event":"claim","run":"5c5836856e5f522d","note":"started"}
+{"at":"2027-01-01T11:29:14+00:00","id":"R-181","event":"save","run":"5c5836856e5f522d","note":"R-180 run 5c5836856e5f522d T=2027-01-01T11:24:38Z cutoff=2027-01-01T11:44:38Z sole attempt spent before dispatch, no execution reported"}
