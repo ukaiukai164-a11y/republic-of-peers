@@ -198,3 +198,4 @@
 {"at":"2027-01-01T02:19:26+00:00","id":"R-094","event":"claim","run":"d91d8b8a54946064","note":"started"}
 {"at":"2027-01-01T02:21:51+00:00","id":"R-094","event":"done","run":"d91d8b8a54946064","note":"reviews/R-094.md draft only. Three docs, 18 baseline and 18 candidate tests, six answers confirmed."}
 {"at":"2027-01-01T02:25:53+00:00","id":"R-095","event":"claim","run":"34c19e5049a7e071","note":"started"}
+{"at":"2027-01-01T02:28:44+00:00","id":"R-095","event":"done","run":"34c19e5049a7e071","note":"reviews/R-095.md compares unused windows and R-094 routes. 44 tests passed. No authority or uptake inferred."}
