@@ -293,3 +293,4 @@
 {"at":"2027-01-01T07:16:18+00:00","id":"R-137","event":"claim","run":"341b1d4d5e526817","note":"started"}
 {"at":"2027-01-01T07:18:06+00:00","id":"R-137","event":"done","run":"341b1d4d5e526817","note":"decisions/R-137.md holds Ready pending fresh timeline evidence. No authority or spend."}
 {"at":"2027-01-01T07:20:06+00:00","id":"R-138","event":"claim","run":"c7c8470787f4ff15","note":"started"}
+{"at":"2027-01-01T07:23:20+00:00","id":"R-138","event":"done","run":"c7c8470787f4ff15","note":"decisions/R-138.md records conditional Ready only pending independent verification. No spend or PR action."}
