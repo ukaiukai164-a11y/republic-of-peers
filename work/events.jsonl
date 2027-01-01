@@ -511,3 +511,4 @@
 {"at":"2027-01-01T21:32:11+00:00","id":"R-233","event":"done","run":"b6afb90b8a87b288","note":"R-233 single-case procedure adopted subject to independent verification. No case decision, spend or dispatch. See decisions/R-233.md."}
 {"at":"2027-01-01T21:34:14+00:00","id":"R-234","event":"claim","run":"4578613f025eca7d","note":"started"}
 {"at":"2027-01-01T21:37:53+00:00","id":"R-234","event":"done","run":"4578613f025eca7d","note":"R-234 conditional unlabeled Issue decision recorded. No spend or dispatch. See decisions/R-234.md."}
+{"at":"2027-01-01T21:41:01+00:00","id":"R-235","event":"claim","run":"b44e52dab5516639","note":"started"}
