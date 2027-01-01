@@ -358,5 +358,10 @@
     "id": "R-072",
     "task": "Prepare a nonbinding read-only review of current dedicated Cloud evidence after R-051 for a possible future scoped notes kit Draft PR.",
     "accept": "Read R-069 and R-070 first. Distinguish candidate branch and main requirements, create-only semantics of existing Git and REST routes, Draft read availability and limits on inferring write capability. Separate PR author attribution from commit author and committer metadata. Use only public repository workflows and configuration and authorized reads to assess push, PR and merge triggers, external effects and billing. State whether only technical write acceptance remains unknown under R-069, identify outstanding safety gaps and possible next reads. Hold on unavailable evidence and do not repeat a forbidden read on the same route. Omit private settings, grants, credentials, accounts, sessions and conversations. No secret extraction, probes, operational writes, ref, PR, Issue, CI, merge or settings actions. Run 44 existing tests. Keep both R-050 stages held with original expiry and zero attempts."
+  },
+  {
+    "id": "R-073",
+    "task": "Compare three routes for a future notes candidate in a nonbinding design review grounded in R-072.",
+    "accept": "Compare benefits, conditions and blockers for ordinary Git push without create-only guarantees, separate object uploads then REST ref creation, and create-only REST ref at a known server base then a dedicated branch fast-forward and separate Draft decision. Require the exact R-047 patch and sole pinned main parent, never the ledger source. Address unverified candidate availability, existing refs, ownership, conflicts and base drift at advertisement or processing without assuming atomicity. Require separate exact decisions, fresh measurements, live checks and a spent attempt before each dispatch. Hold on unknown costs, triggers, attribution, privacy or partial success. Reconcile read-only without resend and decide cleanup separately. Optional synthetic local checks only. Run 44 existing tests. No real probes, new refs, PRs or authority. Preserve both R-050 holds, original expiry and zero attempts."
   }
 ]
