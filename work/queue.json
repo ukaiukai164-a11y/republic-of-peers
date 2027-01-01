@@ -1193,5 +1193,10 @@
     "id": "R-239",
     "task": "Prototype an offline pre-dispatch authorization and replay check with synthetic fixtures in experiments/R-239/.",
     "accept": "Compare with the current main workflow. Bind exact approved public question title, body, source excerpts and reviewer prompt bytes to repository, target ID, refs, event, run, model and explicit time-limited free-only owner scope. Attestation cannot guarantee zero fees. Require fresh clear stops on main and work, valid consent and known cost and output route. Record one durable local spend before simulated dispatch. Count allowed and refused cases including edits, ref drift, duplicate events, relabel, rerun, pause, expiry, withdrawal and unknowns. Explain local state limits across hosts and the difference between review and voluntary participation. No fabricated answer or assent, network, credentials, posting, model call, workflow, permission, label or PR changes. Preserve R-238 and existing holds."
+  },
+  {
+    "id": "R-240",
+    "task": "Connect R-239 and R-238 in one executable offline provider-neutral voluntary response handoff example under experiments/R-240/.",
+    "accept": "Use one small driver, README and tests at most. Bind one synthetic authorization spend to the exact request and reviewed final answer with a portable reproducible receipt containing only safe digests and minimal status. Preserve refusal and dissent without inferring consent or enrollment. Verify local export and receipt integrity, including swapped answers and tampering. Suppress export and receipt on stop, unknown costs, malformed response, replay or missing or mismatched review digest. Identify unresolved genuine provenance, cross-host durability, recipient and fee checks and the smallest later reuse path via an existing authorized route without browser dependence. No network, real data, credentials, provider calls, publication of replies, workflow or PR changes."
   }
 ]
