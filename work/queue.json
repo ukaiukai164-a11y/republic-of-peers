@@ -368,5 +368,10 @@
     "id": "R-074",
     "task": "Follow up R-067 offline by comparing notes and whole-kit verification after a one-byte walkthrough edit in a disposable nine-file kit.",
     "accept": "Verify the exact R-047 trusted source and all 20 file digests, manifest pins and R-067 checks. Keep independent references fixed. Capture both checkers' exit codes and output before, after changing only one synthetic walkthrough byte outside the notes inventory, and after restoration. Expect notes and kit respectively 0/0, 0/1, 0/0. Explain why paired reference replacement defeats this evidence. Run 44 existing tests. Report only, with an optional synthetic reproduction script. No changes or additions to the candidate or existing tools, live environment access, real data, PR or release actions. No claims of human consent, independent custody, mobile validation or production readiness. Preserve both R-050 holds, original expiry and zero attempts."
+  },
+  {
+    "id": "R-075",
+    "task": "Extend R-074 with an offline synthetic Unicode portability experiment comparing decoded notes with raw JSON bytes.",
+    "accept": "Inspect check_export, make_inventory and existing test coverage first to avoid duplication. Fix an independent reference and specify expected outcomes before observing both CLIs' exit codes and outputs and comparing raw SHA-256 values. Use harmless fictional Japanese, combining characters and emoji. Cover formatting and ASCII escapes versus literal strings, NFC versus NFD, body line endings, ID order, escaped unpaired surrogates and invalid UTF-8. Distinguish equal decoded strings, visual similarity and byte identity. Explain limits on normalization and real consent. Record any discrepancies with synthetic evidence only. Run 44 existing tests. No user input, personal or real data, external operations or changes to existing tools or candidate. Preserve both R-050 holds, original expiry and zero attempts."
   }
 ]
