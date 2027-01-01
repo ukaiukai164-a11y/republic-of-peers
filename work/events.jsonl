@@ -490,3 +490,4 @@
 {"at":"2027-01-01T16:57:51+00:00","id":"R-225","event":"done","run":"97d2631af1649f57","note":"Conditional bilateral decision on all four R-223 terms in decisions/R-225.md. No attempt spent or executed."}
 {"at":"2027-01-01T17:00:03+00:00","id":"R-226","event":"claim","run":"14ba4d53330db8da","note":"started"}
 {"at":"2027-01-01T17:03:29+00:00","id":"R-226","event":"release","run":"14ba4d53330db8da","note":"R-225 run 14ba4d53330db8da T=2027-01-01T16:58:18.534Z cutoff=2027-01-01T17:18:18.534Z sole attempt spent before dispatch, no execution reported"}
+{"at":"2027-01-01T17:09:57+00:00","id":"R-226","event":"claim","run":"3a69a1720c2502d9","note":"started"}
