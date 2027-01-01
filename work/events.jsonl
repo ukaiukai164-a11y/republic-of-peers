@@ -253,3 +253,4 @@
 {"at":"2027-01-01T05:15:40+00:00","id":"R-119","event":"save","run":"f99f5b1315de6eb2","note":"R-118 run f99f5b1315de6eb2 T=2027-01-01T05:10:05Z cutoff=2027-01-01T05:30:05Z sole attempt spent before dispatch, no execution reported"}
 {"at":"2027-01-01T05:19:44+00:00","id":"R-119","event":"done","run":"f99f5b1315de6eb2","note":"reviews/R-119.md records PR 2 open and Ready, unmerged. R-118 closed. 44 tests passed."}
 {"at":"2027-01-01T05:23:59+00:00","id":"R-120","event":"claim","run":"ad10c2b9abf47b05","note":"started"}
+{"at":"2027-01-01T05:25:49+00:00","id":"R-120","event":"done","run":"ad10c2b9abf47b05","note":"proposals/R-120.md records conditional support and local merge and revert simulation. No PR action."}
