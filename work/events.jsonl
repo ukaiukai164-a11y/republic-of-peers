@@ -421,3 +421,4 @@
 {"at":"2027-01-01T12:49:56+00:00","id":"R-193","event":"claim","run":"0f1d40d3945b3a02","note":"started"}
 {"at":"2027-01-01T12:51:54+00:00","id":"R-193","event":"done","run":"0f1d40d3945b3a02","note":"Optional local worksheet and mock checks. See reviews/R-193.md. GUI unverified."}
 {"at":"2027-01-01T12:54:30+00:00","id":"R-194","event":"claim","run":"8ef9ce21fada7d65","note":"started"}
+{"at":"2027-01-01T12:56:31+00:00","id":"R-194","event":"done","run":"8ef9ce21fada7d65","note":"Two-document discovery candidate verified. See reviews/R-194.md. No release."}
