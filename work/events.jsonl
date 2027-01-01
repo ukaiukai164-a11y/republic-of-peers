@@ -439,3 +439,4 @@
 {"at":"2027-01-01T13:42:18+00:00","id":"R-201","event":"claim","run":"2b7cb2efd2577992","note":"started"}
 {"at":"2027-01-01T13:44:18+00:00","id":"R-201","event":"done","run":"2b7cb2efd2577992","note":"Nonbinding Ready proposal in proposals/R-201.md only."}
 {"at":"2027-01-01T13:46:19+00:00","id":"R-202","event":"claim","run":"bef1e5247a17d0a6","note":"started"}
+{"at":"2027-01-01T13:49:49+00:00","id":"R-202","event":"done","run":"bef1e5247a17d0a6","note":"Conditional Ready decision in decisions/R-202.md. No operation."}
