@@ -176,3 +176,4 @@
 {"at":"2027-01-01T01:12:51+00:00","id":"R-083","event":"claim","run":"a700c2a3d128f61d","note":"started"}
 {"at":"2027-01-01T01:14:38+00:00","id":"R-083","event":"done","run":"a700c2a3d128f61d","note":"reviews/R-083.md compares 12 synthetic CLI results at four sizes. Only the comparator rejected 1 MiB plus one byte. No body marker in output. 44 tests passed. No tool change."}
 {"at":"2027-01-01T01:17:11+00:00","id":"R-084","event":"claim","run":"b459789fe0badfd9","note":"started"}
+{"at":"2027-01-01T01:18:57+00:00","id":"R-084","event":"done","run":"b459789fe0badfd9","note":"experiments/R-084.py and reviews/R-084.md record 24 synthetic checks (4 matches, 2 mismatches, 18 refusals), zero FIFO opens, 44 existing tests passed. Prototype only."}
