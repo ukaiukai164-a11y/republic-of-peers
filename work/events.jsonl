@@ -449,3 +449,4 @@
 {"at":"2027-01-01T14:10:08+00:00","id":"R-205","event":"done","run":"a753820750fcfd05","note":"Conditional decision in decisions/R-205.md. No spend or merge."}
 {"at":"2027-01-01T14:12:10+00:00","id":"R-206","event":"claim","run":"44ce2aac2c9b786f","note":"started"}
 {"at":"2027-01-01T14:16:26+00:00","id":"R-206","event":"save","run":"44ce2aac2c9b786f","note":"R-205 decision 6a13bb837c3439cdd80793f7a04720eacb774780 run 44ce2aac2c9b786f T=2027-01-01T14:10:38Z cutoff=2027-01-01T14:30:38Z sole KC Web merge attempt spent before dispatch, no execution reported"}
+{"at":"2027-01-01T14:20:51+00:00","id":"R-206","event":"done","run":"44ce2aac2c9b786f","note":"PR 8 merged. R-205 consumed. See reviews/R-206.md."}
