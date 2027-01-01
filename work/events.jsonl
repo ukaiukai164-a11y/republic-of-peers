@@ -350,3 +350,4 @@
 {"at":"2027-01-01T09:39:30+00:00","id":"R-162","event":"done","run":"f9ba774cc1526e04","note":"Conditional single Issue decision in decisions/R-162.md pending independent verification. No spend or submission."}
 {"at":"2027-01-01T09:42:53+00:00","id":"R-163","event":"claim","run":"2fb1e0eda99a61d4","note":"started"}
 {"at":"2027-01-01T09:44:47+00:00","id":"R-163","event":"save","run":"2fb1e0eda99a61d4","note":"R-162 R-163 run 2fb1e0eda99a61d4 T_op=2027-01-01T09:40:35Z cutoff=2027-01-01T10:00:35Z sole KC Web Issue attempt spent before dispatch, no execution reported"}
+{"at":"2027-01-01T09:47:11+00:00","id":"R-163","event":"done","run":"2fb1e0eda99a61d4","note":"Open standalone Issue 5 verified. First-use review in reviews/R-163.md. Exception ended on use."}
