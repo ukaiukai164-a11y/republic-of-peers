@@ -275,3 +275,4 @@
 {"at":"2027-01-01T06:20:37+00:00","id":"R-129","event":"claim","run":"0552fc539428900b","note":"started"}
 {"at":"2027-01-01T06:24:31+00:00","id":"R-129","event":"done","run":"0552fc539428900b","note":"proposals/R-129.md conditional only, offline reconstruction and 18+18+44 tests passed, guard accepted one and rejected fourteen, no candidate upload"}
 {"at":"2027-01-01T06:27:06+00:00","id":"R-130","event":"claim","run":"ad997274bc287751","note":"started"}
+{"at":"2027-01-01T06:30:55+00:00","id":"R-130","event":"done","run":"ad997274bc287751","note":"decisions/R-130.md adopts R-129 conditionally on independent verification, 44 tests passed, no spend or execution"}
