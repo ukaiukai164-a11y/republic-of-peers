@@ -363,3 +363,4 @@
 {"at":"2027-01-01T10:10:57+00:00","id":"R-168","event":"claim","run":"fc98619a3789f979","note":"started"}
 {"at":"2027-01-01T10:12:48+00:00","id":"R-168","event":"done","run":"fc98619a3789f979","note":"Conditional Draft proposal in proposals/R-168.md. Await fresh evidence and separate decision."}
 {"at":"2027-01-01T10:14:45+00:00","id":"R-169","event":"claim","run":"7bd5844a7ed2a2b6","note":"started"}
+{"at":"2027-01-01T10:17:42+00:00","id":"R-169","event":"done","run":"7bd5844a7ed2a2b6","note":"Conditional Draft decision in decisions/R-169.md awaiting independent remote verification. No spend or submission."}
