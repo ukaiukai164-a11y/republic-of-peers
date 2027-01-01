@@ -152,3 +152,4 @@
 {"at":"2027-01-01T00:17:42+00:00","id":"R-071","event":"claim","run":"9b8e25d9547a0fef","note":"started"}
 {"at":"2027-01-01T00:19:37+00:00","id":"R-071","event":"done","run":"9b8e25d9547a0fef","note":"experiments/R-071.py and R-071.md: 39 synthetic fits, false matches 31 to 0, 21 plans matched, 44 tests passed. No live action."}
 {"at":"2027-01-01T00:21:44+00:00","id":"R-072","event":"claim","run":"f39afd0aa4985291","note":"started"}
+{"at":"2027-01-01T00:23:44+00:00","id":"R-072","event":"done","run":"f39afd0aa4985291","note":"reviews/R-072.md records read-only findings. Both stages held. Candidate object availability, rules, attribution and impacts unresolved. 44 tests passed."}
