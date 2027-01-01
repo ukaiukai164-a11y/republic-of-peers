@@ -150,3 +150,4 @@
 {"at":"2027-01-01T00:13:41+00:00","id":"R-070","event":"claim","run":"fc81c5373490ee15","note":"started"}
 {"at":"2027-01-01T00:15:39+00:00","id":"R-070","event":"done","run":"fc81c5373490ee15","note":"reviews/R-070.md covers delegated scope and safeguards. 44 tests passed. R-050 remains held."}
 {"at":"2027-01-01T00:17:42+00:00","id":"R-071","event":"claim","run":"9b8e25d9547a0fef","note":"started"}
+{"at":"2027-01-01T00:19:37+00:00","id":"R-071","event":"done","run":"9b8e25d9547a0fef","note":"experiments/R-071.py and R-071.md: 39 synthetic fits, false matches 31 to 0, 21 plans matched, 44 tests passed. No live action."}
