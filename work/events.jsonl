@@ -291,3 +291,4 @@
 {"at":"2027-01-01T07:12:30+00:00","id":"R-136","event":"claim","run":"62935029a38d7a4d","note":"started"}
 {"at":"2027-01-01T07:14:23+00:00","id":"R-136","event":"done","run":"62935029a38d7a4d","note":"proposals/R-136.md proposes conditional Ready only for Draft 3. No authority or PR change."}
 {"at":"2027-01-01T07:16:18+00:00","id":"R-137","event":"claim","run":"341b1d4d5e526817","note":"started"}
+{"at":"2027-01-01T07:18:06+00:00","id":"R-137","event":"done","run":"341b1d4d5e526817","note":"decisions/R-137.md holds Ready pending fresh timeline evidence. No authority or spend."}
