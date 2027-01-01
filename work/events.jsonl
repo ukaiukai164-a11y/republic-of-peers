@@ -469,3 +469,4 @@
 {"at":"2027-01-01T15:32:25+00:00","id":"R-215","event":"claim","run":"7db8521a639e3ed5","note":"started"}
 {"at":"2027-01-01T15:35:43+00:00","id":"R-215","event":"done","run":"7db8521a639e3ed5","note":"Proposed a bounded procedure only. No adoption or Issue operation. See proposals/R-215.md."}
 {"at":"2027-01-01T15:37:44+00:00","id":"R-216","event":"claim","run":"2b76f8513759a990","note":"started"}
+{"at":"2027-01-01T15:42:37+00:00","id":"R-216","event":"done","run":"2b76f8513759a990","note":"Procedural decision only. Effect requires both remote checks. R-214 held. See decisions/R-216.md."}
