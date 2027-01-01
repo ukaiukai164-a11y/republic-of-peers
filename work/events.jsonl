@@ -200,3 +200,4 @@
 {"at":"2027-01-01T02:25:53+00:00","id":"R-095","event":"claim","run":"34c19e5049a7e071","note":"started"}
 {"at":"2027-01-01T02:28:44+00:00","id":"R-095","event":"done","run":"34c19e5049a7e071","note":"reviews/R-095.md compares unused windows and R-094 routes. 44 tests passed. No authority or uptake inferred."}
 {"at":"2027-01-01T02:30:59+00:00","id":"R-096","event":"claim","run":"c7e8a37e1c03daa3","note":"started"}
+{"at":"2027-01-01T02:33:07+00:00","id":"R-096","event":"done","run":"c7e8a37e1c03daa3","note":"reviews/R-096.md assesses self-correction and a reader navigation gap. 44 tests passed. Participation unknown. No adoption."}
