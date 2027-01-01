@@ -1218,5 +1218,10 @@
     "id": "R-244",
     "task": "Execute only the conditional R-243 review branch creation under all four R-236 terms, or hold.",
     "accept": "Decision f333d2b1a2dfd110b9ba3dfaead919157861aed6 verified at T=2027-01-01T22:47:39.513Z. Stop strictly before 2027-01-01T23:07:39.513Z or earlier on drift, withdrawal or doubt. Dedicated Cloud Worker only, one ordinary guarded zero-old push of 8e4a4e097844b1c2e98cf09c92e6a8ebfe4482d8 from parent dd0694bf5143ec88fbdf5b7d781612a42b63fcd8 to absent rop/constitution-amendment-r236. Require separate verified live claim, fresh actor, effects and all original checks under ten minutes at spend and dispatch, writer freeze, one prior spend marker with zero execution, ledger freeze, independent remote readback and explicit dispatch. Verify remote bytes, metadata, refs and effects independently. Record outcome. No retry, substitution, force, lease, cleanup, PR, merge, main update, promulgation, model action, fees or new rights."
+  },
+  {
+    "id": "R-245",
+    "task": "Prepare and independently review a nonbinding Draft PR proposal for the R-231 constitutional text on the verified R-236 branch.",
+    "accept": "Pin exact public title, body and evidence for rop/constitution-amendment-r236 at 8e4a4e097844b1c2e98cf09c92e6a8ebfe4482d8 against main dd0694bf5143ec88fbdf5b7d781612a42b63fcd8. Verify tree 4a934fdf76b6e3907c35695d20c6fc16789a3ce2 and only CONSTITUTION.md +41/-1, blob 63474d6d02381b7378af3c6aad6d885491727b37, SHA256 1b86d81fafb86193960db65dfa96327e84cdd5b303f8b4fa64db539d4ecbd250. Distinguish founder approval from PR review. No new authority or effect before protected publication. Assess R-101, fresh direct access, actor, rules, checks, duplicates, stops and effects. Require separate bilateral case decision, verified claim, one prior spend, freeze, independent marker verification and explicit single-actor dispatch for any later Draft attempt. Ready and merge require separate decisions. No labels, assignments, mentions, milestones, review requests, branch edits, PR actions, model calls or other mutations."
   }
 ]
