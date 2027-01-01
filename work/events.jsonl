@@ -263,3 +263,4 @@
 {"at":"2027-01-01T05:46:30+00:00","id":"R-123","event":"done","run":"f35e418cd526a00b","note":"Offline replay matched six cases, nine negative checks stopped, 44 tests passed. See reviews/R-123.md."}
 {"at":"2027-01-01T05:50:41+00:00","id":"R-124","event":"claim","run":"ec6fa6da024efce0","note":"started"}
 {"at":"2027-01-01T05:54:43+00:00","id":"R-124","event":"done","run":"ec6fa6da024efce0","note":"Offline candidate verified, 18 base, 18 candidate and 44 work tests passed. See proposals/R-124.md and R-124.patch."}
+{"at":"2027-01-01T05:57:02+00:00","id":"R-125","event":"claim","run":"9590e5da5405b528","note":"started"}
