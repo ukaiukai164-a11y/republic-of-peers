@@ -270,3 +270,4 @@
 {"at":"2027-01-01T06:07:39+00:00","id":"R-127","event":"claim","run":"2fa8a5fa4832fe21","note":"started"}
 {"at":"2027-01-01T06:10:22+00:00","id":"R-127","event":"done","run":"2fa8a5fa4832fe21","note":"Conditional stage-one decision in decisions/R-127.md. Independent verification required. No spend or execution."}
 {"at":"2027-01-01T06:12:23+00:00","id":"R-128","event":"claim","run":"741ed17050447c3e","note":"started"}
+{"at":"2027-01-01T06:15:43+00:00","id":"R-128","event":"save","run":"741ed17050447c3e","note":"R-127 run 741ed17050447c3e T=2027-01-01T06:10:51Z cutoff=2027-01-01T06:30:51Z sole attempt spent before dispatch, no execution reported"}
