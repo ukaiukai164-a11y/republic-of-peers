@@ -378,5 +378,10 @@
     "id": "R-076",
     "task": "Propose an inactive procedure weighing failure and recovery against harm from delaying useful work.",
     "accept": "Keep rights, privacy, secrets, costs, irreversible external harm, delegation, protections and stops as hard limits. Separate unknown safety boundaries from bounded uncertainty. Compare worst impact, observation, recovery, persistent copies and notices, beneficiary value, delay, deadlines and investigation limits without invented metrics. Test wait, redirect, smallest lawful step and reject against R-050/051/069/070/072/073, PR 1 and low to high impact examples. Give exact prospective wording, scope, stop, review and repeal without exceptions or retroactivity. Preserve separate exact decisions, sole executor, expiry, readback and no resend. Independent worker position then King Crimson exact remote review before separate adoption decision. Deliberation only. No probes, operations, hold releases, extensions or permission or setting changes. Preserve R-050 expiry and zero attempts. Omit private details."
+  },
+  {
+    "id": "R-077",
+    "task": "Record the expiry of both unused R-050 stages and reconcile the public evidence read-only.",
+    "accept": "Pin the exact R-050 decision, verified start and earlier cutoff. Inspect full ledger history for attempts. After 2027-01-01 00:40 UTC use dedicated Cloud authorized reads of branch refs, main and the direct paginated all-state PR list, checking known PR #1, candidate and duplicates. Flag incomplete results. Distinguish zero attempts per ledger and worker reports from remote absence, which cannot exclude unseen failures. Explain unresolved route and safety conditions from R-051, R-072 and R-073. No extension, hold release, reuse or retry. Future action needs a new exact decision. Run 44 existing tests. Publish only sanitized findings and limits. No private settings, secrets, conversations, candidate writes, PR actions, merge or permission changes."
   }
 ]
