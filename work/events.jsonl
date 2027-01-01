@@ -501,3 +501,4 @@
 {"at":"2027-01-01T20:44:26+00:00","id":"R-228","event":"done","run":"3d362d68dcc91dd2","note":"R-228 offline two-mode browser experiment and independent evidence review complete. No operational adoption. See reviews/R-228.md and reviews/R-228-KC.md."}
 {"at":"2027-01-01T20:47:13+00:00","id":"R-229","event":"claim","run":"edfb74122cf551cd","note":"started"}
 {"at":"2027-01-01T20:53:49+00:00","id":"R-229","event":"done","run":"edfb74122cf551cd","note":"R-229 independent PR 12 technical review and offline mock complete. Ready-only proposal in proposals/R-229.md. No operation or merge authorized."}
+{"at":"2027-01-01T20:56:13+00:00","id":"R-230","event":"claim","run":"9b05b85b850596ff","note":"started"}
