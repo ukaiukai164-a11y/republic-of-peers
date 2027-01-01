@@ -373,3 +373,4 @@
 {"at":"2027-01-01T10:33:24+00:00","id":"R-172","event":"done","run":"32a00dce8610bda8","note":"Conditional Ready decision recorded in decisions/R-172.md pending independent remote verification. No spend or submission."}
 {"at":"2027-01-01T10:36:13+00:00","id":"R-173","event":"claim","run":"fd1f48a86a1ac6a9","note":"started"}
 {"at":"2027-01-01T10:38:30+00:00","id":"R-173","event":"save","run":"fd1f48a86a1ac6a9","note":"R-172 run fd1f48a86a1ac6a9 T=2027-01-01T10:34:42Z cutoff=2027-01-01T10:54:42Z sole KC Web Ready attempt spent before dispatch, no execution reported"}
+{"at":"2027-01-01T10:40:52+00:00","id":"R-173","event":"done","run":"fd1f48a86a1ac6a9","note":"PR 6 open Ready and unmerged. R-172 consumed. See reviews/R-173.md."}
