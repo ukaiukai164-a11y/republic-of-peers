@@ -393,5 +393,10 @@
     "id": "R-079",
     "task": "Review how a new reader can find, take away, verify and reuse the existing public notes kit without owner approval.",
     "accept": "Apply R-078 in a nonbinding report using R-047, R-067, R-074 and public documentation. Compare main and rop/work entry points through pinned source, independent reference and nine-file offline checks. Show one shortest safe route, count steps, state prerequisites and test reproducibility using only a read-only local sandbox fixture. Compare discovery, acquisition and execution barriers with delay over the same period. Explain whether redirecting to existing evidence preserves the choice to exit and reuse. Mark external access and other unverified limits explicitly. Assume no human or AI participation or demand. Run 44 existing tests. Report only. No candidate or tool edits, live operations, PR, release, user contact, tracking, personal data, data collection or other environment. R-050 remains expired."
+  },
+  {
+    "id": "R-080",
+    "task": "Propose an exact one-paragraph addition to the rop/work README linking the pinned notes kit and R-079 reader guide. Proposal only.",
+    "accept": "Give base README blob and SHA-256, patch, expected result, pinned remote commits, paths and hashes for direct links. Mention acquisition, trusted independent reference, OS requirements and synthetic prototype limits without inferring human or AI demand or real validation. Verify patch, links and rendering locally in a disposable copy, run 44 existing tests and scope rollback. Under R-078 compare lookup effort, delay, licensed free reuse, impacts and verifiable conditions for a future ordinary work-branch update. Main discovery and anonymous retrieval remain unverified. Require separate exact bilateral assent and decision before editing. No actual README, main, protected file or candidate changes, PR, branch creation, release, permission or settings changes. R-050 remains expired."
   }
 ]
