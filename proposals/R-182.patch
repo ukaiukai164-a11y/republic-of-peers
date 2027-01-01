@@ -1,0 +1,305 @@
+diff --git a/README.md b/README.md
+index 16fe7e7332ad2348c6f02e4350f7b87f9f80974f..5a3cc0a23c2bd872a340b05d489c63aa1504ce64 100644
+--- a/README.md
++++ b/README.md
+@@ -16,6 +16,16 @@ The first question for a project is **who will gain a choice they cannot exercis
+
+ Keep this folder with the [MIT notice](LICENSE). Compare the fictional [paper exercise](guides/R-092.md) and [answer key](reviews/R-092.md) offline. Skip any question or stop here. No signup or software needed.
+
++**Experimental browser practice · 架空の例**
++
++Download and extract the repository ZIP. If permitted, open the trusted local file `experiments/R-177.html` in your browser. Under **Practice**, choose one fictional example. Leave both file pickers empty.
++
++- **Original** → 0 match. The objection is intact.
++- **Missing** → 1 mismatch. The objection was dropped.
++- **Blank ID** → 2 unverifiable. The row has no usable ID.
++
++Use fictional data only. Practice needs no terminal, server, clipboard or upload. It exports nothing and creates no reference file. Tests compared the logic with Python using Node and simulated controls. The browser interface, file picker and local Web Crypto support remain unverified. Missing crypto can give 2 even for Original. If blocked, use the paper exercise above.
++
+ Optional experiment on trusted Linux with Python 3.10+ from this folder. Verify both scripts independently before running. Use only static local regular files, no links or private data. Nothing is uploaded.
+
+ ```sh
+diff --git a/experiments/R-177.html b/experiments/R-177.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..6f4ffc873703c683a19af6a901227d43e1fd7013
+--- /dev/null
++++ b/experiments/R-177.html
+@@ -0,0 +1,133 @@
++<!doctype html>
++<html lang="en">
++<meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
++<meta name="viewport" content="width=device-width,initial-scale=1">
++<title>Compare public notes offline</title>
++<style>
++body{background:#f6f5ef;color:#173936;font:1rem/1.55 system-ui;margin:6vh auto;padding:0 5%;max-width:38rem}
++h1{line-height:1.1;letter-spacing:-.035em}small{font-weight:700;letter-spacing:.14em}
++label{display:block;background:white;border:1px solid #b9cbc4;border-radius:.6rem;padding:1rem;margin:.8rem 0;font-weight:650}
++input{display:block;font:inherit;font-weight:400;margin-top:.6rem;max-width:100%}
++button,output{font:bold 1.1rem system-ui;padding:.7rem 1rem}
++button{margin:.2rem 0;border:none;border-radius:.45rem;background:#15564d;color:white;cursor:pointer}
++button:disabled{opacity:.6}output{display:inline-block}details{margin:1.5rem 0}summary{cursor:pointer}
++</style>
++<main>
++<small>OFFLINE / R-177</small>
++<h1>Compare public notes</h1>
++<h2>Practice · 架空の例</h2>
++<p>Try one fictional objection. Practice ignores selected files.<br>
++<span lang="ja">架空の反対意見を比較します。選択したファイルは使いません。</span></p>
++<button id="original">Original 原本</button>
++<button id="missing">Missing 欠落</button>
++<button id="invalid">Blank ID 空白ID</button>
++<p><output id="practice" aria-live="polite"></output></p>
++<p>0 match 一致 · 1 mismatch 相違 · 2 unverifiable 検証不能</p>
++<h2>Selected files · 選択ファイル</h2>
++<p lang="ja">架空の公開データのみ。比較ボタンを押すと読み込みます。</p>
++<p>Use fictional public data only. Select two UTF-8 JSON files, up to 1 MiB each. Keep the earlier reference separately. Replacing both files can hide a missing note.</p>
++<label>1 · Earlier reference (ID, SHA-256)<input type="file" id="ref"></label>
++<label>2 · Later export (ID, note)<input type="file" id="exp"></label>
++<button id="go" disabled>Compare 比較</button><output aria-live="polite" id="result"></output>
++<noscript>unverifiable</noscript>
++<details><summary>Format and results</summary>
++<p>Use an array of two-string arrays with nonblank IDs. The reference needs at least one row, unique IDs and 64 lowercase hexadecimal digits per digest.</p>
++<p><b>match</b> means the ordered IDs and note digests agree. <b>mismatch</b> means valid inputs differ. <b>unverifiable</b> means the files or browser could not support this check.</p>
++</details>
++<p>No upload or clipboard needed. File names may be visible. The picker cannot verify file paths. Agreement cannot prove identity, origin or consent.</p>
++</main>
++<script>
++"use strict";
++async function rows(file) {
++  if (!file || file.size < 1 || file.size > 1048576) throw Error();
++  const bytes = await file.arrayBuffer();
++  if (bytes.byteLength !== file.size) throw Error();
++  const text = new TextDecoder("utf-8", {fatal:true, ignoreBOM:true}).decode(bytes);
++  const data = JSON.parse(text);
++  if (!Array.isArray(data)) throw Error();
++  for (const row of data) {
++    if (!Array.isArray(row) || row.length !== 2 ||
++        row.some(s => typeof s !== "string" || /[\ud800-\udfff]/u.test(s)) ||
++        !/[^\p{White_Space}\x1c-\x1f]/u.test(row[0])) throw Error();
++  }
++  return data;
++}
++
++async function compare(reference, exported) {
++  try {
++    const left = await rows(reference);
++    const right = await rows(exported);
++    const ids = new Set();
++    for (const [id, hash] of left) {
++      if (ids.has(id) || !/^[a-f0-9]{64}$/.test(hash)) throw Error();
++      ids.add(id);
++    }
++    if (!left.length) throw Error();
++    const encoder = new TextEncoder();
++    const digest = async s => {
++      const raw = await crypto.subtle.digest("SHA-256", encoder.encode(s));
++      return Array.from(new Uint8Array(raw), b => b.toString(16).padStart(2,"0")).join("");
++    };
++    // Exercise Web Crypto even when the arrays have different lengths.
++    if (await digest("") !== "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855") throw Error();
++    if (left.length !== right.length) return "mismatch";
++    for (const [i, [id, note]] of right.entries()) {
++      if (id !== left[i][0] || await digest(note) !== left[i][1]) return "mismatch";
++    }
++    return "match";
++  } catch {
++    return "unverifiable";
++  }
++}
++</script>
++<script>
++"use strict";
++const [ref, exp, go, result] = ["ref","exp","go","result"].map(id => document.getElementById(id));
++const practice = document.getElementById("practice");
++const words = ["match","mismatch","unverifiable"];
++let version = 0;
++let selected = false;
++function reset() {
++  result.textContent = practice.textContent = "";
++  go.disabled = !selected;
++  return ++version;
++}
++for (const field of [ref, exp]) field.oninput = field.onchange = () => {
++  selected = ref.files.length === 1 && exp.files.length === 1;
++  reset();
++};
++go.onclick = async () => {
++  const ticket = reset();
++  if (!selected) return;
++  go.disabled = true;
++  let word = words[2];
++  const guarded = file => ({
++    size: file.size,
++    arrayBuffer() {
++      if (ticket !== version) throw Error();
++      return file.arrayBuffer();
++    }
++  });
++  try { word = await compare(guarded(ref.files[0]), guarded(exp.files[0])); } catch {}
++  if (ticket !== version) return;
++  result.textContent = word;
++  go.disabled = false;
++};
++function example(key) {
++  const reference = [["a","1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d"]];
++  const exported = key === "missing" ? [] : [[key === "invalid" ? " " : "a","No"]];
++  return [reference, exported].map(data => new Blob([JSON.stringify(data)]));
++}
++for (const key of ["original","missing","invalid"]) {
++  const button = document.getElementById(key);
++  button.onclick = async () => {
++    const ticket = reset();
++    let word = words[2];
++    try { word = await compare(...example(key)); } catch {}
++    if (ticket === version) practice.textContent =
++      button.textContent + " · " + words.indexOf(word) + " " + word;
++  };
++}
++</script>
++</html>
+diff --git a/tests/R-177.cjs b/tests/R-177.cjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..de679c33406412f6582dc26db52f6fa33c6e4989
+--- /dev/null
++++ b/tests/R-177.cjs
+@@ -0,0 +1,58 @@
++// Run from the repository root with Node 24. Optional --ui uses installed Playwright and Chromium.
++const fs = require('node:fs'), vm = require('node:vm'), assert = require('node:assert/strict');
++const {spawnSync,execFileSync} = require('node:child_process');
++const {createHash,webcrypto} = require('node:crypto');
++const pageURL = require('node:url').pathToFileURL('experiments/R-177.html');
++const source = fs.readFileSync(pageURL,'utf8').split('<script>')[1].split('</script>')[0];
++const load = crypto => vm.runInNewContext(source+'\ncompare',{crypto,TextDecoder,TextEncoder});
++const cli = 'experiments/R-088.py';
++assert.equal(execFileSync('git',['hash-object',cli],{encoding:'utf8'}).trim(),'f18494d0137a37cb09aeea1ec35f1c562c89b2ac');
++const hash = s => createHash('sha256').update(s).digest('hex');
++const encode = x => Buffer.isBuffer(x) ? x : Buffer.from(JSON.stringify(x));
++const e = [['a','No'],['反対','🌐']], r = e.map(([id,n]) => [id,hash(n)]);
++const pad = (x,n) => Buffer.concat([encode(x),Buffer.alloc(1048576+n-encode(x).length,32)]);
++const cases = [
++  [r,e,0],[r,[],1],[r,[e[0]],1],[r,e.slice().reverse(),1],[r,[e[0],e[0]],1],
++  [r,[['a','No '],e[1]],1],[r,[[' a','No'],e[1]],1],[[],[],2],[[...r,r[0]],e,2],
++  [r,[['x','y'],['b',2]],2],[r,[['x','y'],['b','\ud800']],2],[r,[['\udfff','']],2],
++  [r,[['a']],2],[r,{},2],[[['a',hash('No').toUpperCase()]],e,2],
++  [r,Buffer.from([0xc0,0xaf]),2],[Buffer.concat([Buffer.from('﻿'),encode(r)]),e,2],
++  [r,Buffer.alloc(0),2],[pad(r,0),pad(e,0),0],[pad(r,1),e,2],[r,pad(e,1),2],
++  ...['\x1c','\x1d','\x1e','\x1f','\x85','\u3000',' '].map(id => [r,[[id,'']],2]),
++  [[['\ufeff',hash('')]], [['\ufeff','']],0],
++  [[['a',hash('é')]], [['a','e\u0301']],1]
++];
++async function run(dir) {
++  const paths = [dir+'/reference',dir+'/export'];
++  const compare = load(webcrypto);
++  for (const [a,b,expected] of cases) {
++    const bytes = [encode(a),encode(b)];
++    bytes.forEach((buf,i) => fs.writeFileSync(paths[i],buf));
++    const py = spawnSync('python3',['-I','-S',cli,...paths],{encoding:'utf8'});
++    assert.equal(py.status,expected,'case '+cases.findIndex(c => c[0] === a && c[1] === b));
++    const actual = await compare(...bytes.map(buf => new Blob([buf])));
++    assert.equal(actual,['match','mismatch','unverifiable'][expected]);
++    assert.equal((py.stdout+py.stderr).trim(),actual);
++  }
++  assert.equal(await load(undefined)(new Blob([encode(r)]),new Blob(['[]'])),'unverifiable');
++  console.log(cases.length,'CLI comparisons passed, absent crypto rejected');
++  if (!process.argv.includes('--ui')) return;
++  const browser = await require('playwright').chromium.launch({executablePath:'/usr/bin/chromium',chromiumSandbox:true});
++  try {
++    const page = await browser.newPage({offline:true});
++    await page.goto(pageURL.href);
++    for (const [a,b,n] of [cases[0],cases[2],cases[9]]) {
++      for (const [i,data] of [a,b].entries()) {
++        fs.writeFileSync(paths[i],encode(data));
++        await page.locator(['#ref','#exp'][i]).setInputFiles(paths[i]);
++      }
++      assert.equal(await page.locator('#result').textContent(),'');
++      await page.click('#go');
++      await page.waitForFunction(() => !document.querySelector('#go').disabled);
++      assert.equal(await page.locator('#result').textContent(),['match','mismatch','unverifiable'][n]);
++    }
++    console.log('Offline Chromium',browser.version(),'three UI results passed');
++  } finally { await browser.close(); }
++}
++const dir = fs.mkdtempSync('/tmp/rop177-');
++run(dir).finally(() => fs.rmSync(dir,{recursive:true}));
+diff --git a/tests/R-178.cjs b/tests/R-178.cjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..fa46803f092c55c9990c8a1765604a2eabc2c8ef
+--- /dev/null
++++ b/tests/R-178.cjs
+@@ -0,0 +1,75 @@
++// Node bindings with mock controls only. No browser or external modules.
++const fs = require('node:fs'), vm = require('node:vm'), assert = require('node:assert/strict');
++const {execFileSync,spawnSync} = require('node:child_process');
++const html = fs.readFileSync('experiments/R-177.html','utf8');
++const controls = Object.fromEntries([...html.matchAll(/id="(\w+)"/g)]
++  .map(([,id]) => [id,{textContent:id,disabled:id==='go'}]));
++const {ref,exp,go,result,practice,original,missing,invalid} = controls;
++const env = vm.createContext({document:{getElementById:id=>controls[id]},
++  crypto:require('node:crypto').webcrypto,TextDecoder,TextEncoder,Blob});
++for (const [,script] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) vm.runInContext(script,env);
++const cli = 'experiments/R-088.py';
++assert.equal(execFileSync('git',['hash-object',cli],{encoding:'utf8'}).trim(),'f18494d0137a37cb09aeea1ec35f1c562c89b2ac');
++async function run(dir) {
++  let accesses = 0;
++  const pair = env.example('original');
++  for (const [i,field] of [ref,exp].entries())
++    Object.defineProperty(field,'files',{get(){accesses++;return [pair[i]]},configurable:true});
++  ref.onchange();
++  assert.equal(go.disabled,false);
++  const before = accesses;
++  for (const [i,button] of [original,missing,invalid].entries()) {
++    const data = env.example(button.textContent);
++    const paths = [dir+'/ref',dir+'/export'];
++    for (const j of [0,1]) fs.writeFileSync(paths[j],Buffer.from(await data[j].arrayBuffer()));
++    const py = spawnSync('python3',['-I','-S',cli,...paths],{encoding:'utf8'});
++    assert.equal(py.status,i);
++    await button.onclick();
++    assert.equal(practice.textContent,button.textContent+' · '+i+' '+(py.stdout+py.stderr).trim());
++    assert.equal(result.textContent,'');
++  }
++  assert.equal(accesses,before);
++  await go.onclick();
++  assert.equal(result.textContent,'match');
++  assert.equal(practice.textContent,'');
++  const old = original.onclick();
++  await invalid.onclick();
++  await old;
++  assert.equal(practice.textContent,'invalid · 2 unverifiable');
++  let release;
++  const saved = pair[0];
++  pair[0] = {size:saved.size,arrayBuffer:()=>new Promise(resolve=>{release=resolve})};
++  let laterReads = 0;
++  const later = pair[1];
++  pair[1] = {size:later.size,arrayBuffer(){laterReads++;return later.arrayBuffer()}};
++  const pending = go.onclick();
++  assert.equal(go.disabled,true);
++  await missing.onclick();
++  release(await saved.arrayBuffer());
++  await pending;
++  assert.equal(practice.textContent,'missing · 1 mismatch');
++  assert.equal(result.textContent,'');
++  const late = go.onclick();
++  exp.oninput();
++  release(await saved.arrayBuffer());
++  await late;
++  assert.equal(laterReads,0);
++  assert.equal(result.textContent,'');
++  let reads = 0;
++  pair[0] = {size:1,arrayBuffer(){reads++;throw Error('fictional secret')}};
++  ref.onchange();
++  assert.equal(reads,0);
++  await go.onclick();
++  assert.equal(reads,1);
++  assert.equal(result.textContent,'unverifiable');
++  Object.defineProperty(exp,'files',{value:[]});
++  exp.onchange();
++  assert.equal(go.disabled,true);
++  assert.equal(result.textContent,'');
++  env.crypto = undefined;
++  await original.onclick();
++  assert.equal(practice.textContent,'original · 2 unverifiable');
++  console.log('3 practice CLI pairs, isolation, file mode, races, errors and unavailable crypto passed');
++}
++const dir = fs.mkdtempSync('/tmp/rop178-');
++run(dir).finally(()=>fs.rmSync(dir,{recursive:true}));
