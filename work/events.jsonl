@@ -455,3 +455,4 @@
 {"at":"2027-01-01T14:28:49+00:00","id":"R-208","event":"claim","run":"c44c6626f566cbc6","note":"started"}
 {"at":"2027-01-01T14:34:33+00:00","id":"R-208","event":"done","run":"c44c6626f566cbc6","note":"Offline runner, process tests and demo verified. See reviews/R-208.md."}
 {"at":"2027-01-01T14:38:04+00:00","id":"R-209","event":"claim","run":"6364d8edcaa7ca17","note":"started"}
+{"at":"2027-01-01T14:43:40+00:00","id":"R-209","event":"done","run":"6364d8edcaa7ca17","note":"Offline withdrawal prototype verified. See reviews/R-209.md."}
