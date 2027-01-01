@@ -1253,5 +1253,10 @@
     "id": "R-251",
     "task": "Prepare a compact bilingual no-code Markdown starter for the actual PR #13 challenge about unavailable independent review or reporting routes.",
     "accept": "Work branch only. Pin the exact public R-245 question and candidate Articles 10 and 11 and immediate annex. Give one missing-route counterexample, optional paper or existing safe AI prompt, private draft, deliberate local copy or exit and optional manual PR conversation with existing permission and public privacy warning. Stop on drift. Verify links, versions and no-code steps. Compare same-question discovery, paragraph lookups and end-to-end actions against main README and R-192, accounting for work-only discovery and R-193/214/220/228. Distinguish measured reachability from modeled effort. No implied assent, actual objection, second channel, receipt or participant. No posting, outreach, credentials, model call, new infrastructure, main or candidate change, PR action or merge decision."
+  },
+  {
+    "id": "R-252",
+    "task": "Measure whether standard OpenSSL CMS can support confidential prepublication review of a synthetic reply, addressing the missing R-242 return path.",
+    "accept": "Work only. Use installed OpenSSL CMS AuthEnvelopedData AES-GCM and disposable local test keys in private temporary storage. Verify exact bounded UTF-8 roundtrip, size, rejection of wrong recipient or damaged input without releasing partial output, and containment of plaintext in simulated logs and errors. Require independent trusted source and case binding and replay checks before release. Separate confidentiality from runner identity, log integrity, key custody, public ciphertext retention and unknown cost. Record measured results or concrete hold and remaining live gates including shared spend. No retained keys or real data, network test, model, label, workflow, permission, infrastructure, PR or protected change. No live authorization."
   }
 ]
