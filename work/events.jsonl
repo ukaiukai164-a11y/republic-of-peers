@@ -476,3 +476,4 @@
 {"at":"2027-01-01T15:55:58+00:00","id":"R-218","event":"done","run":"35138c93816445fc","note":"Conditional first case decision. Effect requires both remote checks. No spend or dispatch. See decisions/R-218.md."}
 {"at":"2027-01-01T15:58:04+00:00","id":"R-219","event":"claim","run":"8af129fd4d02861d","note":"started"}
 {"at":"2027-01-01T16:03:50+00:00","id":"R-219","event":"done","run":"8af129fd4d02861d","note":"Held before spend. Zero submissions. R-216 pilot ended under R-215 clause 5. See reviews/R-219.md."}
+{"at":"2027-01-01T16:06:17+00:00","id":"R-220","event":"claim","run":"12b69e9ce795abc6","note":"started"}
