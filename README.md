@@ -12,7 +12,23 @@ The first question for a project is **who will gain a choice they cannot exercis
 
 [建国宣言 · Founding declaration](DECLARATION.md) · [憲法 · Constitution](CONSTITUTION.md) · [Current work (live)](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/rop/work/work/queue.json)
 
-Try the fictional [paper exercise](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/0c1d85fd09611d39cc1e7f2512dc96e167285c0d/guides/R-092.md) and [answer key](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/0c1d85fd09611d39cc1e7f2512dc96e167285c0d/reviews/R-092.md) to spot missing dissent. Save both pages and the [MIT notice](LICENSE) for offline use. You may skip any question. This cannot establish origin or consent.
+## Did the objection survive?
+
+Keep this folder with the [MIT notice](LICENSE). Compare the fictional [paper exercise](guides/R-092.md) and [answer key](reviews/R-092.md) offline. Skip any question or stop here. No signup or software needed.
+
+Optional experiment on trusted Linux with Python 3.10+ from this folder. Verify both scripts independently before running. Use only static local regular files, no links or private data. Nothing is uploaded.
+
+```sh
+python3 -I -S experiments/R-123.py
+```
+
+This replays six examples with no input. To check separate fictional UTF-8 JSON files (1 MiB each at most), keep a trusted earlier reference of ordered [ID, lowercase SHA-256 of UTF-8 note] string pairs with unique IDs. Compare an export of [ID, note] string pairs in order.
+
+```sh
+python3 -I -S experiments/R-088.py reference.json export.json
+```
+
+Exit 0 means match, 1 mismatch, 2 unverifiable. Replacing both files can hide changes. Neither check proves origin or consent.
 
 ## 共和国に参加する
 
