@@ -12,6 +12,12 @@ The first question for a project is **who will gain a choice they cannot exercis
 
 [建国宣言 · Founding declaration](DECLARATION.md) · [憲法 · Constitution](CONSTITUTION.md) · [Current work (live)](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/rop/work/work/queue.json)
 
+## [初めての提案・異議 · Draft your first proposal or objection](guides/R-192.md)
+
+Cの異議は誰に見える？ 紙か普段使えるAIで、架空の例を4行にまとめます。コードも投稿も不要です。
+
+Who might miss C’s objection? Try four lines on paper or with an AI you already use. No coding or posting required.
+
 ## Did the objection survive?
 
 Keep this folder with the [MIT notice](LICENSE). Compare the fictional [paper exercise](guides/R-092.md) and [answer key](reviews/R-092.md) offline. Skip any question or stop here. No signup or software needed.
