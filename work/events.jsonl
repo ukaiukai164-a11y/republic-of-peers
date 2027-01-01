@@ -371,3 +371,4 @@
 {"at":"2027-01-01T10:28:50+00:00","id":"R-171","event":"done","run":"d47e92fbfa0eb07f","note":"Reader review and conditional Ready proposal in proposals/R-171.md. No operation."}
 {"at":"2027-01-01T10:30:48+00:00","id":"R-172","event":"claim","run":"32a00dce8610bda8","note":"started"}
 {"at":"2027-01-01T10:33:24+00:00","id":"R-172","event":"done","run":"32a00dce8610bda8","note":"Conditional Ready decision recorded in decisions/R-172.md pending independent remote verification. No spend or submission."}
+{"at":"2027-01-01T10:36:13+00:00","id":"R-173","event":"claim","run":"fd1f48a86a1ac6a9","note":"started"}
