@@ -182,3 +182,4 @@
 {"at":"2027-01-01T01:29:18+00:00","id":"R-086","event":"claim","run":"a28433dffe92064b","note":"started"}
 {"at":"2027-01-01T01:30:50+00:00","id":"R-086","event":"done","run":"a28433dffe92064b","note":"decisions/R-086.md records prospective adoption of R-085 subject to independent remote verification. No new authority or hold release."}
 {"at":"2027-01-01T01:35:39+00:00","id":"R-087","event":"claim","run":"4b4735a3b9a114a8","note":"started"}
+{"at":"2027-01-01T01:37:23+00:00","id":"R-087","event":"done","run":"4b4735a3b9a114a8","note":"reviews/R-087.md closes expired R-081. Zero spend and zero update attempts reported. Original README across 17 transitions, main unchanged. R-079 remains available."}
