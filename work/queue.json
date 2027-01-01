@@ -373,5 +373,10 @@
     "id": "R-075",
     "task": "Extend R-074 with an offline synthetic Unicode portability experiment comparing decoded notes with raw JSON bytes.",
     "accept": "Inspect check_export, make_inventory and existing test coverage first to avoid duplication. Fix an independent reference and specify expected outcomes before observing both CLIs' exit codes and outputs and comparing raw SHA-256 values. Use harmless fictional Japanese, combining characters and emoji. Cover formatting and ASCII escapes versus literal strings, NFC versus NFD, body line endings, ID order, escaped unpaired surrogates and invalid UTF-8. Distinguish equal decoded strings, visual similarity and byte identity. Explain limits on normalization and real consent. Record any discrepancies with synthetic evidence only. Run 44 existing tests. No user input, personal or real data, external operations or changes to existing tools or candidate. Preserve both R-050 holds, original expiry and zero attempts."
+  },
+  {
+    "id": "R-076",
+    "task": "Propose an inactive procedure weighing failure and recovery against harm from delaying useful work.",
+    "accept": "Keep rights, privacy, secrets, costs, irreversible external harm, delegation, protections and stops as hard limits. Separate unknown safety boundaries from bounded uncertainty. Compare worst impact, observation, recovery, persistent copies and notices, beneficiary value, delay, deadlines and investigation limits without invented metrics. Test wait, redirect, smallest lawful step and reject against R-050/051/069/070/072/073, PR 1 and low to high impact examples. Give exact prospective wording, scope, stop, review and repeal without exceptions or retroactivity. Preserve separate exact decisions, sole executor, expiry, readback and no resend. Independent worker position then King Crimson exact remote review before separate adoption decision. Deliberation only. No probes, operations, hold releases, extensions or permission or setting changes. Preserve R-050 expiry and zero attempts. Omit private details."
   }
 ]
