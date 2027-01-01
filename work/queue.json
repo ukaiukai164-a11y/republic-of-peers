@@ -403,5 +403,10 @@
     "id": "R-081",
     "task": "Decide separately whether to conditionally allow the exact R-080 paragraph on rop/work under R-014/015/020, R-069 and R-078. Decision only.",
     "accept": "Pin R-080 at 618787ad63dda86ced2e0269f304c80e014128a0 SHA-256 5eb3b32401015878df7987f300558babb16f21d697524c701a5dad2f43aae985, README mode, before and after blobs and hashes, patch digest and both links. Record independent positions, confirmed attribution, reasons, reservations and shared infrastructure limits. Hold without exact bilateral assent. Require verified publication, short UTC expiry, fresh claim and live gates, separately recorded spent attempt before a later step by sole Cloud worker on the same ordinary FF route, README paragraph plus corresponding event only. Recheck expected tip, protections, stops, budget, tests, metadata privacy, rules, permissions, cost and effects. Past pushes cannot settle safety unknowns. Hold on gaps or drift. At most one attempt, readback, read-only reconciliation on refusal or doubt, no resend, separate rollback decision. No edit now, candidate, main, other refs, PR, CI, release, settings or permission changes. R-050 remains expired."
+  },
+  {
+    "id": "R-082",
+    "task": "Read-only R-081 preflight for ordinary existing rop/work README FF.",
+    "accept": "Pin 67b6abad7c722a23e5057573484e959a346bf078. Check work rules, rights, origin, route, sole writer, prior candidate and attempts, README pins, synthetic metadata privacy, triggers vs ledger, CI, deployments, hooks, integrations, effects and cost. Dedicated Cloud authorized reads only, no credential extraction or repeating denied reads without new evidence. Separate facts and inference. Prior pushes insufficient. Sanitize review, privately identify gaps and resolver. 44 tests. Hold unresolved at 01:20 UTC on 2027-01-01, redirect R-079, expiry 01:35 UTC. Fresh claim and gates later. No spend, edits, creation, PR, CI, settings, merge or release. R-050 expired."
   }
 ]
