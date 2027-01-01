@@ -168,3 +168,4 @@
 {"at":"2027-01-01T00:52:54+00:00","id":"R-079","event":"claim","run":"f964f7aaafd714d2","note":"started"}
 {"at":"2027-01-01T00:55:07+00:00","id":"R-079","event":"done","run":"f964f7aaafd714d2","note":"reviews/R-079.md compares entry points and four tasks. 20 digests matched, nine files unchanged, both offline checks passed after source removal. 44 tests passed. External access and demand unverified."}
 {"at":"2027-01-01T00:57:25+00:00","id":"R-080","event":"claim","run":"fd75347be63b135f","note":"started"}
+{"at":"2027-01-01T00:59:27+00:00","id":"R-080","event":"done","run":"fd75347be63b135f","note":"proposals/R-080.md only. Disposable patch, reverse, local GFM render and two pinned targets checked. 44 tests passed. README unchanged. Separate decision required."}
