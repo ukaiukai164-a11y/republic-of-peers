@@ -174,3 +174,4 @@
 {"at":"2027-01-01T01:08:06+00:00","id":"R-082","event":"claim","run":"d45048ae62847e74","note":"started"}
 {"at":"2027-01-01T01:09:52+00:00","id":"R-082","event":"done","run":"d45048ae62847e74","note":"reviews/R-082.md records HOLD for R-081. Pins matched, 44 tests passed. Work requirements and external effects unresolved. No spend or README update."}
 {"at":"2027-01-01T01:12:51+00:00","id":"R-083","event":"claim","run":"a700c2a3d128f61d","note":"started"}
+{"at":"2027-01-01T01:14:38+00:00","id":"R-083","event":"done","run":"a700c2a3d128f61d","note":"reviews/R-083.md compares 12 synthetic CLI results at four sizes. Only the comparator rejected 1 MiB plus one byte. No body marker in output. 44 tests passed. No tool change."}
