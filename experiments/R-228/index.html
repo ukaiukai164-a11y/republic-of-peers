@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公開記録の照合 · R-228</title>
+<style>
+body{margin:auto;padding:5vw;max-width:48rem;background:#f5f3ea;color:#163831;font:1rem/1.6 system-ui}
+section{background:white;padding:1.3rem;border:1px solid #cbd6cc;border-radius:1rem;margin:1rem 0}
+h1,h2{line-height:1.25;margin:.4em 0}small,code{display:block;color:#425b56;overflow-wrap:anywhere}
+button{padding:.75rem 1rem;border:1px solid #126357;border-radius:.6rem;font:inherit;background:white;color:#114e44;margin:.3rem 0;cursor:pointer}
+#choose,#one{background:#115b50;color:white}button:focus-visible{outline:4px solid #dc871c}
+button:disabled{opacity:.6;cursor:default}li{padding:.35rem;border-bottom:1px solid #dde5dd}
+textarea{width:100%;height:9rem;box-sizing:border-box}summary{cursor:pointer;font-weight:bold}
+</style>
+<main>
+<noscript>照合機能が無効です。末尾の紙の手順をご覧ください。 / Checks unavailable. See paper steps below.</noscript>
+<b>RoP　/　R-228　·　OFFLINE</b>
+<h1>保存のはずが、解除？</h1>
+<p>R-226 の公開報告によると、作業を続ける予定（save）でしたが、記録されたのは担当の解除（release）でした。後に保留（hold）になりました。意図はログだけでは証明できません。下のAかBのどちらかを選んで照合してください。</p>
+<small lang="en">The report describes an intended save, an actual release and a later hold. The expected save comes from the incident report. The logs alone cannot establish intent. Choose either A or B. Results appear below both options.</small>
+<section>
+<h2>A · 最終版1件で確認 / One retained copy</h2>
+<p>下記のアドレスを別画面で開き、Download raw file で494行の公開ログを保存。未編集のまま「1件から復元」で選択してください。秘密や私的なファイルは選ばないでください。照合結果はBの下に表示します。</p>
+<small>Open this address separately and save the public 494-row log with Download raw file. Choose only this unedited public file. Compare the pins under B with a trusted reference. No upload.</small>
+<code>https://github.com/ukaiukai164-a11y/republic-of-peers/blob/e2ba2d0b3e688c885d4ceb214720f7747c874676/work/events.jsonl</code>
+<p>過去の4版は復元です。各版を別に取得した証明にはなりません。 / Earlier versions are reconstructed from one copy. Separate custody, authorship and authority are unproven.</p>
+<input hidden type="file" id="single" autocomplete="off">
+<button id="one">1件から復元 / Check one copy</button>
+<h2>B · 5版を別々に照合 / Five retained copies</h2>
+<details><summary> 公開ログ5版の入手方法 / Get five copies</summary>
+<p>信頼できる別の保管元から5版を入手するか、別のブラウザ画面で下の各アドレスを開き、Download raw file で保存します。上書きせず490～494の番号を付けてください。編集は不要です。別に保管された資料で下の版と SHA-256 を確認してください。同じサイトだけでは独立した裏付けにはなりません。</p>
+<small>Use an independent archive or open each address separately and choose Download raw file. Keep all five versions without editing. Compare the pins with an independent source. Copies from one host share its risks.</small>
+<div id="sources"></div>
+</details>
+
+<p>公開ログだけをまとめて選択（最大5件、各100 KiB）。個人情報・秘密は選ばないでください。全5件を同時に選択してください（順不同）。ページからの送信・保存はありません。</p>
+<small>Select all five public logs together in any order (100 KiB each at most). No private files. This page does not upload or store them.</small>
+<input hidden type="file" multiple id="files" autocomplete="off">
+<button id="choose">5版を選ぶ / Choose five</button>
+<button id="clear">スキップ・消去 / Skip or clear</button>
+<p id="state" role="status">未確認 / Not checked</p>
+<ul id="list"></ul>
+<button id="make" disabled>要約を表示 / Show summary</button>
+<small>表示後は選択された要約を手動でコピーできます。 / Copy the selected summary manually if desired.</small>
+<textarea id="output" hidden readonly autocomplete="off" aria-label="手動コピー / Copy manually"></textarea>
+</section>
+<details open><summary>紙で確認 / Paper check</summary>
+<p>各版を並べ、以前の行が残り、末尾だけが順に claim → release → claim → hold と増えるか確認。照合機能が使えない場合、バイト一致は未確認です。</p>
+<small>Compare the unchanged earlier lines and the four additions on paper. Paper cannot confirm byte equality. Matching this page's pins does not establish authorship, consent, delivery or authority. No vote is recorded.</small>
+<p>一致しても本人性・同意・受領・権限は証明できません。投票にはなりません。</p></details>
+</main>
+<script>
+'use strict'
+const pins=[{"commit":"7de6cd8b2e3ac79866b992af2f4201ed13129fbe","count":490,"sha256":"be72eb1bb6e440ed4d17894dec0bff6c184d9cef48860ef404bacfc9b421b627"},{"commit":"67433d6cb8d51d866b94d34794a4dab6ef331efd","count":491,"sha256":"ed28ceb791aa3c731f5de0855f3a84058b992ee24f0974c9a0f330c06daf816c","line":"{\"at\":\"2027-01-01T17:00:03+00:00\",\"id\":\"R-226\",\"event\":\"claim\",\"run\":\"14ba4d53330db8da\",\"note\":\"started\"}\n"},{"commit":"794c1fa004b5b4d5aa9878c28c129739ec5c72c0","count":492,"sha256":"0c2841785d756e102ec423add55c87dfe55e810edc3dbd4eff09c71f6f347d10","line":"{\"at\":\"2027-01-01T17:03:29+00:00\",\"id\":\"R-226\",\"event\":\"release\",\"run\":\"14ba4d53330db8da\",\"note\":\"R-225 run 14ba4d53330db8da T=2027-01-01T16:58:18.534Z cutoff=2027-01-01T17:18:18.534Z sole attempt spent before dispatch, no execution reported\"}\n"},{"commit":"069f983e6032f36718737313d6fb8410ae0c1e9f","count":493,"sha256":"7d6d8ee8859cf0e5b3dbbe814b782e0b6e17c36b8311d06f806942cb2ab211c5","line":"{\"at\":\"2027-01-01T17:09:57+00:00\",\"id\":\"R-226\",\"event\":\"claim\",\"run\":\"3a69a1720c2502d9\",\"note\":\"started\"}\n"},{"commit":"e2ba2d0b3e688c885d4ceb214720f7747c874676","count":494,"sha256":"8d1d33b5f95e044158155ea39aaa5f496c67b72d16499896e620b0fb3581ed7e","line":"{\"at\":\"2027-01-01T17:14:01+00:00\",\"id\":\"R-226\",\"event\":\"hold\",\"run\":\"3a69a1720c2502d9\",\"note\":\"Administrative hold only. R-225 spent, zero candidate dispatches. Never retry R-226 or reuse authority. See reviews/R-226.md.\"}\n"}]
+const el=id=>document.getElementById(id)
+const labels=['基準 Base','着手 Claim','解除 Release','管理用着手 Claim','保留 Hold']
+const slots=pins.map((p,i)=>{
+ const address=document.createElement('code')
+ address.textContent=p.count+' · https://github.com/ukaiukai164-a11y/republic-of-peers/blob/'+p.commit+'/work/events.jsonl'
+ const digest=document.createElement('code')
+ digest.textContent='SHA-256 · '+p.sha256
+ el('sources').append(address,digest)
+ const li=document.createElement('li')
+ el('list').append(li)
+ return li
+})
+let generation=0, resultMode=''
+const idle='未確認 / Not checked'
+function show(i,msg){slots[i].textContent=pins[i].count+' · '+labels[i]+' — '+msg}
+function reset(msg=idle){
+ generation++
+ resultMode=''
+ el('single').value=''
+ el('files').value=''
+ el('make').disabled=true
+ el('output').value=''
+ el('output').hidden=true
+ el('state').textContent=msg
+ slots.forEach((_,i)=>show(i,idle))
+}
+function exact(next,prev,p){
+ const tail=new TextEncoder().encode(p.line)
+ return next.length===prev.length+tail.length &&
+ prev.every((v,i)=>next[i]===v) && tail.every((v,i)=>next[prev.length+i]===v)
+}
+async function inspect(files,one=false){
+ reset('照合中 / Checking')
+ const token=generation
+ if(!globalThis.crypto?.subtle?.digest || typeof TextEncoder!=='function')return reset('確認不能・紙で確認 / Unavailable. Use paper.')
+ if(!files.length)return reset('未選択 / Missing files')
+ if((one&&files.length!==1)||files.length>5 || files.some(f=>!Number.isSafeInteger(f.size)||f.size<1||f.size>102400))
+   return reset('件数・サイズ範囲外 / Count or size outside limits')
+ const found=new Map()
+ let bad=false
+ try{
+  for(const f of files){
+   const bytes=new Uint8Array(await f.arrayBuffer())
+   if(token!==generation)return
+   if(bytes.length!==f.size)throw Error()
+   const h=new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256',bytes))
+   if(token!==generation)return
+   const hex=Array.from(h,v=>v.toString(16).padStart(2,'0')).join('')
+   const i=pins.findIndex(p=>p.sha256===hex)
+   if(i<0||found.has(i)||bytes.reduce((n,v)=>n+Number(v===10),0)!==pins[i].count){bad=true;continue}
+   found.set(i,bytes)
+  }
+  if(one){
+   if(!found.has(4))return reset('494行版と不一致 / Final copy mismatch')
+   const full=found.get(4)
+   let count=0
+   for(let offset=0;offset<full.length;offset++){
+    if(full[offset]!==10)continue
+    count++
+    if(count<490||count>493)continue
+    const prefix=full.subarray(0,offset+1)
+    const digest=new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256',prefix))
+    if(token!==generation)return
+    const hex=Array.from(digest,v=>v.toString(16).padStart(2,'0')).join('')
+    if(hex!==pins[count-490].sha256)return reset('復元不一致 / Prefix mismatch')
+    found.set(count-490,prefix)
+   }
+  }
+  for(let i=0;i<5;i++){
+   if(!found.has(i)){show(i,'不足 / Missing');continue}
+   if(i&&!found.has(i-1)){show(i,'版一致・追記未確認 / Digest matched, append unknown');continue}
+   if(i&&!exact(found.get(i),found.get(i-1),pins[i])){bad=true;show(i,'追記不一致 / Append mismatch');continue}
+   show(i,one&&i<4?'復元一致 / Reconstructed match':'一致 / Matched')
+  }
+  const ok=!bad&&found.size===5
+  el('state').textContent=bad?'不一致または重複 / Mismatch or duplicate':ok?(one?'1件から復元・追記4件一致 / One copy, four reconstructed prefixes matched':'5版と追記4件が一致 / Five logs and four appends matched'):'不足 / Incomplete'
+  if(ok)resultMode=one?'One retained copy, 490-493 reconstructed. No evidence of separate custody.':'Five supplied copies. Independent custody unverified.'
+  el('make').disabled=!ok
+ }catch{if(token===generation)reset('確認不能・紙で確認 / Unavailable. Use paper.')}
+}
+el('one').onclick=()=>{reset();el('single').click()}
+el('single').onchange=()=>inspect(Array.from(el('single').files),true)
+el('choose').onclick=()=>{reset();el('files').click()}
+el('files').onchange=()=>inspect(Array.from(el('files').files))
+el('clear').onclick=()=>reset('消去済み / Cleared')
+el('make').onclick=()=>{
+ if(el('make').disabled||!resultMode)return
+ el('output').value='R-228 v2 | '+resultMode+' R-227 witness | 490-494 | 5 SHA256 and counts matched, 4 exact appends. Row 492 release differs from hypothetical save reconstructed from report R-226. Row 494 hold. Local comparison only. No authorship or authority. No identity, consent, receipt or vote established.'
+ el('output').hidden=false
+ el('output').select()
+}
+reset()
+</script>
+</html>

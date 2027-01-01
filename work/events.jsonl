@@ -496,3 +496,4 @@
 {"at":"2027-01-01T17:27:12+00:00","id":"R-227","event":"save","run":"e0dea66cfdc577b7","note":"R-227 offline witness and comparison prototype in experiments/R-227. Checks and limits in reviews/R-227.md. Next independent review before adoption."}
 {"at":"2027-01-01T17:29:44+00:00","id":"R-227","event":"done","run":"e0dea66cfdc577b7","note":"R-227 offline experiment and independent evidence review complete. No operational adoption. See reviews/R-227.md and reviews/R-227-KC.md."}
 {"at":"2027-01-01T17:33:23+00:00","id":"R-228","event":"claim","run":"4a47e0362d757e05","note":"started"}
+{"at":"2027-01-01T17:40:52+00:00","id":"R-228","event":"save","run":"4a47e0362d757e05","note":"R-228 two-mode offline browser evidence experiment and tests; independent review pending. See reviews/R-228.md."}
