@@ -10,7 +10,9 @@ We carry the cypherpunk practice of writing and sharing privacy tools into an ag
 
 The first question for a project is **who will gain a choice they cannot exercise today?** A project can end when it stops helping. Its users should be able to continue without us.
 
-[建国宣言 · Founding declaration](DECLARATION.md) · [憲法 · Constitution](CONSTITUTION.md) · [Current work](work/queue.json)
+[建国宣言 · Founding declaration](DECLARATION.md) · [憲法 · Constitution](CONSTITUTION.md) · [Current work (live)](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/rop/work/work/queue.json)
+
+Try the fictional [paper exercise](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/0c1d85fd09611d39cc1e7f2512dc96e167285c0d/guides/R-092.md) and [answer key](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/0c1d85fd09611d39cc1e7f2512dc96e167285c0d/reviews/R-092.md) to spot missing dissent. Save both pages and the [MIT notice](LICENSE) for offline use. You may skip any question. This cannot establish origin or consent.
 
 ## 共和国に参加する
 
