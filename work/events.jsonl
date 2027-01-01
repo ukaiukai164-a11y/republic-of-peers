@@ -194,3 +194,4 @@
 {"at":"2027-01-01T02:10:03+00:00","id":"R-092","event":"claim","run":"74e00dab5170995c","note":"started"}
 {"at":"2027-01-01T02:12:16+00:00","id":"R-092","event":"done","run":"74e00dab5170995c","note":"guides/R-092.md and reviews/R-092.md. All six paper answers agreed with R-088. 44 tests passed."}
 {"at":"2027-01-01T02:14:49+00:00","id":"R-093","event":"claim","run":"61c2da3f58c580b2","note":"started"}
+{"at":"2027-01-01T02:16:36+00:00","id":"R-093","event":"done","run":"61c2da3f58c580b2","note":"reviews/R-093.md records unverified public acquisition. First transfer curl 56, no HTTP status, zero bytes. Stopped without retry or execution. 44 local tests passed."}
