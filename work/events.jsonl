@@ -427,3 +427,4 @@
 {"at":"2027-01-01T13:03:29+00:00","id":"R-196","event":"claim","run":"85eb4a33cd6dffe8","note":"started"}
 {"at":"2027-01-01T13:06:58+00:00","id":"R-196","event":"done","run":"85eb4a33cd6dffe8","note":"Conditional decision on R-195 only. See decisions/R-196.md. No dispatch."}
 {"at":"2027-01-01T13:09:11+00:00","id":"R-197","event":"claim","run":"14d3c18d764a1510","note":"started"}
+{"at":"2027-01-01T13:12:21+00:00","id":"R-197","event":"save","run":"14d3c18d764a1510","note":"R-196 run 14d3c18d764a1510 T=2027-01-01T13:07:26Z cutoff=2027-01-01T13:27:26Z sole attempt spent before dispatch, no execution reported"}
