@@ -463,3 +463,4 @@
 {"at":"2027-01-01T15:05:20+00:00","id":"R-212","event":"claim","run":"bfab4c987005152d","note":"started"}
 {"at":"2027-01-01T15:12:49+00:00","id":"R-212","event":"done","run":"bfab4c987005152d","note":"Offline voluntary feedback helper verified. See reviews/R-212.md."}
 {"at":"2027-01-01T15:17:09+00:00","id":"R-213","event":"claim","run":"f2bd5f850e1a8ef5","note":"started"}
+{"at":"2027-01-01T15:22:12+00:00","id":"R-213","event":"done","run":"f2bd5f850e1a8ef5","note":"Offline feedback page checked with mock DOM. See reviews/R-213.md."}
