@@ -223,3 +223,4 @@
 {"at":"2027-01-01T03:37:06+00:00","id":"R-106","event":"claim","run":"056f388cdd692a7a","note":"started"}
 {"at":"2027-01-01T03:39:12+00:00","id":"R-106","event":"done","run":"056f388cdd692a7a","note":"reviews/R-106.md exact guard passed 15 inputs, local Git accepted one and rejected two without ref changes on refusal. 44 tests passed."}
 {"at":"2027-01-01T03:41:44+00:00","id":"R-107","event":"claim","run":"fcc3b12a193ad593","note":"started"}
+{"at":"2027-01-01T03:45:33+00:00","id":"R-107","event":"done","run":"fcc3b12a193ad593","note":"decisions/R-107.md records conditional stage two pending independent verification. No spend or dispatch. 44 tests passed."}
