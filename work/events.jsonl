@@ -289,3 +289,4 @@
 {"at":"2027-01-01T07:06:52+00:00","id":"R-135","event":"claim","run":"c1eda27e8327cdf6","note":"started"}
 {"at":"2027-01-01T07:08:39+00:00","id":"R-135","event":"done","run":"c1eda27e8327cdf6","note":"reviews/R-135.md verifies offline access and flags two input preconditions."}
 {"at":"2027-01-01T07:12:30+00:00","id":"R-136","event":"claim","run":"62935029a38d7a4d","note":"started"}
+{"at":"2027-01-01T07:14:23+00:00","id":"R-136","event":"done","run":"62935029a38d7a4d","note":"proposals/R-136.md proposes conditional Ready only for Draft 3. No authority or PR change."}
