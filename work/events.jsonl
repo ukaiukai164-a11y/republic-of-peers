@@ -459,3 +459,4 @@
 {"at":"2027-01-01T14:45:56+00:00","id":"R-210","event":"claim","run":"5c5e749bbb5426ba","note":"started"}
 {"at":"2027-01-01T14:55:02+00:00","id":"R-210","event":"done","run":"5c5e749bbb5426ba","note":"Offline panel tested with mock widgets and real runner subprocesses. See reviews/R-210.md."}
 {"at":"2027-01-01T14:57:23+00:00","id":"R-211","event":"claim","run":"7ad82ab619aa9828","note":"started"}
+{"at":"2027-01-01T15:02:46+00:00","id":"R-211","event":"done","run":"7ad82ab619aa9828","note":"Verified reproducible offline kit and workspace continuity. See reviews/R-211.md."}
