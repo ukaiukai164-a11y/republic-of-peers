@@ -522,3 +522,4 @@
 {"at":"2027-01-01T22:12:02+00:00","id":"R-239","event":"claim","run":"895a7d218c255152","note":"started"}
 {"at":"2027-01-01T22:16:11+00:00","id":"R-239","event":"done","run":"895a7d218c255152","note":"R-239 offline authorization and replay gate verified with synthetic local state. No live model dispatch. See experiments/R-239/README.md."}
 {"at":"2027-01-01T22:18:26+00:00","id":"R-240","event":"claim","run":"fe39ba5adc5c9d85","note":"started"}
+{"at":"2027-01-01T22:22:35+00:00","id":"R-240","event":"done","run":"fe39ba5adc5c9d85","note":"R-240 offline synthetic handoff and portable receipt verified. No live model or delivery. See experiments/R-240/README.md."}
