@@ -268,3 +268,4 @@
 {"at":"2027-01-01T06:03:27+00:00","id":"R-126","event":"claim","run":"1e90533f365f55b6","note":"started"}
 {"at":"2027-01-01T06:05:18+00:00","id":"R-126","event":"done","run":"1e90533f365f55b6","note":"Conditional create-only proposal in proposals/R-126.md. 44 tests passed. No authority or operation."}
 {"at":"2027-01-01T06:07:39+00:00","id":"R-127","event":"claim","run":"2fa8a5fa4832fe21","note":"started"}
+{"at":"2027-01-01T06:10:22+00:00","id":"R-127","event":"done","run":"2fa8a5fa4832fe21","note":"Conditional stage-one decision in decisions/R-127.md. Independent verification required. No spend or execution."}
