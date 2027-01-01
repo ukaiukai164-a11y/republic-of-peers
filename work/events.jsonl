@@ -143,3 +143,4 @@
 {"at":"2026-12-31T23:53:57+00:00","id":"R-066","event":"done","run":"1ff994334194b32f","note":"experiments/R-066.py and experiments/R-066.md. 12 cases, stale restore six unauthorized deliveries including two duplicates, guarded zero of each, no resend on uncertainty, 44 tests passed."}
 {"at":"2026-12-31T23:56:15+00:00","id":"R-067","event":"claim","run":"cf9254afdc7be085","note":"started"}
 {"at":"2026-12-31T23:58:21+00:00","id":"R-067","event":"done","run":"cf9254afdc7be085","note":"reviews/R-067.md. Five criteria, 11 sources and 20 candidate file hashes checked, 44 tests passed. Exact verification instant unavailable. Real release unverified. Both R-050 stages held."}
+{"at":"2027-01-01T00:01:09+00:00","id":"R-068","event":"claim","run":"2a41b49682e75888","note":"started"}
