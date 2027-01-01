@@ -413,5 +413,10 @@
     "id": "R-083",
     "task": "Assess offline resource bounds for readers checking received public notes using small synthetic files.",
     "accept": "Review existing coverage and compare whole-file reads in check_export.py and make_inventory.py with the R-054 inventory comparator's 1 MiB bound. Check for explicit limits. Use a few harmless local repeated-text fixtures around 32 KiB, 512 KiB and 1 MiB, at most 2 MiB per file. No stress or exhaustion tests. Record actual sizes, CLI statuses, output byte counts and body leakage checks. Report timing or memory only if measured. Propose offline acceptance criteria for human and AI readers and justify any suggested size cap. State assumptions and limits without guarantees for huge files or hostile environments. Run 44 existing tests. Report only, no real data, external operations, tool, candidate or README changes. R-081 stays held with zero attempts and R-050 expired."
+  },
+  {
+    "id": "R-084",
+    "task": "Prototype bounded offline verification of synthetic notes and references after R-083.",
+    "accept": "Add only experiments/R-084.py and a report as deliverables. Adapt the R-054 regular-file pattern in an isolated toy harness. Bound both inputs to 1 MiB each with a limit-plus-one read before UTF-8 and JSON decoding. Preserve decoded comparison semantics. Test exact cap and one byte over separately for reference and export, small Unicode and formatting, empty, invalid UTF-8, symlinks and nonregular inputs. Reject FIFO before opening. Verify status and generic errors without body leaks or partial inventory. Serial offline synthetic fixtures only, at most 2 MiB per file. Run 44 existing tests. Explain static filesystem assumptions, TOCTOU and decoded memory limits. No hostile tests, network or external actions. Leave existing tools, candidate and README unchanged. R-081 held with zero attempts and R-050 expired."
   }
 ]
