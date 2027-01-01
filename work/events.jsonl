@@ -537,3 +537,4 @@
 {"at":"2027-01-01T23:13:08+00:00","id":"R-246","event":"claim","run":"dfe288d0c07f464f","note":"started"}
 {"at":"2027-01-01T23:16:21+00:00","id":"R-246","event":"done","run":"dfe288d0c07f464f","note":"R-246 conditional Draft decision recorded. No spend, PR or promulgation. See decisions/R-246.md."}
 {"at":"2027-01-01T23:18:38+00:00","id":"R-247","event":"claim","run":"b9f33f80dc7a10a9","note":"started"}
+{"at":"2027-01-01T23:21:30+00:00","id":"R-247","event":"save","run":"b9f33f80dc7a10a9","note":"R-247 spends sole R-246 Draft attempt; decision b9114ac54cdeaaaf4a9c516286fb078f939e3cf6; run b9f33f80dc7a10a9; T 2027-01-01T23:17:00.070Z; cutoff 2027-01-01T23:37:00.070Z; zero PR dispatches; await independent marker verification and explicit dispatch."}
