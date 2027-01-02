@@ -6,6 +6,11 @@
 Open the text directly without downloading the source or running Python. You can decline or stop on paper.
 This historical copy proves no receipt or current authority. For optional verification, use a separately trusted digest.
 
+[架空の回答を手元で確認する（任意） / Optional offline preview of a fictional reply](../R-308/README.md)
+
+自動送信はありません。自分で共有を選ぶ場合だけ、投稿前に Issue 5 が受付中か、冒頭全文、最新の条件、投稿権限を自分で確認してください。
+The preview sends nothing. If you choose to share manually, first check that Issue 5 is open and verify its full opening post, current terms and your permission to post.
+
 ## 再作成と検証（任意） / Optional reproduction and verification
 
 紙だけで考え、投稿せずに終了できます。記録は過去の公開資料です。現在の受付、参加、投票や権限を証明しません。
