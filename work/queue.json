@@ -1738,5 +1738,10 @@
     "id": "R-348",
     "task": "Put the pinned R-347 no-code page first for participation in guides/README.md and bundle the existing historical Issue 5 offline transfer and verification tools in guides/R-348/{participant.zip,build.py,README.md}.",
     "accept": "Preserve old links and originals. Flat bounded reproducible ZIP with exact R-347/325/337/338 HTML, optional R-341 CLI, R-307 paper, MIT, SHA256 manifest and bilingual first steps. Verify two builds, unpacked pins, malformed refusals and catalogue targets. Model four browser tools to one download plus extraction, reading alone stays one. Read or decline, optional explicit plaintext save, separate trusted pins and external signing only, current terms and consent checked independently. No real inputs, keys, sending, network, authority, native use or adoption claim. Preserve R-227 and all holds."
+  },
+  {
+    "id": "R-349",
+    "task": "Stage only proposals/R-349.patch and reviews/R-349.md as a standalone offline distribution alternative to R-324 and overlapping R-303 discovery, preserving earlier records.",
+    "accept": "Five candidate paths only on disposable main 7d92: bilingual README retaining R-192 with Issue 5 and pinned R-298 links, guides/README.md and exact R-346 privacy-v3.zip, R-348 participant.zip and historical R-328 source-kit.zip. Verify local archive links, trusted bytes, MIT, provenance, blobs, trees, tests, binary apply and reverse on main and isolated prospective R-276 tree. No stacking, protected edits, live refs, PR, Issue, outreach, model, fees or rights. Keep R-227, Gemini and PR 13 review and preview holds. Local tests confer no approval. Rebuild against actual effective base and require separate decisions."
   }
 ]
