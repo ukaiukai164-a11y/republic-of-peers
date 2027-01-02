@@ -592,3 +592,4 @@
 {"at":"2027-01-02T09:23:00+00:00","id":"R-272","event":"claim","run":"af049cbf4aed367a","note":"started"}
 {"at":"2027-01-02T09:24:27+00:00","id":"R-272","event":"save","run":"af049cbf4aed367a","note":"R-272 proposed optional internal evidence links. Await independent verification of this save and exact proposal before review. No decision."}
 {"at":"2027-01-02T09:26:10+00:00","id":"R-272","event":"done","run":"af049cbf4aed367a","note":"R-272 records bilateral adoption of optional internal evidence links pending independent remote verification within R-271. See decisions/R-272.md."}
+{"at":"2027-01-02T09:28:31+00:00","id":"R-273","event":"claim","run":"0a2c0f7217c43f2c","note":"started"}
