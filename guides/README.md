@@ -4,6 +4,22 @@
 
 Save only what you need. Before opening a file, compare its SHA-256 with an independently trusted digest. Stop on a mismatch. This page alone cannot establish origin.
 
+## 参加を試す / Try participating
+
+### [読む・辞退する・下書きを作る / Start here · index.html](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/fd8e74ab39861bdaf88c64a65aaf37406f0a155e/guides/R-347/index.html) · 21,837 bytes
+
+SHA-256 `2978561755abc3c532cc2cc68fad14357e9edd2fef72c5a17aafac1436ec46b1` · [手順 / Guide](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/fd8e74ab39861bdaf88c64a65aaf37406f0a155e/guides/R-347/README.md)
+
+この1枚で過去の Issue 5 を読めます。希望時だけ架空の下書きを平文保存。投稿されません。
+Read the historical question offline in this one file. Saving a fictional draft as plaintext is optional. Nothing is posted.
+
+### [別端末での照合も行う / Optional transfer kit](R-348/participant.zip) · 57,168 bytes
+
+SHA-256 `2c022128f3d03e0a26181125029cf80a1a56b997e922de74c73588348e1cd36a` · [展開と検証 / Unpack and verify](R-348/README.md)
+
+展開後は README.txt から。紙版と署名確認も同梱。実際の共有前には現行の条件・権限・同意を別途確認してください。
+After extraction read README.txt. Includes paper and signature checks. Independently verify current terms, permission and consent before sharing.
+
 ## プログラミング不要 / No coding needed
 
 ### [公開前の原稿確認 / Review a draft · index.html](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/b66df341532ccc7df532d189a44abe57dc6cb125/guides/R-335/index.html) · 7,769 bytes

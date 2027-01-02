@@ -745,3 +745,4 @@
 {"at":"2027-01-02T16:55:09+00:00","id":"R-347","event":"claim","run":"7047f2930dbf94a3","note":"started"}
 {"at":"2027-01-02T17:00:09+00:00","id":"R-347","event":"done","run":"7047f2930dbf94a3","note":"R-347 single-page historical exercise. Exact packet and prompt, simulated DOM 2 pages to 1 and 1 transcription to 0, four canonical R325 imports and wrong pins, seven invalid, eight resets and eight races, 44 regressions. No native use or submission claim."}
 {"at":"2027-01-02T17:02:54+00:00","id":"R-348","event":"claim","run":"24b2ecd3f8762eaf","note":"started"}
+{"at":"2027-01-02T17:04:59+00:00","id":"R-348","event":"done","run":"24b2ecd3f8762eaf","note":"R-348 historical participation kit and direct reader. Two identical builds, nine stored entries, four HTML pages plus CLI, paper and MIT matched. Four malformed archives and existing destination refused. 45 catalogue links and 44 regressions checked. No native use or submission claim."}
