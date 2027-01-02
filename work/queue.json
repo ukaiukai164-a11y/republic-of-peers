@@ -1613,5 +1613,10 @@
     "id": "R-323",
     "task": "Give first-time readers one bilingual download catalogue in guides/README.md only plus ordinary ledger.",
     "accept": "Direct immutable links to R-321 privacy.zip, R-322 index.html, R-312 audit.zip and R-307 paper alternative. Verify target Git blobs, byte sizes, SHA256 and source/test links against independent public pins. Give brief safe first steps and limitations, separate trust, no-code versus Python requirements and historical scope. Compare discovery across folders versus one entry page without inferring live availability, native testing, uptake or release. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or rights changes."
+  },
+  {
+    "id": "R-324",
+    "task": "Prepare one inert offline distribution candidate for the default archive. Only proposals/R-324.patch and reviews/R-324.md plus ordinary ledger.",
+    "accept": "Disposable main 7d92ab68d73c2c119d2087dfefc863af4f2f317e git diff --binary. Minimal bilingual root README link preserving R-192, guides/README.md from R-323 with local paths and offline first steps, pinned source/test links, exact guides/R-321/privacy.zip, R-322/index.html, R-306/issue5.txt and R-312/audit.zip from 42b3abece04f9acd83d93d599b077cfdedb96379. Verify all six paths, modes, bytes, SHA256, blobs, trees, MIT notices, provenance, local archive access and exact reverse. Alternative only for overlapping distribution in R-299/302/303, no stacking or unrelated supersession. Preserve R-227, PR 13 review and Gemini hold, revalidate changed base before any decision. No actual PR, main, new ref, release, outreach, fees or rights."
   }
 ]
