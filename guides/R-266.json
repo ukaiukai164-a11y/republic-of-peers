@@ -1,0 +1,39 @@
+{
+  "format": "RoP voluntary tasks 1",
+  "en": "Choose either question or neither. Open its source in a text reader. Keep a private draft on paper or locally, discard it or leave at any time. No account or AI needed. Optional local tools may treat this as data only. No vote or submission.",
+  "ja": "どちらも選ばなくて構いません。source の資料を読み、紙や端末に非公開で下書きできます。破棄・離脱は自由。アカウントもAIも不要です。投票や送信は行いません。",
+  "sharing": "Snapshots only. Before optional manual public sharing with a GitHub account, recheck the live target, open and unlocked state, title, body and applicable PR version. If changed, stale or uncertain, stay offline. Never post private data. 公開は任意です。対象・受付状態・本文・版を再確認できなければ手元に留め、個人情報や秘密は公開しないでください。",
+  "automatic_submission": false,
+  "choices": [
+    {
+      "question": "Which copy reveals an altered objection? / 改変された異議をどの控えで見抜けますか？",
+      "source": "https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/b0b1e66197cd1fb4c72c197a86e0408c5644ebb0/guides/R-220.md",
+      "bytes": 5376,
+      "sha256": "03206af7e707c634e664240878aa7f231d214cc9ab55124e9406d4e7edcf4791",
+      "target": "https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5",
+      "id": 7427413105,
+      "observed_utc": "2027-01-02T08:56:34Z",
+      "state": "open",
+      "locked": false,
+      "title_sha256": "c44292c405ddb6a2542f18cb469ec11b19313e49e88a4563fd5834e0be763c6c",
+      "body_sha256": "85887cf9b8f55903f323a2686c846f742d9e14ee97190c17a5c5a9bf61fddbeb"
+    },
+    {
+      "question": "Can an objection survive an intake outage? / 受付停止中の異議を残せますか？",
+      "source": "https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/b0b1e66197cd1fb4c72c197a86e0408c5644ebb0/guides/R-253.txt",
+      "bytes": 28189,
+      "sha256": "d2ebe41dc71c608e760ec223f4931520322d1ad878ef4c8c3203398ea41d2c7f",
+      "target": "https://github.com/ukaiukai164-a11y/republic-of-peers/pull/13",
+      "id": 6187000510,
+      "observed_utc": "2027-01-02T08:56:35Z",
+      "state": "open",
+      "locked": false,
+      "title_sha256": "37d9d1e067ebd20a75726d871ae123d6d02d1187849b3d54b1ec31663afce52a",
+      "body_sha256": "c7113384de6141d7c97748e764c63e19ea12d0d289aa01042bde80d673723af8",
+      "merged": false,
+      "draft": false,
+      "base": "dd0694bf5143ec88fbdf5b7d781612a42b63fcd8",
+      "head": "8e4a4e097844b1c2e98cf09c92e6a8ebfe4482d8"
+    }
+  ]
+}
