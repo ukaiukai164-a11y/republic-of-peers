@@ -611,3 +611,4 @@
 {"at":"2027-01-02T10:14:25+00:00","id":"R-280","event":"claim","run":"8762fc3f5f59d644","note":"started"}
 {"at":"2027-01-02T10:18:09+00:00","id":"R-280","event":"done","run":"8762fc3f5f59d644","note":"R-280 distinguished equal logs with different queues against a separately pinned history. 22 cases and 44 regressions passed. R-265 trial ends without renewal. See guides/R-280/README.md."}
 {"at":"2027-01-02T10:23:00+00:00","id":"R-281","event":"claim","run":"733cb874f2835490","note":"started"}
+{"at":"2027-01-02T10:26:17+00:00","id":"R-281","event":"done","run":"733cb874f2835490","note":"R-281 reviewed six closed deliveries and proposed one offline paper-guide rehearsal. No adoption or PR authority. See proposals/R-281.md."}
