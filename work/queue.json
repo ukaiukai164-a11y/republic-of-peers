@@ -1493,5 +1493,10 @@
     "id": "R-299",
     "task": "Prepare a self-contained offline file checker release candidate for main 7d92ab68d73c2c119d2087dfefc863af4f2f317e. Only inert proposals/R-299.patch, reviews/R-299.md and ordinary ledger on work.",
     "accept": "In a disposable reconstruction add only a bilingual README entry and guides/R-291/{index.html,README.md,check.cjs}. Preserve exact R-291 HTML. Replace work-only R-220/R-253 sample dependencies in docs and tests with self-contained public or synthetic examples and trusted digest vectors. Verify scoped paths, modes, hashes, tree, relative links, reverse recovery and isolated folder portability. Compare original and portable test dependencies, retain 19 simulated verdict checks including mismatches, limits and stale results, run applicable regression. Document trust, privacy, no automatic uploads and actual browser or uptake unknown. No browser restriction bypass, installation, deployment, new ref, live PR/main or external action, permissions, fees or model. Preserve PR 13 review and Gemini hold."
+  },
+  {
+    "id": "R-300",
+    "task": "Build a standalone offline PNG chunk privacy checker for local use before sharing. Only guides/R-300/{index.html,check.cjs,README.md} and ordinary ledger.",
+    "accept": "Bound file size before read and chunk count. Check PNG signature, chunk framing, types, CRC and supported critical structure. Report only fixed flags for eXIf, tEXt/zTXt/iTXt, tIME, other ancillary including unknown, and bytes after IEND. Separate no detected flags from invalid or unsupported. No decoding, rendering, filenames in results, raw data or error display, uploads, app storage, dependencies or network. Clear and suppress stale reads. Test synthetic CRC-valid fixtures, malformed, oversized, truncated, trailing, unknown and race cases with Node simulated DOM. Explain structural limits, pixels, steganography and OS traces. No sanitization, safety or anonymity claim, browser bypass, install, deployment, PR/main, outreach, Gemini, fees or new rights. Preserve R-227 and existing holds."
   }
 ]
