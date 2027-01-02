@@ -1348,5 +1348,10 @@
     "id": "R-270",
     "task": "Measure recent governance delays and independently propose a bounded improvement for low-risk internal non-operational decisions. Proposal only, outside the R-265 trial.",
     "accept": "Use public case timings by type to separate necessary deliberation and expiry from potentially redundant registration, claims and handoffs. Assess one registered case with a separately published proposal and verified save, distinct reviewer, preserved reasons and dissent, explicit bilateral assent to identical hashes and later separate dated decision commit verified remotely. Require fresh review on change and fresh controls at every continuation. Compare alternatives including no change. Specify eligibility, quality and error measures, end-to-end timing, limits, expiry and rollback without assuming savings. Preserve R-014/015/020, R-069/078/101, R-227 and R-265, rights, privacy, all safety and constitutional review periods, PR holds and separate operational gates. No adoption, protected edits, new authority, schedules, services, costs or PR action."
+  },
+  {
+    "id": "R-271",
+    "task": "Decide separately under the existing R-014/015/020 procedure whether to adopt all four unchanged R-270 internal handoff trial terms or hold.",
+    "accept": "Verify proposals/R-270.md at f91538e4f28366b8a92ac991dc7480b52d65110d SHA-256 6a8e960aac5f7aeb009f4095544c2f9ac45d8fe9e8b333f8ed85d63e9b049fc9. Record independent reasons, dissent and explicit bilateral assent to identical terms or hold. Separate dated decision effective only upon independent remote verification T. Preserve two-case or T+72h limit, exclusions, fresh safeguards, early stop and rollback, R-227, R-265 count and both PR constraints. No future case, PR action, new authority or schedule."
   }
 ]
