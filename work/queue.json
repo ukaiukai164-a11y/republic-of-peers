@@ -1538,5 +1538,10 @@
     "id": "R-308",
     "task": "Build an optional standalone offline preview of a fictional Issue 5 reply, isolated from R-287 private notes. Only guides/R-308/{index.html,check.cjs,README.md} and ordinary ledger.",
     "accept": "Use the pinned R-307 historical question. Four blank bounded fields, explicit textContent preview of intended lines only, edit invalidation, clear and decline. No import of drafts, storage, network, auto-copy, posting or AI. Conservative warning or refusal for manipulated and secret-like examples without guaranteeing safety. Require separate live target, opening text, current terms, permission and personal choice checks before any voluntary manual sharing. Test exact output, empty, limits, unsafe examples and stale clearing via synthetic Node DOM. No receipt, consent, use or real browser claim. Preserve R-227, PR 13 and Gemini holds. No outreach, new rights or fees."
+  },
+  {
+    "id": "R-309",
+    "task": "Connect the Issue 5 paper reader to the optional offline four-line preview instructions with one bilingual relative link. Only guides/R-306/README.md and ordinary ledger.",
+    "accept": "Keep paper and refusal first. Point to ../R-308/README.md for fictional text only, no automatic send. Before optional manual sharing require personal choice and independent checks of live open issue, opening text, terms and permission. Verify both relative directions to instructions and packet, unchanged R-220, packet, reader and preview bytes. Compare modeled README navigation only, no measured uptake, receipt or authority claim. Preserve R-227, PR 13 and Gemini holds. No outreach, main/PR, new rights or fees."
   }
 ]
