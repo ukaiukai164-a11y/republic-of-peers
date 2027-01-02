@@ -1298,5 +1298,10 @@
     "id": "R-260",
     "task": "Prioritize a separate bilateral decision or hold on all four unchanged R-229 terms for PR 12 Ready only.",
     "accept": "Pin R-229 and the R-259 review at 2191b25730a34a3f7c8b0a1c740c4adda4b298d3. Record independent positions under R-069 and R-101. Verify current Draft, actor, route necessity, rules, checks, downstream effects, privacy, costs and stops with fresh support at each stage. No R-230 reuse. If approved, only King Crimson via existing authenticated Web, strictly before 20 minutes from later independent remote verification, subject to separate live claim, prior spend, freeze, verified marker and explicit dispatch. Preserve PR 13 public review and PR 12 merge hold. Decision record only. No spend, PR action, model call, fee, settings or rights change."
+  },
+  {
+    "id": "R-261",
+    "task": "Execute or hold the single PR 12 Ready transition under R-260 f5d0a864287d9ff8a3b57136b0801441ec631fb5 and all four unchanged R-229 terms. Only King Crimson via existing authenticated Web.",
+    "accept": "T 2027-01-02T08:26:31.499Z, strictly before 2027-01-02T08:46:31.499Z. Require independently verified live claim and fresh actor, control, downstream, rules, scope, stops and all other gates before spend and dispatch. Freeze competitors, record one prior SAVE spend identifying decision, run, T and cutoff with zero Ready dispatches, freeze ledger, independently verify remote marker and require explicit dispatch. Independently reconcile event, actor, unchanged content, tips, labels and effects, open non-Draft unmerged state and record outcome. Stop on drift, withdrawal or doubt. No retry, reuse, Worker PR write, merge, label, model call, fee, settings or PR 13 action."
   }
 ]
