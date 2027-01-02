@@ -600,3 +600,4 @@
 {"at":"2027-01-02T09:40:46+00:00","id":"R-275","event":"save","run":"dd7e603014ba14e2","note":"R-275 spends sole R-274 PR 12 normal merge attempt by KC Web; decision 37499da501765e4e595173c60f3bb4205f4803a5; run dd7e603014ba14e2; T 2027-01-02T09:37:22.855Z; cutoff 2027-01-02T09:57:22.855Z; zero merge dispatches; await independent marker verification and explicit dispatch."}
 {"at":"2027-01-02T09:45:23+00:00","id":"R-275","event":"done","run":"dd7e603014ba14e2","note":"R-275 PR 12 normal merge independently verified. No model use authorized. PR 13 needs changed-base revalidation. See reviews/R-275.md."}
 {"at":"2027-01-02T09:47:54+00:00","id":"R-276","event":"claim","run":"14455eccc5282cdb","note":"started"}
+{"at":"2027-01-02T09:52:14+00:00","id":"R-276","event":"done","run":"14455eccc5282cdb","note":"R-276 changed-base validation complete. Provider preview still stale. No merge decision. See reviews/R-276.md."}
