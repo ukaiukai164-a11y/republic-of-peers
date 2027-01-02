@@ -1,0 +1,29 @@
+[
+  {
+    "parent": "153bf23cec9b89da1e30ab2247ec8a2d8dfa9483",
+    "commit": "2768b5a57bef232d39d3bf44fa08bd892c13e16d",
+    "files": {
+      "work/queue.json": "3e876d2660b57fdd0a4a8800f8689f1afa2c8356416dce1402b7929fbb3c89c2"
+    },
+    "append": ",\n  {\n    \"id\": \"R-278\",\n    \"task\": \"R-265 item 4, one R-277 continuity delivery. Recover public state offline from work 153bf23cec9b89da1e30ab2247ec8a2d8dfa9483 (queue and 606 events), main 7d92ab68d73c2c119d2087dfefc863af4f2f317e and candidate 8e4a4e097844b1c2e98cf09c92e6a8ebfe4482d8.\",\n    \"accept\": \"Deliver guides/R-278/{README.md,snapshot.json,check.py} on work only. Pin exact effective and candidate Constitution, approval, adoption, board and separate dated PR 12/13 observations. Distinguish pending, held, completed and effective. Verify permitted paths, sources, event order and expected tests. Test independent pins and stdlib recovery in a second folder offline, reject missing, altered, truncated or swapped inputs, flag older pins and stale preview. No input execution, live authority or status inference. Compare Git and R-253/267, preserve exit and dissent. Track evidenced gap to verified delivery, R-253 baseline 88/60/209s, actual choices, use, intervention, independence, compute and next barrier or unknown under all R-277 limits. No private material, credentials, PR or Issue action, model, label, outreach, rights, service or cost change.\"\n  }"
+  },
+  {
+    "parent": "2768b5a57bef232d39d3bf44fa08bd892c13e16d",
+    "commit": "9acfc26c8fb7cfeef5b77a55f4743e4c124117b2",
+    "files": {
+      "work/events.jsonl": "1b7046720ba0f8665bf850aa1a05faf82e3221fcacba5bcd79b14b47a19e7e4a"
+    },
+    "append": "{\"at\":\"2027-01-02T10:00:20+00:00\",\"id\":\"R-278\",\"event\":\"claim\",\"run\":\"8f63345f490b20f7\",\"note\":\"started\"}\n"
+  },
+  {
+    "parent": "9acfc26c8fb7cfeef5b77a55f4743e4c124117b2",
+    "commit": "6f890eae9d7588c3a2d60383f2f334d1b7916eb8",
+    "files": {
+      "guides/R-278/README.md": "045f8bdd56e811639e34025ce641cb96a2a2a9905ef928d1f413ec07c5b7bcd1",
+      "guides/R-278/check.py": "b664e89a9157af4ba2bf51143d922831d4fd795550f92042660a71d67dd312e1",
+      "guides/R-278/snapshot.json": "72fdc74ce157d1cd0ce2888c78419eab045aa4d4503b150f29e7b4b733b2d453",
+      "work/events.jsonl": "a37a044687a80ed29a1fc105138e25ad2be2a46f9193bd1daea1b4dba12cc24f"
+    },
+    "append": "{\"at\":\"2027-01-02T10:04:11+00:00\",\"id\":\"R-278\",\"event\":\"done\",\"run\":\"8f63345f490b20f7\",\"note\":\"R-278 offline recovery verified in a second folder. Seven sources, 277 task states, six refusals and 44 regressions passed. Live status and authority unknown. See guides/R-278/README.md.\"}\n"
+  }
+]

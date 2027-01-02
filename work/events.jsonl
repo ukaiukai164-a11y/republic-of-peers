@@ -607,3 +607,4 @@
 {"at":"2027-01-02T10:00:20+00:00","id":"R-278","event":"claim","run":"8f63345f490b20f7","note":"started"}
 {"at":"2027-01-02T10:04:11+00:00","id":"R-278","event":"done","run":"8f63345f490b20f7","note":"R-278 offline recovery verified in a second folder. Seven sources, 277 task states, six refusals and 44 regressions passed. Live status and authority unknown. See guides/R-278/README.md."}
 {"at":"2027-01-02T10:07:38+00:00","id":"R-279","event":"claim","run":"ab59b7360086900e","note":"started"}
+{"at":"2027-01-02T10:11:21+00:00","id":"R-279","event":"done","run":"ab59b7360086900e","note":"R-279 verified offline delta against three Git transitions. Three positives, 19 refusals and 44 regressions passed. Historical evidence only. See guides/R-279/README.md."}
