@@ -725,3 +725,4 @@
 {"at":"2027-01-02T16:01:32+00:00","id":"R-337","event":"claim","run":"3210c81d31a5fcb4","note":"started"}
 {"at":"2027-01-02T16:04:37+00:00","id":"R-337","event":"done","run":"3210c81d31a5fcb4","note":"R-337 local verification of historical draft and optional signed pointer. Synthetic pair and unknown, 21 holds, 4 stale, 44 regression tests passed. No live withdrawal or identity proof."}
 {"at":"2027-01-02T16:07:13+00:00","id":"R-338","event":"claim","run":"66d2de9b63b2a3cc","note":"started"}
+{"at":"2027-01-02T16:09:17+00:00","id":"R-338","event":"done","run":"66d2de9b63b2a3cc","note":"R-338 offline unsigned pointer after signed draft check. Synthetic exact 171 bytes, 6 links revoked, 6 stale, 12 holds, R-325 and R-337 suites and 44 regressions passed. No live withdrawal."}
