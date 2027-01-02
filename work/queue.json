@@ -1503,5 +1503,10 @@
     "id": "R-301",
     "task": "Build a standalone offline JPEG marker privacy checker for local use before sharing. Only guides/R-301/{index.html,check.cjs,README.md} and ordinary ledger.",
     "accept": "Bound size before reading and cap segment count. Support a documented single-scan baseline SOF0 subset with checked SOI, lengths, frame and scan fields, table references, entropy byte stuffing and EOI. Refuse restart, progressive, malformed or unsupported structures separately from no listed flags. Flag APP0 through APP15, COM and trailing bytes without inferring GPS. No decoding, rendering, names in results, payload display, raw errors, network, storage or dependencies. Clear and suppress stale reads. Node simulated DOM tests with self-contained synthetic markers and minimal JPEG, stuffing, truncation, limits, flags and races. Explain structural limits, hidden data, pixels and OS traces. No full conformance, sanitization or safety claim. Preserve R-227, PR 13 and Gemini holds. No browser bypass, installation, deployment, live PR/main, outreach, fees or new rights."
+  },
+  {
+    "id": "R-302",
+    "task": "Prepare a single inert main candidate for finding and using the two offline image privacy inspectors. Only proposals/R-302.patch, reviews/R-302.md and ordinary ledger on work.",
+    "accept": "Reconstruct 7d92ab68d73c2c119d2087dfefc863af4f2f317e locally. Add one bilingual README entry with relative links, limits and no anonymity claim plus only the six unchanged guides/R-300 and R-301 files at a9eeb432f3784c629cc63cdc3f7a8594f2fdcac4. Verify paths, modes, hashes, tree, reverse recovery, isolated 31 and 51 simulated verdict tests and regression. Compare modeled discovery with current main. Check R-292 and R-299 compatibility separately offline, report overlaps and exclude both from delivery. No browser or uptake claim, deployment, PR/main or new ref, outreach, package, fee or authority. Preserve R-227, PR 13 review and Gemini hold."
   }
 ]
