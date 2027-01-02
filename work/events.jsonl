@@ -731,3 +731,4 @@
 {"at":"2027-01-02T16:18:16+00:00","id":"R-340","event":"claim","run":"5df66e4e683f8c37","note":"started"}
 {"at":"2027-01-02T16:20:17+00:00","id":"R-340","event":"done","run":"5df66e4e683f8c37","note":"R-340 privacy v2. Two identical builds, seven entries, four unpacked simulated suites, four damaged archives and existing destination refused, 38 links and 44 regressions checked. No native use claim."}
 {"at":"2027-01-02T16:23:27+00:00","id":"R-341","event":"claim","run":"fdb8fd0d3e6e5844","note":"started"}
+{"at":"2027-01-02T16:26:30+00:00","id":"R-341","event":"done","run":"fdb8fd0d3e6e5844","note":"R-341 offline draft and binary signature checks. Synthetic subprocess transfers for four types, three pinned simulated pages, 25 holds and 44 regression tests passed. No live use or withdrawal."}
