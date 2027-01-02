@@ -623,3 +623,4 @@
 {"at":"2027-01-02T10:45:22+00:00","id":"R-286","event":"claim","run":"70bc8c67c75c7298","note":"started"}
 {"at":"2027-01-02T10:49:06+00:00","id":"R-286","event":"done","run":"70bc8c67c75c7298","note":"R-286 published a local browser reader for the historical R-278 snapshot. Node simulation only, no live status or authority. See guides/R-286/README.md."}
 {"at":"2027-01-02T10:52:05+00:00","id":"R-287","event":"claim","run":"b560866ac36fce6d","note":"started"}
+{"at":"2027-01-02T10:56:58+00:00","id":"R-287","event":"done","run":"b560866ac36fce6d","note":"R-287 delivered an offline worksheet for two pinned historical questions. Node simulated DOM and 44 regression tests passed. No actual browser, participant, posting or model call. See guides/R-287/README.md."}
