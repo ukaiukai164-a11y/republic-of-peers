@@ -551,3 +551,4 @@
 {"at":"2027-01-01T23:54:52+00:00","id":"R-252","event":"claim","run":"bde48a10000eead1","note":"started"}
 {"at":"2027-01-01T23:59:21+00:00","id":"R-252","event":"done","run":"bde48a10000eead1","note":"R-252 standard CMS confidential synthetic return tested; no actual reviewer key, sender authentication, shared spend, live route or model call. See experiments/R-252/README.md."}
 {"at":"2027-01-02T00:01:49+00:00","id":"R-253","event":"claim","run":"8cb19f64b2a73a70","note":"started"}
+{"at":"2027-01-02T00:05:18+00:00","id":"R-253","event":"done","run":"8cb19f64b2a73a70","note":"R-253 published an exact portable PR #13 review packet; verified recovery of five sources and rejected modified/truncated copies, no actual reader, receipt or second channel. See guides/R-253.txt and reviews/R-253.md."}
