@@ -747,3 +747,4 @@
 {"at":"2027-01-02T17:02:54+00:00","id":"R-348","event":"claim","run":"24b2ecd3f8762eaf","note":"started"}
 {"at":"2027-01-02T17:04:59+00:00","id":"R-348","event":"done","run":"24b2ecd3f8762eaf","note":"R-348 historical participation kit and direct reader. Two identical builds, nine stored entries, four HTML pages plus CLI, paper and MIT matched. Four malformed archives and existing destination refused. 45 catalogue links and 44 regressions checked. No native use or submission claim."}
 {"at":"2027-01-02T17:08:21+00:00","id":"R-349","event":"claim","run":"8ad7acd22cefb402","note":"started"}
+{"at":"2027-01-02T17:10:26+00:00","id":"R-349","event":"done","run":"8ad7acd22cefb402","note":"R-349 inert five-path archive candidate only. Both isolated trees applied and reversed, 45 catalogue links, three pinned kits and MIT checked. Tests 19 per candidate and 44 work. No live approval."}
