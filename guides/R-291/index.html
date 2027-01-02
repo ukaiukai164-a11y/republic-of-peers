@@ -27,6 +27,11 @@ code{overflow-wrap:anywhere}small{display:block;margin:.7rem 0}
 <input id="pin" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
 <p><button id="go">照合 / Check</button> <button id="clear">消去 / Clear</button></p>
 <output id="result" role="status"></output>
+<div id="hints" hidden>
+<small>先頭の目印のみ。画像の有効性や見た目は判定できません。Header clues only. They can be forged.</small>
+<button id="showHints">形式の手掛かり / Show header hints</button>
+<output id="formats" aria-live="polite"></output>
+</div>
 <div id="warning" hidden>
 <small>ハッシュでファイルを識別できる場合があります。A digest may identify this file.</small>
 <button id="reveal">実測値を表示 / Reveal SHA-256</button>
@@ -40,7 +45,19 @@ code{overflow-wrap:anywhere}small{display:block;margin:.7rem 0}
 const el=id=>document.getElementById(id)
 const mode=el('mode'), pin=el('pin'), result=el('result')
 let generation=0, fingerprint=''
+let hints=''
+function signature(bytes){
+ const at=(offset,...pattern)=>pattern.every((v,i)=>bytes[offset+i]===v)
+ if(at(0,137,80,78,71,13,10,26,10))return 'PNG'
+ if(at(0,255,216,255))return 'JPEG'
+ if(at(0,71,73,70,56,55,97)||at(0,71,73,70,56,57,97))return 'GIF'
+ if(at(0,82,73,70,70)&&at(8,87,69,66,80))return 'WebP'
+ return '不明 / Unknown'
+}
+el('showHints').onclick=()=>{el('formats').textContent=hints}
 function invalidate(){
+ hints=el('formats').textContent=''
+ el('hints').hidden=true
  generation++
  fingerprint=result.textContent=el('digest').textContent=''
  el('warning').hidden=true
@@ -93,6 +110,8 @@ el('go').onclick=async()=>{
   if(pair){
    match=a.length===b.length
    for(let i=0;match&&i<a.length;i++)match=a[i]===b[i]
+   hints='A · '+signature(a)+'   /   B · '+signature(b)
+   el('hints').hidden=false
   }else{
    const buffer=await crypto.subtle.digest('SHA-256',a)
    if(ticket!==generation)return

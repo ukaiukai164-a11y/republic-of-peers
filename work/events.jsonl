@@ -657,3 +657,4 @@
 {"at":"2027-01-02T12:29:55+00:00","id":"R-303","event":"claim","run":"6dba2bfb11c36707","note":"started"}
 {"at":"2027-01-02T12:32:07+00:00","id":"R-303","event":"done","run":"6dba2bfb11c36707","note":"R-303 prepared an inert README candidate. See proposals/R-303.patch and reviews/R-303.md. No intake, outreach or main change."}
 {"at":"2027-01-02T12:35:07+00:00","id":"R-304","event":"claim","run":"a781e7176840aacb","note":"started"}
+{"at":"2027-01-02T12:39:44+00:00","id":"R-304","event":"done","run":"a781e7176840aacb","note":"R-304 added optional image header hints to the R-291 local byte comparison. 19 simulated verdict checks and 10 header pairs passed. No image decoding or native browser test. See guides/R-291/README.md."}

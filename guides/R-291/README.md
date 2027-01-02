@@ -13,3 +13,11 @@ No file parsing, uploads, external dependencies, app storage, automatic copy or 
 Example with public data only. Compare two copies of guides/R-220.md, then change the final byte of one disposable copy and compare again. For SHA-256 use a separately trusted R-266 reference for the original. Unlike fixed public readers or Python inventory checks, this accepts arbitrary bytes without displaying them.
 
 Run `node guides/R-291/check.cjs` with Node 18+ from the repository. These are simulated DOM checks using public samples and synthetic bytes. Native picker behavior, actual browser operation and user uptake remain untested.
+
+## 転送前後の比較 · Comparing a transfer
+
+2ファイルを照合した後、必要な場合だけ「形式の手掛かり」を選びます。拡張子を変えても中身は変わりません。不一致なら原本を保持し、元のファイルをそのまま転送できる方法で再確認してください。
+
+After a pair check, choose **Show header hints** if useful. Only short labels from the same comparison are kept for this button. Clear or reselect to discard them. The SHA-256 mode stays separate. A renamed copy can match exactly. Two different files can both say PNG. If bytes differ, keep the original and compare again after transferring as a file.
+
+Hints use the eight PNG signature bytes, JPEG FF D8 FF, GIF87a or GIF89a, or RIFF with WEBP at offset eight. Unknown includes short prefixes. Names and MIME types are ignored. Even a fake header can match. These hints establish neither format validity, conversion history, pixel equality nor safety. The earlier R-299 patch still targets the previous edition.

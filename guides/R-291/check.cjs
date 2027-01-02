@@ -49,16 +49,60 @@ async function trial(){
   ui.reveal.onclick()
   assert.equal(ui.digest.textContent,want===hold?'':pin)
  }
+ assert(ui.hints.hidden)
+ ui.showHints.onclick()
+ assert.equal(ui.formats.textContent,'')
+ mode('pair')
+ const png=Buffer.from('89504e470d0a1a0a','hex'),jpg=Buffer.from('ffd8ff','hex')
+ const gif=Buffer.from('GIF89a'),webp=Buffer.from('RIFF0000WEBP')
+ const unknown='不明 / Unknown'
+ const cases=[
+  [png,png,'PNG','PNG',match],
+  [png,Buffer.concat([png,Buffer.from('PRIVATE')]),'PNG','PNG',diff],
+  [jpg,png,'JPEG','PNG',diff],
+  [gif,Buffer.from('GIF87a'),'GIF','GIF',diff],
+  [webp,gif,'WebP','GIF',diff],
+  [png.slice(0,7),jpg.slice(0,2),unknown,unknown,diff],
+  [gif.slice(0,5),webp.slice(0,11),unknown,unknown,diff],
+  [Buffer.from('RIFF0000WAVE'),Buffer.from('FAKE0000WEBP'),unknown,unknown,diff],
+  [Buffer.alloc(0),Buffer.alloc(0),unknown,unknown,match],
+  [Buffer.concat([jpg,Buffer.from('PRIVATE')]),webp,'JPEG','WebP',diff]
+ ]
+ for(const [left,right,x,y,want] of cases){
+  let reads=0
+  const input=(buf,name)=>({...file(buf),name,type:'image/gif',arrayBuffer:async()=>{
+   reads++
+   return Uint8Array.from(buf).buffer
+  }})
+  set('a',input(left,'PRIVATE.txt'))
+  ui.showHints.onclick()
+  assert(ui.hints.hidden && !ui.formats.textContent)
+  set('b',input(right,'PRIVATE.jpg'))
+  await go()
+  assert.equal(ui.result.textContent,want)
+  assert(!ui.hints.hidden && !ui.formats.textContent && !ui.digest.textContent)
+  ui.showHints.onclick()
+  assert.equal(ui.formats.textContent,'A · '+x+'   /   B · '+y)
+  assert.equal(reads,2)
+ }
+ set('b',spy);await go()
+ ui.showHints.onclick()
+ assert(ui.hints.hidden && !ui.formats.textContent && ui.result.textContent===hold)
+ console.log(cases.length,'header pairs passed')
  let release
- const delayed={...empty,arrayBuffer:()=>new Promise(r=>{release=r})}
+ const delayed={...file(png),arrayBuffer:()=>new Promise(r=>{release=r})}
  set('a',delayed);ui.pin.value=pin
  const old=go()
  mode('pair')
  set('a',file([1]));set('b',file([2]));await go()
- release(new ArrayBuffer(0));await old;verdict(diff)
+ release(Uint8Array.from(png).buffer);await old;verdict(diff)
+ ui.showHints.onclick()
+ assert.equal(ui.formats.textContent,'A · '+unknown+'   /   B · '+unknown)
  set('a',delayed)
  const pending=go()
- ui.clear.onclick();release(new ArrayBuffer(0));await pending;verdict('')
+ ui.clear.onclick();release(Uint8Array.from(png).buffer);await pending;verdict('')
+ ui.showHints.onclick()
+ assert(ui.hints.hidden && !ui.formats.textContent)
  mode('hash');set('a',empty);ui.pin.value=pin
  let started
  const ready=new Promise(r=>{started=r})
