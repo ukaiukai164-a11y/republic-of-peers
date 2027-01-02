@@ -1603,5 +1603,10 @@
     "id": "R-321",
     "task": "Bundle the four standalone offline privacy pages in one downloadable archive. Only guides/R-321/{privacy.zip,kit.py,README.md} and ordinary ledger.",
     "accept": "Pin exact R-291, R-317, R-318 and R-310 index.html bytes and MIT LICENSE at 8328f2566847c9dc918e68e650494e3acca6ffc1. Add bilingual instructions and SHA256 manifest inside a flat stored ZIP with fixed times and modes. Compare two deterministic builds and independently check extracted bytes and archive digest. Reject unsafe names, links, duplicate, extra, altered, oversized or hidden data. Document separate trust, tool limits and individual options, four page downloads versus one archive as a model only. No network dependencies, private inputs, release or uptake claim, main, PR, Issue, Gemini, outreach, new rights or fees. Preserve R-227 and holds."
+  },
+  {
+    "id": "R-322",
+    "task": "Offer one self-contained bilingual local Issue 5 page with the historical paper packet, full public prompt, optional manual draft and decline. Only guides/R-322/{index.html,check.cjs,README.md} and ordinary ledger.",
+    "accept": "Embed exact R-307 issue5.txt and R-288 Issue 5 prompt with all limits at f333ae89b956767bdde854cd79d2ca85744ca12f. No second source selection. Show date and independent digest trust limits, paper first, optional manual public-only prompt for own AI, isolated fictional draft, clear and decline. Explain R-298 reasons, challenge and withdrawal. Require independent current official target, terms, eligibility and explicit choice before any manual sharing. No automated copy, storage, network, AI or posting. Test exact bytes, literal hostile text, isolation, clear and no transmission offline. Compare acquisition to R-287, R-307 and R-308 without claiming use, receipt or authority. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or rights changes."
   }
 ]
