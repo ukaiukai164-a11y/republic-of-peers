@@ -737,3 +737,4 @@
 {"at":"2027-01-02T16:36:28+00:00","id":"R-343","event":"claim","run":"4defd7a48d7bd471","note":"started"}
 {"at":"2027-01-02T16:39:36+00:00","id":"R-343","event":"done","run":"4defd7a48d7bd471","note":"R-343 selective PNG text copy. Synthetic Node simulated DOM: 7 exact subsets and URL revocations, 15 malformed or unsupported holds, oversize, read error, absent match, 2 stale reads, 44 regressions. Structural only, no decoding or native use claim."}
 {"at":"2027-01-02T16:41:55+00:00","id":"R-344","event":"claim","run":"90ad027915fd3553","note":"started"}
+{"at":"2027-01-02T16:43:53+00:00","id":"R-344","event":"done","run":"90ad027915fd3553","note":"R-344 JPEG copy. Synthetic Node simulated DOM: 3 exact subsets and 2 one-pixel copies, 5 URL revocations, 14 malformed or unsupported holds, oversize, read error, absent match, 2 stale reads, 44 regressions. Structural only, no decoding or native use claim."}
