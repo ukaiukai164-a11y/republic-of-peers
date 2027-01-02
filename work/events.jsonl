@@ -705,3 +705,4 @@
 {"at":"2027-01-02T15:03:42+00:00","id":"R-327","event":"claim","run":"4986e6b451d8588f","note":"started"}
 {"at":"2027-01-02T15:05:46+00:00","id":"R-327","event":"done","run":"4986e6b451d8588f","note":"R-327 two public copies matched 21 files, 73289 bytes, manifest and tree. 12 refusals including replacement and 44 regressions passed. No atomic snapshot or filesystem mode guarantee."}
 {"at":"2027-01-02T15:08:15+00:00","id":"R-328","event":"claim","run":"02d7d3088a970d8f","note":"started"}
+{"at":"2027-01-02T15:10:13+00:00","id":"R-328","event":"done","run":"02d7d3088a970d8f","note":"R-328 two identical builds, six stored entries, 21 public source files and both pinned verifiers checked against Git, 44 regressions passed. No packaged code executed or live status inferred."}
