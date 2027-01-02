@@ -735,3 +735,4 @@
 {"at":"2027-01-02T16:28:59+00:00","id":"R-342","event":"claim","run":"2fb80f1accc75ed1","note":"started"}
 {"at":"2027-01-02T16:34:09+00:00","id":"R-342","event":"done","run":"2fb80f1accc75ed1","note":"R-342 offline sharing URL review. Synthetic Node simulated DOM: duplicate rewrite reproduced, 2 exact previews, 6 selection and 17 URL holds, IDN, literal, 2 bounds, 4 resets, 44 regressions. No native or destination safety claim."}
 {"at":"2027-01-02T16:36:28+00:00","id":"R-343","event":"claim","run":"4defd7a48d7bd471","note":"started"}
+{"at":"2027-01-02T16:39:36+00:00","id":"R-343","event":"done","run":"4defd7a48d7bd471","note":"R-343 selective PNG text copy. Synthetic Node simulated DOM: 7 exact subsets and URL revocations, 15 malformed or unsupported holds, oversize, read error, absent match, 2 stale reads, 44 regressions. Structural only, no decoding or native use claim."}

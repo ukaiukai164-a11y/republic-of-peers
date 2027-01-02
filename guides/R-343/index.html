@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PNG テキスト除去 · PNG text removal</title>
+<style>
+body{max-width:40rem;margin:6vh auto;padding:1rem;background:#eff6f6;color:#183a41;font:1rem/1.6 system-ui}
+section{padding:1.2rem;border-radius:1rem;background:white}
+button,a{background:#12605a;color:white;font:inherit;border:none;border-radius:.6rem;padding:.6rem;margin:.4rem 0}
+fieldset{margin:1rem 0;border:1px solid #bcd}label{padding:.5rem}output{display:block}
+</style>
+<main><small>OFFLINE · 16 MiB · 4096 chunks</small>
+<h1>PNGのテキストを除く<br>Remove PNG text</h1>
+<p>選んだ種類の全件を除いた別ファイルを作ります。著作権情報も消える場合があります。元画像とは別の場所に保存してください。<br>
+Remove all occurrences of selected types, possibly including attribution. Save separately from the original.</p>
+<section>
+<input hidden id="file" type="file">
+<button id="pick">PNGを選ぶ · Choose</button>
+<button id="clear">消去 · Clear</button>
+<output id="counts"></output>
+<fieldset><legend>除く種類 · Remove</legend>
+<label><input id="tEXt" type="checkbox">tEXt</label>
+<label><input id="zTXt" type="checkbox">zTXt</label>
+<label><input id="iTXt" type="checkbox">iTXt</label></fieldset>
+<button id="make">コピー作成 · Prepare</button>
+<a hidden id="save" download="text-filtered.png">別名保存 · Save copy</a>
+<output id="status" aria-live="polite"></output>
+</section>
+<p>構造とCRCのみ確認。画素・Exif等は残り、匿名性は保証されません。<br>
+Structural checks and CRC only. Pixels, Exif and other data can remain. No decoding, full validation or anonymity guarantee.</p></main>
+<script>
+'use strict'
+const get=id=>document.getElementById(id),file=get('file'),save=get('save')
+const types=['tEXt','zTXt','iTXt'],limit=16*1024*1024
+const table=Uint32Array.from({length:256},(_,x)=>{
+ for(let i=0;i<8;i++) x=(x>>>1)^((x&1)?0xedb88320:0)
+ return x
+})
+function requireValid(ok){if(!ok) throw Error()}
+function inspect(buf){
+ const bytes=new Uint8Array(buf), view=new DataView(buf)
+ const u=i=>view.getUint32(i)
+ requireValid(u(0)===0x89504e47 && u(4)===0x0d0a1a0a)
+ let pos=8,depth,color,palette=false,data=false,ended=false,total=0
+ requireValid(bytes.length<=limit)
+ const chunks=[]
+ for(let count=0;count<4096;count++){
+  const n=u(pos), start=pos+8, end=start+n
+  requireValid(end+4<=bytes.length)
+  const kind=String.fromCharCode(...bytes.subarray(pos+4,start))
+  requireValid(/^[a-zA-Z]{2}[A-Z][a-zA-Z]$/.test(kind))
+  let crc=-1
+  for(let i=pos+4;i<end;i++) crc=table[(crc^bytes[i])&255]^(crc>>>8)
+  requireValid((~crc>>>0)===u(end))
+  chunks.push({kind,raw:bytes.subarray(pos,end+4)})
+  pos=end+4
+  if(count===0){
+   requireValid(kind==='IHDR' && n===13)
+   for(const dim of [u(start),u(start+4)]) requireValid(dim>0 && dim<=0x7fffffff)
+   depth=bytes[start+8]
+   color=bytes[start+9]
+   const depths={0:[1,2,4,8,16],2:[8,16],3:[1,2,4,8],4:[8,16],6:[8,16]}
+   requireValid(depths[color]?.includes(depth) && !bytes[start+10] && !bytes[start+11] && bytes[start+12]<=1)
+  }else if(kind==='PLTE'){
+   requireValid(!palette && !data && color!==0 && color!==4 && n>0 && n%3===0 && n<=768 && (color!==3 || n<=3*2**depth))
+   palette=true
+  }else if(kind==='IDAT'){
+   requireValid(!ended && (color!==3 || palette))
+   data=true
+   total+=n
+  }else if(kind==='IEND'){
+   requireValid(n===0 && total>0)
+   requireValid(pos===bytes.length)
+   return chunks
+  }else{
+   requireValid(/^[a-z]/.test(kind)&&!['acTL','fcTL','fdAT','dSIG'].includes(kind))
+   if(data) ended=true
+  }
+ }
+ throw Error()
+}
+
+let epoch=0,source=null,url=null
+function discard(){
+ if(url) URL.revokeObjectURL(url)
+ url=null
+ save.hidden=true
+ save.removeAttribute('href')
+ get('status').textContent=''
+}
+function reset(){
+ epoch++
+ discard()
+ source=null
+ get('counts').textContent=''
+ for(const k of types){get(k).checked=false;get(k).disabled=true}
+}
+function clearAll(){reset();file.value=''}
+get('clear').onclick=window.onpagehide=window.onpageshow=clearAll
+get('pick').onclick=()=>{clearAll();file.click()}
+for(const k of types)get(k).oninput=get(k).onchange=discard
+file.onchange=async()=>{
+ reset()
+ const ticket=epoch
+ try{
+  const f=file.files[0]
+  requireValid(file.files.length===1&&Number.isInteger(f.size)&&f.size>0&&f.size<=limit)
+  const buf=await f.arrayBuffer()
+  if(ticket!==epoch)return
+  requireValid(buf instanceof ArrayBuffer&&buf.byteLength===f.size)
+  const chunks=inspect(buf)
+  get('counts').textContent=types.map(k=>{
+   const n=chunks.filter(c=>c.kind===k).length
+   get(k).disabled=!n
+   return k+' × '+n
+  }).join(' · ')
+  source={buf,chunks}
+ }catch{if(ticket===epoch){reset();get('status').textContent='読取不可・非対応 · Hold'}}
+}
+get('make').onclick=()=>{
+ discard()
+ try{
+  const drop=types.filter(k=>get(k).checked)
+  const {buf,chunks}=source
+  const keep=chunks.filter(c=>!drop.includes(c.kind))
+  requireValid(keep.length<chunks.length)
+  const bytes=new Uint8Array(keep.reduce((n,c)=>n+c.raw.length,8))
+  bytes.set(new Uint8Array(buf,0,8))
+  let pos=8
+  for(const c of keep){bytes.set(c.raw,pos);pos+=c.raw.length}
+  const checked=inspect(bytes.buffer)
+  requireValid(checked.length===keep.length&&checked.every((c,i)=>
+   c.kind===keep[i].kind&&c.raw.length===keep[i].raw.length&&c.raw.every((b,j)=>b===keep[i].raw[j])))
+  url=URL.createObjectURL(new Blob([bytes],{type:'image/png'}))
+  save.href=url
+  save.hidden=false
+  get('status').textContent='除外件数 · Removed '+(chunks.length-keep.length)
+ }catch{discard();get('status').textContent='選択を確認 · Hold'}
+}
+clearAll()
+</script></html>
