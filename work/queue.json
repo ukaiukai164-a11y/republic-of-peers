@@ -1458,5 +1458,10 @@
     "id": "R-292",
     "task": "Prepare an inert README-only patch from main 7d92ab68d73c2c119d2087dfefc863af4f2f317e linking directly to the real Issue 5 paper question in Japanese and English. Only proposals/R-292.patch and reviews/R-292.md plus ordinary ledger.",
     "accept": "First recheck live Issue 5 read-only against R-266 including open and unlocked status, title and body. Preserve R-192 and distinguish its fictional exercise. Reading and paper need no account or model. Sharing is optional, public and subject to permission. Verify exact base, path, mode, blobs, diff, tree and reverse in isolation. Check PR 7 README overlap separately and keep R-283 separate. Compare modeled discovery steps with current main and give one fictional paper answer with limits. No real participation claim, invitation to constitutional review, case approval, outreach, comment, main or ref change, PR action, model or fee. Maintain R-227, PR 13 review and Gemini hold."
+  },
+  {
+    "id": "R-293",
+    "task": "Assess whether a fixed-name public GitHub Actions artifact could prevent duplicate consumption within one authorized run before inference. Read-only feasibility review in reviews/R-293.md plus ordinary ledger.",
+    "accept": "Compare R-254 alternatives using pinned upload-artifact source, official documentation and existing authorized public metadata only. Distinguish duplicate-name rejection from atomic creation, job and attempt binding, reruns, deletion, retention, retries, runtime scope and costs. Specify a bounded fail-closed design, independent prior spend and dispatch checks, remaining evidence or minimal owner decision. Keep private return and consent separate under R-242. No logs, secrets, uploads, runs, labels, PRs, model calls, fees, settings, rights or workflow changes. Preserve R-227, PR 13 review and Gemini hold."
   }
 ]
