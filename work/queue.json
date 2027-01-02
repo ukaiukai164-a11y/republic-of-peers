@@ -1633,5 +1633,10 @@
     "id": "R-327",
     "task": "Verify a dedicated local copy of the complete R-326 public tree independently of ZIP serialization. Only guides/R-327/{verify.py,check.py,README.md} plus ordinary ledger.",
     "accept": "Linux Python stdlib offline. Pin exact main 7d92ab68d73c2c119d2087dfefc863af4f2f317e paths, sizes, hashes and Git modes. Require separate R-326 manifest SHA256 and reconstruct tree. Bounded metadata pass before content, reject unexpected entries, links, conflicts and special types. Use directory-relative no-follow descriptors and recheck identity and size. Fixed errors. Test two isolated public copies, metadata differences, missing, extra, altered, links, race, bounds and wrong pin. Explain limits on races, provenance and executable attributes. No Git needed to verify, extraction, input execution, private data or network. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
+  },
+  {
+    "id": "R-328",
+    "task": "Carry the complete historical public source and both offline verifiers in one deterministic kit. Only guides/R-328/{source-kit.zip,build.py,README.md} plus ordinary ledger.",
+    "accept": "Flat stored ZIP with fixed metadata, exact 35739-byte R-326 source.zip of main 7d92ab68d73c2c119d2087dfefc863af4f2f317e, unchanged R-326 and R-327 verifier bytes, readable 21-file manifest, exact MIT LICENSE and bilingual steps with tree and digest. Compare two builds and independently check both ZIP structures, pins and exact Git bytes. Explain separate trust, offline transfer and reviewed verification without Git. No source execution, history, private data, network, live status, identity, uptake or release claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or rights changes."
   }
 ]
