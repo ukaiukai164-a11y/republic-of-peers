@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a detached signature</title>
+<style>
+body{background:#edf2f5;color:#19354a;font:17px/1.55 system-ui;margin:0}
+main{max-width:36rem;margin:4vh auto;background:white;padding:clamp(1rem,4vw,3rem);border-top:5px solid #09665c}
+small{letter-spacing:.13em;color:#09665c;font-weight:bold}
+h1{font: bold 2rem Georgia;margin:.4em 0}
+label{display:block;font-weight:600;margin:1.1rem 0}
+textarea,input,button{font:inherit;max-width:100%;box-sizing:border-box}
+textarea{display:block;width:100%;font:1rem/1.4 monospace;padding:.6rem;border-radius:.4rem}
+input{display:block}
+button{padding:.55rem 1rem;border:1px solid #09665c;background:white;color:#09665c;border-radius:.35rem}
+#verify{background:#09665c;color:white}
+#result{padding:.7rem;background:#edf2f5;font-weight:bold}
+</style>
+<main>
+<small>ED25519 · LOCAL CHECK</small>
+<h1>Check a detached signature</h1>
+<p>Use a public key you trust independently. Never enter a private key, seed or password. Hex only, without spaces or line breaks.</p>
+<label>1 · Public file (0–16 MiB)<input id="file" type="file"></label>
+<label>2 · Raw public key (64 hex digits)<textarea id="key" rows="2" autocomplete="off" spellcheck="false" autocapitalize="off"></textarea></label>
+<label>3 · Detached signature (128 hex digits)<textarea id="sig" rows="4" autocomplete="off" spellcheck="false" autocapitalize="off"></textarea></label>
+<button id="verify">Verify locally</button>
+<button id="clear">Clear</button>
+<p id="result" role="status">Unchecked</p>
+<p>A match covers only these bytes under this key. Identity, authorship, safety, authority, delivery and freshness remain unknown. Nothing is uploaded.</p>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const file = el('file'), key = el('key'), sig = el('sig'), result = el('result');
+let version = 0;
+function invalidate(){
+  version++;
+  result.textContent = 'Unchecked';
+}
+function clearAll(){
+  invalidate();
+  for(const field of [file,key,sig]) field.value = '';
+}
+for(const field of [file,key,sig]) field.oninput = field.onchange = invalidate;
+window.onpagehide = window.onpageshow = el('clear').onclick = clearAll;
+clearAll();
+const hex = text => Uint8Array.from(text.match(/../g), pair => parseInt(pair,16));
+el('verify').onclick = async () => {
+  const ticket = ++version;
+  const f = file.files[0], k = key.value, s = sig.value;
+  const current = () => ticket === version && file.files[0] === f && key.value === k && sig.value === s;
+  const show = message => { if(current()) result.textContent = message; };
+  if(file.files.length !== 1 || !f || !Number.isSafeInteger(f.size) || f.size < 0 ||
+     f.size > 16777216 || k.length !== 64 || s.length !== 128 || /[^0-9a-fA-F]/.test(k+s))
+    return show('Invalid input');
+  const api = globalThis.crypto?.subtle;
+  if(!api?.importKey || !api.verify || !f.arrayBuffer) return show('Unsupported');
+  show('Checking…');
+  let phase = 'key';
+  try {
+    const pub = await api.importKey('raw',hex(k),'Ed25519',false,['verify']);
+    if(!current()) return;
+    phase = 'read';
+    const bytes = await f.arrayBuffer();
+    if(!current()) return;
+    if(!(bytes instanceof ArrayBuffer) || bytes.byteLength !== f.size) return show('Read error');
+    phase = 'verify';
+    const ok = await api.verify('Ed25519',pub,hex(s),bytes);
+    show(ok === true ? 'Match' : ok === false ? 'Mismatch' : 'Verification error');
+  } catch(err){
+    if(phase === 'read') return show('Read error');
+    if(err?.name === 'NotSupportedError') return show('Unsupported');
+    show(err?.name === 'DataError' ? 'Invalid input' : 'Verification error');
+  }
+};
+</script></html>
