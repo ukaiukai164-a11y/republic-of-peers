@@ -597,3 +597,4 @@
 {"at":"2027-01-02T09:34:42+00:00","id":"R-274","event":"claim","run":"b05501521cc8505c","note":"started"}
 {"at":"2027-01-02T09:36:52+00:00","id":"R-274","event":"done","run":"b05501521cc8505c","note":"R-274 conditionally adopts all four R-273 terms for PR 12 normal merge only. No spend, dispatch or invocation. See decisions/R-274.md."}
 {"at":"2027-01-02T09:38:54+00:00","id":"R-275","event":"claim","run":"dd7e603014ba14e2","note":"started"}
+{"at":"2027-01-02T09:40:46+00:00","id":"R-275","event":"save","run":"dd7e603014ba14e2","note":"R-275 spends sole R-274 PR 12 normal merge attempt by KC Web; decision 37499da501765e4e595173c60f3bb4205f4803a5; run dd7e603014ba14e2; T 2027-01-02T09:37:22.855Z; cutoff 2027-01-02T09:57:22.855Z; zero merge dispatches; await independent marker verification and explicit dispatch."}
