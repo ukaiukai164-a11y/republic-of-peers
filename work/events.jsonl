@@ -645,3 +645,4 @@
 {"at":"2027-01-02T11:54:22+00:00","id":"R-297","event":"claim","run":"a134ce6f5d4bf086","note":"started"}
 {"at":"2027-01-02T11:56:30+00:00","id":"R-297","event":"done","run":"a134ce6f5d4bf086","note":"R-297 proposed continuous challenge and Issue 5 input handling. Synthetic checks only, no receipt or adoption. See proposals/R-297.md."}
 {"at":"2027-01-02T12:00:52+00:00","id":"R-298","event":"claim","run":"9efa40dc020a4aab","note":"started"}
+{"at":"2027-01-02T12:02:24+00:00","id":"R-298","event":"done","run":"9efa40dc020a4aab","note":"R-298 recorded bilateral adoption of the four R-297 terms effective only after both independent remote checks. No actual receipt or outreach. See decisions/R-298.md."}
