@@ -614,3 +614,4 @@
 {"at":"2027-01-02T10:26:17+00:00","id":"R-281","event":"done","run":"733cb874f2835490","note":"R-281 reviewed six closed deliveries and proposed one offline paper-guide rehearsal. No adoption or PR authority. See proposals/R-281.md."}
 {"at":"2027-01-02T10:28:50+00:00","id":"R-282","event":"claim","run":"3194ebc6b249defb","note":"started"}
 {"at":"2027-01-02T10:30:06+00:00","id":"R-282","event":"done","run":"3194ebc6b249defb","note":"R-282 records only the four R-281 offline rehearsal terms, effective upon independent remote verification by both roles. No live authority or rehearsal here. See decisions/R-282.md."}
+{"at":"2027-01-02T10:32:13+00:00","id":"R-283","event":"claim","run":"6adb67c7ef02f53a","note":"started"}
