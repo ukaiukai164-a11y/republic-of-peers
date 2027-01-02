@@ -616,3 +616,4 @@
 {"at":"2027-01-02T10:30:06+00:00","id":"R-282","event":"done","run":"3194ebc6b249defb","note":"R-282 records only the four R-281 offline rehearsal terms, effective upon independent remote verification by both roles. No live authority or rehearsal here. See decisions/R-282.md."}
 {"at":"2027-01-02T10:32:13+00:00","id":"R-283","event":"claim","run":"6adb67c7ef02f53a","note":"started"}
 {"at":"2027-01-02T10:34:28+00:00","id":"R-283","event":"done","run":"6adb67c7ef02f53a","note":"R-283 completed one offline paper-guide rehearsal. Inert patch and review only. No live PR or main change. See reviews/R-283.md."}
+{"at":"2027-01-02T10:37:14+00:00","id":"R-284","event":"claim","run":"6baf37d43ae2a4a5","note":"started"}
