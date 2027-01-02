@@ -1698,5 +1698,10 @@
     "id": "R-340",
     "task": "Fix the offline privacy kit and catalogue delivery gap for Unicode draft review. Only guides/R-340/{privacy-v2.zip,kit.py}, guides/README.md and ordinary ledger.",
     "accept": "Keep historical editions. Make pinned R-339 review the direct first choice and supply a local relative kit link with exact size and SHA-256. Build a reproducible flat stored ZIP twice with R-339 draft, exact prior comparator, image and signature pages, MIT, bilingual first steps and manifest. Verify bounded entries, pins and metadata before isolated unpack. Reject altered archive and existing destination. Test the actual unpacked pages against all four original harnesses including synthetic Unicode file input, optional reveal, stale reads and clear. Verify catalogue targets. No browser restriction bypass, real data, runtime network, native use, adoption or release claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees, settings or rights changes."
+  },
+  {
+    "id": "R-341",
+    "task": "Move historical Issue 5 drafts and verify detached binary signatures across offline folders without browser or manual hex conversion. Only guides/R-341/{draft.cjs,check.cjs,README.md} plus ordinary ledger.",
+    "accept": "Node built-ins only. Explicit local commands create exact R-325 draft from bounded UTF-8 for all four types, prepare unsigned R-338 pointer only after trusted draft SHA-256 and Ed25519 verification, and verify R-337 evidence using independently trusted raw public key file and 64-byte signature files. Missing pair means unknown, partial or invalid holds. Fixed bounded regular files in dedicated folders, no overwrite, no raw text or key logs, private key handling, signing, network or posting. Test real subprocess disk transfers and exact interoperability with pinned page scripts in simulated DOM using synthetic ephemeral signer only, including changed bytes, pins, keys, links, limits, incomplete evidence. No identity, consent, legal effect, receipt, native use or participant claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees, settings or rights changes."
   }
 ]
