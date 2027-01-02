@@ -1728,5 +1728,10 @@
     "id": "R-346",
     "task": "Consolidate seven offline privacy pages in one reproducible work-branch candidate. Only guides/R-346/{privacy-v3.zip,kit.py}, guides/README.md and ordinary ledger.",
     "accept": "Preserve older editions and links. Bundle exact pinned R340 four pages plus R342 URL, R343 PNG and R344 JPEG, MIT LICENSE, bilingual README.txt and SHA256SUMS. Fixed flat bounded stored ZIP, no extra metadata. Verify two identical builds, independent entry bytes against tested sources, manifest and malformed archive refusals. Add catalogue download path, bytes, SHA256, source and pinned R345 evidence link. Explain manual separate saves, Exif orientation and residual data, synthetic decoder limits, no privacy, native use, adoption or release guarantee. No network or new dependencies for kit. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees, settings or rights changes."
+  },
+  {
+    "id": "R-347",
+    "task": "Read the historical Issue 5 packet and optionally save one fictional public-intended draft without cross-page transcription. Only guides/R-347/{index.html,check.cjs,README.md} plus ordinary ledger.",
+    "accept": "Standalone bilingual HTML. Preserve R322 exact packet and public prompt, paper, decline and clear-on-view-switch. Never include drafts in prompt. One blank draft input, no default type, explicit plaintext opt-in, exact bounded R325 canonical bytes for all four types, separate digest and manual save only. Refuse incompatible text without silent edits. Invalidate stale results and revoke URLs on edits, switch, clear and exit. Test synthetic old path vs new page and transfer counts, literal hostile input, limits, races and actual R325 import with trusted pin. No network, model, storage, auto-copy, auto-download, real data, submission, authority, withdrawal effect, native use or uptake claims. Verify current terms separately. Preserve originals, R-227 and holds. No main, PR, Issue, Gemini, outreach, fees, settings or rights changes."
   }
 ]
