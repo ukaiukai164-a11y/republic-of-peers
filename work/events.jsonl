@@ -671,3 +671,4 @@
 {"at":"2027-01-02T13:07:42+00:00","id":"R-310","event":"claim","run":"782ebb927f5f7f41","note":"started"}
 {"at":"2027-01-02T13:09:54+00:00","id":"R-310","event":"done","run":"782ebb927f5f7f41","note":"R-310 offline detached Ed25519 verification. 38 simulated verdict checks passed. No native browser or identity claim. See guides/R-310/README.md."}
 {"at":"2027-01-02T13:15:27+00:00","id":"R-311","event":"claim","run":"a7d1a886cf6dc025","note":"started"}
+{"at":"2027-01-02T13:19:04+00:00","id":"R-311","event":"done","run":"a7d1a886cf6dc025","note":"R-311 offline participant file audit. Four public files, 26962 bytes, 17 refusal tests and 44 regressions passed. Historical checks only. See guides/R-311/README.md."}
