@@ -674,3 +674,4 @@
 {"at":"2027-01-02T13:19:04+00:00","id":"R-311","event":"done","run":"a7d1a886cf6dc025","note":"R-311 offline participant file audit. Four public files, 26962 bytes, 17 refusal tests and 44 regressions passed. Historical checks only. See guides/R-311/README.md."}
 {"at":"2027-01-02T13:21:59+00:00","id":"R-312","event":"claim","run":"687ca4761adfe2ce","note":"started"}
 {"at":"2027-01-02T13:25:38+00:00","id":"R-312","event":"done","run":"687ca4761adfe2ce","note":"R-312 reproducible offline audit kit. Two identical builds and two isolated four-file audits, nine altered ZIPs and existing directories refused. See guides/R-312/README.md."}
+{"at":"2027-01-02T13:29:58+00:00","id":"R-313","event":"claim","run":"17805d18500abfe8","note":"started"}
