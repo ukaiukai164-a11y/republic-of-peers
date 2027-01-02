@@ -689,3 +689,4 @@
 {"at":"2027-01-02T14:13:58+00:00","id":"R-319","event":"claim","run":"d741f07604a3dbd1","note":"started"}
 {"at":"2027-01-02T14:20:02+00:00","id":"R-319","event":"done","run":"d741f07604a3dbd1","note":"R-319 disabled encrypted Issue candidate. Offline patch reversal, one synthetic round trip, 22 holds and 44 regressions passed. No real dispatch or receipt. See reviews/R-319.md."}
 {"at":"2027-01-02T14:22:50+00:00","id":"R-320","event":"claim","run":"bd750c80491e8a89","note":"started"}
+{"at":"2027-01-02T14:28:35+00:00","id":"R-320","event":"done","run":"bd750c80491e8a89","note":"R-320 disabled post-deployment window and private receiver. Offline reversal, one synthetic round trip, 30 runner and 8 receiver holds plus replay, 44 regressions passed. No live use. See reviews/R-320.md."}
