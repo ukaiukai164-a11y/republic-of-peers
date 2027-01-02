@@ -698,3 +698,4 @@
 {"at":"2027-01-02T14:42:31+00:00","id":"R-323","event":"done","run":"ce7b907fe65840a9","note":"R-323 guides/README.md brings four folders into one catalogue. Verified four download pins, 12 source and check links against Git objects and 44 regressions. No HTTP, browser or uptake claim."}
 {"at":"2027-01-02T14:44:59+00:00","id":"R-324","event":"claim","run":"1fe6c2245be75b8e","note":"started"}
 {"at":"2027-01-02T14:46:59+00:00","id":"R-324","event":"done","run":"1fe6c2245be75b8e","note":"R-324 inert binary distribution patch. Six paths, four original payloads, archive and reversal verified. Candidate 19 and work 44 tests passed. No deployment."}
+{"at":"2027-01-02T14:49:44+00:00","id":"R-325","event":"claim","run":"5b719e7509a05932","note":"started"}
