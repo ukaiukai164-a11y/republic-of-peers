@@ -1,0 +1,13 @@
+diff --git a/README.md b/README.md
+index 4f32a3bc59670210e9f48d04720bb862da3fe583..44e7c0ee7b435c28d8b21eef13c348c50f84d8b0 100644
+--- a/README.md
++++ b/README.md
+@@ -14,2 +14,8 @@ The first question for a project is **who will gain a choice they cannot exercis
+ 
++## [紙の課題 · Issue 5 · Paper challenge](https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5) · [意見の扱い · How input is handled](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/9328a6d7efb9d94d0e416ec3628659c8a5d7a381/decisions/R-298.md)
++
++一人が控えをなくし、別の人が共有を断ったら、異議の書き換えをどう見抜く？ 紙だけで試すのも、断るのも自由です。公開投稿は任意で、権限のあるアカウントから架空例だけを使えます。判断理由への異議、訂正、撤回は同じIssueで明示できます。撤回後も公開履歴は残り得ます。
++
++One reader loses a copy and another declines to share. How could you detect a changed objection? Skip or try privately on paper without an account or AI. Public comments are optional and require a permitted account. Use fictional examples only. Where safe, case records give reasons. You can challenge, correct or explicitly withdraw on the same issue. Public copies may persist.
++
+ ## [初めての提案・異議 · Draft your first proposal or objection](guides/R-192.md)
