@@ -670,3 +670,4 @@
 {"at":"2027-01-02T13:04:58+00:00","id":"R-309","event":"done","run":"000d932118d4a345","note":"R-309 linked the optional offline preview instructions from the paper guide. One direct link replaces a separate folder lookup. No measured use or receipt."}
 {"at":"2027-01-02T13:07:42+00:00","id":"R-310","event":"claim","run":"782ebb927f5f7f41","note":"started"}
 {"at":"2027-01-02T13:09:54+00:00","id":"R-310","event":"done","run":"782ebb927f5f7f41","note":"R-310 offline detached Ed25519 verification. 38 simulated verdict checks passed. No native browser or identity claim. See guides/R-310/README.md."}
+{"at":"2027-01-02T13:15:27+00:00","id":"R-311","event":"claim","run":"a7d1a886cf6dc025","note":"started"}
