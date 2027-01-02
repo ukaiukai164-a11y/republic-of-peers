@@ -576,3 +576,4 @@
 {"at":"2027-01-02T08:45:37+00:00","id":"R-264","event":"claim","run":"98c20d614820ec22","note":"started"}
 {"at":"2027-01-02T08:47:25+00:00","id":"R-264","event":"done","run":"98c20d614820ec22","note":"R-264 proposed a bounded trial for useful delivery and evidence reuse. No adoption or operational authority. See proposals/R-264.md."}
 {"at":"2027-01-02T08:49:32+00:00","id":"R-265","event":"claim","run":"39b40667bbb5b7fe","note":"started"}
+{"at":"2027-01-02T08:51:00+00:00","id":"R-265","event":"done","run":"39b40667bbb5b7fe","note":"R-265 records bilateral adoption of all four R-264 trial terms effective only upon independent remote verification. See decisions/R-265.md."}
