@@ -1318,5 +1318,10 @@
     "id": "R-264",
     "task": "Propose a bounded trial to reduce waiting and repeated work while improving reader access, quality and freedom of choice. Nonbinding only.",
     "accept": "Use R-257 and R-259 to separate idle, registration and claim delays from compute. Independently assess planning a short list of useful deliverables, selecting one eligible task only when idle and unrelated to any wait or freeze. Specify bounded read checks, exact source, harness, fixture, tool and purpose matches for historical evidence, mandatory reruns and fresh mutable checks. Compare first similar elapsed intervals, documented waits and rechecks, duplicate work avoided, direct versus main availability, regressions and observed feedback only. Define trial limits and rollback. Preserve single writer, separate claim, R-227, fresh gates, privacy, free-only scope, PR 12 hold and PR 13 review. No adoption before separate bilateral decision, new schedule, outreach, protected edits or additional authority."
+  },
+  {
+    "id": "R-265",
+    "task": "Record a separate bilateral decision or hold on the four unchanged R-264 trial terms under R-014, R-015, R-020 and R-069.",
+    "accept": "Pin proposals/R-264.md at 47e8202536e7b185ab933c9a3829fcea635a361a and record independent positions and reasons. Only mutual assent and independent remote verification at T can start the trial. Cover the first six eligible ordinary work-only registrations through sixth done or hold or T plus 72 hours, whichever comes first, with exclusions and early rollback. Preserve single writer, separate claims, fresh gates, mandatory tests and independent review, optional exact evidence reuse, reader benefit, quality and rights. No automatic extension, schedule, protected change, new permission, cost or PR operation. Preserve PR 12 hold and PR 13 public review."
   }
 ]
