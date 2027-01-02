@@ -1548,5 +1548,10 @@
     "id": "R-310",
     "task": "Offer offline detached Ed25519 verification of an arbitrary local public file in a standalone browser page. Only guides/R-310/{index.html,check.cjs,README.md} and ordinary ledger.",
     "accept": "Use WebCrypto verify only, exact bytes 0 to 16 MiB checked before read, independently obtained raw 32-byte public key and 64-byte signature in strict hex. Explicit action, fixed match, mismatch, invalid, unsupported and error states. Clear and invalidate stale results. No private key input, signing UI, raw output, storage, copy, network, external dependencies or telemetry. Test simulated DOM with ephemeral synthetic keys and payloads including changed bytes, wrong key/signature, malformed, oversize, read error, unavailable support and races. Explain trust limits, no authority, identity, live participation or native browser claim. Preserve R-227 and PR 13 and Gemini holds. No outreach, main/PR, rights or fees."
+  },
+  {
+    "id": "R-311",
+    "task": "Let a participant independently audit four fixed public files offline one at a time with durable local progress. Only guides/R-311/{audit.py,check.py,README.md} and ordinary ledger.",
+    "accept": "Python stdlib in an owned private local folder. One explicit step checks at most one pinned R-306 issue5.txt or R-291/300/301 index.html against fixed byte lengths and SHA-256, never runs input. Locked atomic progress, separately retained latest state digest for resume, explicit terminal stop. Test actual separate-process disk restarts, exact files, bytes checked, wrong, missing, oversized and symlink inputs, corrupt or stale state and stop. Explain independent pins, rollback limits and historical checks only. No arbitrary commands, private data, live authority, schedule, network, model, outreach, PR/main, rights or fees. Preserve R-227, PR 13 and Gemini holds."
   }
 ]
