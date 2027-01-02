@@ -1673,5 +1673,10 @@
     "id": "R-335",
     "task": "Review one revised draft in a standalone bilingual offline page combining R-318 marker counts, optional R-334 numbered literal counts and optional R-333 original comparison. Only guides/R-335/{index.html,check.cjs,README.md} plus ordinary ledger.",
     "accept": "Read the revised paste or UTF-8 file once per explicit scan. Search revised text only. Preserve pinned core semantics and bounds or document minimal differences. Show counts only by default. Warn before separate literal changed-line reveal. Invalidate all results on edits, options, reselection, failure, clear, exit and stale reads. Run the three existing suites and synthetic combination, optional, hostile, bounds, zero-hit and race tests. Explain visible inputs, removed secrets, device traces, no privacy or consent guarantee and modeled three versus one revised inputs. No source edits, network, storage, automatic copy, sharing, native or uptake claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
+  },
+  {
+    "id": "R-336",
+    "task": "Extend the existing bilingual offline download catalogue in guides/README.md only plus ordinary ledger. Add R-335 integrated draft review, R-325 portable plaintext draft, R-332 local prompt panel kit and R-328 historical source kit.",
+    "accept": "Preserve four prior downloads, immutable links, limitations and pinned R-323 edition. Give concise first steps and requirements, revised-only searches, explicit plaintext risk, local display without AI or sending, independent digest trust and historical limits. Verify immutable direct links, byte sizes, SHA-256, Git blobs and source/test references against trusted local objects. No native, uptake, release or current authority claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
   }
 ]
