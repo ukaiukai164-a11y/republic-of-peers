@@ -567,3 +567,4 @@
 {"at":"2027-01-02T08:24:22+00:00","id":"R-260","event":"claim","run":"c3cbaa0742f8bf06","note":"started"}
 {"at":"2027-01-02T08:25:58+00:00","id":"R-260","event":"done","run":"c3cbaa0742f8bf06","note":"R-260 conditionally adopts all four R-229 Ready-only terms for PR 12. No spend, dispatch or merge. See decisions/R-260.md."}
 {"at":"2027-01-02T08:28:12+00:00","id":"R-261","event":"claim","run":"66d10b72e4886121","note":"started"}
+{"at":"2027-01-02T08:29:37+00:00","id":"R-261","event":"save","run":"66d10b72e4886121","note":"R-261 spends sole R-260 Ready attempt for PR 12 by King Crimson via Web; decision f5d0a864287d9ff8a3b57136b0801441ec631fb5; run 66d10b72e4886121; T 2027-01-02T08:26:31.499Z; cutoff 2027-01-02T08:46:31.499Z; zero Ready dispatches; await independent marker verification and explicit dispatch."}
