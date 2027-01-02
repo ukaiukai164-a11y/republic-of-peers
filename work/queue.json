@@ -1558,5 +1558,10 @@
     "id": "R-312",
     "task": "Offer a single reproducible offline R-311 audit kit on work. Only guides/R-312/{audit.zip,kit.py,README.md} and ordinary ledger.",
     "accept": "Python stdlib, bounded deterministic stored ZIP from fixed public allowlist at fa714774d1d7d3ca9be0b23bc1f953cc0d440ad0. Exact audit.py, issue5.txt, 291.html, 300.html, 301.html, LICENSE, short instructions and manifest only. Compare two builds and independently pinned bytes before extraction. Reject altered, oversized, duplicate, unknown, link and unsafe paths. Verify separate new private folders, run reviewed R-311 on real four files and rerun existing tests. Document trusted digest, manual review before execution, rollback limits, five to one payload acquisition model excluding verification, no uptake claim. No auto-run, private state, network, install, release, outreach, model, PR/main, rights, fees or timer. Preserve R-227, PR 13 and Gemini holds."
+  },
+  {
+    "id": "R-313",
+    "task": "Let participants audit available public files in their own order when another file is missing. Only guides/R-313/{audit.py,check.py,README.md} and ordinary ledger. Preserve R-311 and R-312 unchanged.",
+    "accept": "Offline Linux Python stdlib. One explicit check or skip of a selected pending fixed R-311 item per invocation. Never execute input. Verify exact length and SHA-256 with bounded regular file checks. Separate locked atomic local state, independently retained latest digest, per-item pending, verified or skipped and verified bytes only. Distinguish complete, partial with skips, and terminal stop. No automatic retry. Test separate processes with real files including missing first then another success, out-of-order completion, skip, repeat, unknown, tamper, symlink, stale or corrupt state and stop. Explain rollback limits and historical evidence only. No arbitrary commands, private inputs, network, model, schedule, outreach, PR/main, rights or fees. Preserve R-227, PR 13 and Gemini holds."
   }
 ]
