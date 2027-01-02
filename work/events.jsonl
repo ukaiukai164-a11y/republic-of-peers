@@ -609,3 +609,4 @@
 {"at":"2027-01-02T10:07:38+00:00","id":"R-279","event":"claim","run":"ab59b7360086900e","note":"started"}
 {"at":"2027-01-02T10:11:21+00:00","id":"R-279","event":"done","run":"ab59b7360086900e","note":"R-279 verified offline delta against three Git transitions. Three positives, 19 refusals and 44 regressions passed. Historical evidence only. See guides/R-279/README.md."}
 {"at":"2027-01-02T10:14:25+00:00","id":"R-280","event":"claim","run":"8762fc3f5f59d644","note":"started"}
+{"at":"2027-01-02T10:18:09+00:00","id":"R-280","event":"done","run":"8762fc3f5f59d644","note":"R-280 distinguished equal logs with different queues against a separately pinned history. 22 cases and 44 regressions passed. R-265 trial ends without renewal. See guides/R-280/README.md."}
