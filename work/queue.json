@@ -1623,5 +1623,10 @@
     "id": "R-325",
     "task": "Move one public-intended fictional Issue 5 draft between local folders using a separate opt-in offline browser page. Only guides/R-325/{index.html,check.cjs,README.md} plus ordinary ledger.",
     "accept": "Bind canonical bounded UTF-8 to R-266 Issue 5 snapshot ID, title and body pins, version and proposal/challenge/correction/withdrawal type. Explicit manual plaintext export only, separate trusted full SHA256 required before literal import display. Clear, decline and invalidate stale results. Test synthetic disk handoff across isolated contexts, exact reproducibility, mutation, malformed, wrong pin, oversize, hostile text and races. Explain privacy limits and differences from R-267/268/289/322. No identity fields, signature, receipt, authority, automatic transfer, app storage, network, actual input or use claim. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or rights changes."
+  },
+  {
+    "id": "R-326",
+    "task": "Verify a complete pinned public source tree offline from a local ZIP without Git at verification time. Only guides/R-326/{verify.py,check.py,README.md} plus ordinary ledger.",
+    "accept": "Python stdlib, bounded unprefixed git archive ZIP of public main 7d92ab68d73c2c119d2087dfefc863af4f2f317e. Compare reconstructed Git tree ad649e59ab8acb7e35223c7959273e02d027ebf6 with Git byte ordering, pinned modes and independent SHA256 manifest digest. Document DOS file and directory mapping. Test real archive and altered, missing, extra, duplicate, unsafe path, prefix, mode, link, special, malformed, integrity and resource limit refusals. No extraction, input execution, network, private data, provenance or provider claims. Compare with Git and R-312. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
   }
 ]
