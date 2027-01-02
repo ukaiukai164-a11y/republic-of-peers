@@ -1293,5 +1293,10 @@
     "id": "R-259",
     "task": "Reassess Draft PR 12 and its single GEMINI_MODEL change for a possible Ready-only decision, with normal merge considered separately.",
     "accept": "Read-only nonbinding review. Pin current PR status, base, head, preview and exact bytes. Check R-229 and R-230 limits and prior nonexecution. Refresh rules, checks, actor, R-101 fallback, email privacy, hooks, Apps and subscription evidence, triggers and downstream effects without labels, free-only and public-only limits. Distinguish attestations from current observations and owner-only gaps from operator checks. Use local offline tests without secrets as appropriate. Preserve PR 13 public review and require revalidation on base change. Work review and ledger only. No PR action, approval, spend, merge, label, inference, CI launch, fee, bypass, account, permission or settings change."
+  },
+  {
+    "id": "R-260",
+    "task": "Prioritize a separate bilateral decision or hold on all four unchanged R-229 terms for PR 12 Ready only.",
+    "accept": "Pin R-229 and the R-259 review at 2191b25730a34a3f7c8b0a1c740c4adda4b298d3. Record independent positions under R-069 and R-101. Verify current Draft, actor, route necessity, rules, checks, downstream effects, privacy, costs and stops with fresh support at each stage. No R-230 reuse. If approved, only King Crimson via existing authenticated Web, strictly before 20 minutes from later independent remote verification, subject to separate live claim, prior spend, freeze, verified marker and explicit dispatch. Preserve PR 13 public review and PR 12 merge hold. Decision record only. No spend, PR action, model call, fee, settings or rights change."
   }
 ]
