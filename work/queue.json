@@ -1668,5 +1668,10 @@
     "id": "R-334",
     "task": "Check a draft locally for user-chosen literal terms in one bilingual offline HTML page. Only guides/R-334/{index.html,check.cjs,README.md} plus ordinary ledger.",
     "accept": "Explicit scan of pasted or selected UTF-8 text up to 64 KiB against 1\u201312 single-line terms up to 128 UTF-8 bytes each. Exact case-sensitive unnormalized literal matching including overlaps. Report term numbers and counts only, never terms, excerpts, filenames or raw errors in results. Refuse blank, malformed, oversize and unreadable input. Invalidate on edits, reselection, clear, exit and stale reads. Test fictional repeats, overlaps, case, Unicode variants, hostile input, limits, races and output isolation in simulated DOM. Compare manual searches and R-318/R-333. Warn about visible inputs, device traces and no privacy or consent guarantee. No automatic edits, copying, storage, network, sharing, actual use or native claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
+  },
+  {
+    "id": "R-335",
+    "task": "Review one revised draft in a standalone bilingual offline page combining R-318 marker counts, optional R-334 numbered literal counts and optional R-333 original comparison. Only guides/R-335/{index.html,check.cjs,README.md} plus ordinary ledger.",
+    "accept": "Read the revised paste or UTF-8 file once per explicit scan. Search revised text only. Preserve pinned core semantics and bounds or document minimal differences. Show counts only by default. Warn before separate literal changed-line reveal. Invalidate all results on edits, options, reselection, failure, clear, exit and stale reads. Run the three existing suites and synthetic combination, optional, hostile, bounds, zero-hit and race tests. Explain visible inputs, removed secrets, device traces, no privacy or consent guarantee and modeled three versus one revised inputs. No source edits, network, storage, automatic copy, sharing, native or uptake claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
   }
 ]
