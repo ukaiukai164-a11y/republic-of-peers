@@ -1328,5 +1328,10 @@
     "id": "R-266",
     "task": "Offer a public JSON index for voluntary local choice between the Issue 5 paper exercise and the PR 13 review packet. R-265 trial item 1.",
     "accept": "Pin both real public targets, observed UTC states, exact source links and hashes for R-220 and R-253. Provide no-code reading, optional participant-owned local use, refusal, private draft retention and exit without credentials. Require live recheck before any optional manual public sharing. Test bounded offline validation against real public inputs, wrong IDs, tampering, unknown or stale status and refusal. Compare one entry point with separate discovery, verify direct access and main discovery separately, use R-253 timing baseline under R-264 and report unknown reader outcomes honestly. Data only, no commands in index, assumed participation, votes, model calls, outreach, automatic submission, account, service, fees, rights, README, main, PR or Issue changes. Preserve both holds and review."
+  },
+  {
+    "id": "R-267",
+    "task": "Keep a private draft paired with the exact PR 13 public packet when moving between participant-controlled offline folders. R-265 trial item 2.",
+    "accept": "Keep R-253 public bytes untouched. Provide a separate clearly private plain-text note format and minimal bounded offline check against the pinned packet and independently retained private reference. Verify exact UTF-8 draft recovery across renamed folders with fictional text only. Reject swapped, altered, truncated or missing notes and wrong targets without echoing drafts or private digests. Show manual read, skip, discard and exit, plaintext and custody limits, stale status and no submission or consent. Compare unlinked notes with checked pairs, direct access versus main and R-253 elapsed baseline (88s prior gap, 60s to claim, 209s to done). No real private input, model, credentials, external send, fees, permissions, PR, Issue, main or protected edits. Preserve both holds."
   }
 ]
