@@ -16,6 +16,14 @@ SHA-256 `05acbce7e01409910dcb762b317ab31a70b1903a4ff48e89313e2bc3df251c62`
 
 Search the revision only, including selected invisible controls. Revealing edits can expose removed text. Zero hits cannot establish privacy.
 
+### [7つのツール / Privacy kit v3 · privacy-v3.zip](R-346/privacy-v3.zip) · 47,273 bytes
+
+SHA-256 `b3bb5d0b9753f782c305194c3d342be640a87cb66d30a0281f326494cc82a928` · [検証と再構築 / Check and rebuild](R-346/kit.py) · [合成画像の検証 / R345 evidence](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/87e4cca4922ab0f07bebe0d18a0dd2eaedc2fe01/experiments/R-345/README.md)
+
+展開して README.txt を読み、必要な HTML を開いてください。v2 に URL 確認、PNG・JPEG の選択除去を追加。コピーは別名で手動保存してください。Exif 除去で表示方向が変わり、他の情報は残ります。匿名性は保証されません。
+
+Extract and read README.txt. Open one local page. Adds URL review and selective PNG and JPEG removal to v2. Save copies separately. Other metadata may remain. In ten synthetic examples decoded pixels matched, yet removing Exif changed JPEG display orientation. Native downloads and uptake unverified. Work-branch candidate only.
+
 ### [4つのツール / Privacy kit v2 · privacy-v2.zip](R-340/privacy-v2.zip) · 28,115 bytes
 
 SHA-256 `8535f7270907c9fe65ed167d36fd36637901d9bf9feedf2e0cee98a716e09f04`

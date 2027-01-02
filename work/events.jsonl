@@ -741,3 +741,4 @@
 {"at":"2027-01-02T16:46:12+00:00","id":"R-345","event":"claim","run":"33ad3a4239de2220","note":"started"}
 {"at":"2027-01-02T16:48:08+00:00","id":"R-345","event":"done","run":"33ad3a4239de2220","note":"R-345 pinned R343 and R344 simulated DOM Blobs. Pillow matched raw pixels and expected metadata for 7 PNG and 3 JPEG outputs. Oriented JPEG 5x9 COM-only vs 9x5 without Exif. Wrong pin and two pixel changes detected, 44 regressions. Synthetic only."}
 {"at":"2027-01-02T16:50:24+00:00","id":"R-346","event":"claim","run":"d32ddaf0b33694fe","note":"started"}
+{"at":"2027-01-02T16:52:16+00:00","id":"R-346","event":"done","run":"d32ddaf0b33694fe","note":"R-346 privacy v3. Two identical builds, ten stored entries, seven extracted pages matched tested sources, four damaged archives and existing destination refused, 41 links and 44 regressions checked. R345 synthetic evidence only, no native use claim."}
