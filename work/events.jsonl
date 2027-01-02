@@ -649,3 +649,4 @@
 {"at":"2027-01-02T12:06:52+00:00","id":"R-299","event":"claim","run":"518e5aa569ec0f6e","note":"started"}
 {"at":"2027-01-02T12:08:47+00:00","id":"R-299","event":"done","run":"518e5aa569ec0f6e","note":"R-299 prepared an inert portable file checker candidate. See proposals/R-299.patch and reviews/R-299.md. No deployment or native browser test."}
 {"at":"2027-01-02T12:12:25+00:00","id":"R-300","event":"claim","run":"0423907f44753c82","note":"started"}
+{"at":"2027-01-02T12:15:57+00:00","id":"R-300","event":"done","run":"0423907f44753c82","note":"R-300 added a local PNG chunk inspector with 31 simulated verdict checks. No image decoding, sanitization or native browser test. See guides/R-300/README.md."}
