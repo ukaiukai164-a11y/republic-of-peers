@@ -1653,5 +1653,10 @@
     "id": "R-331",
     "task": "Operate the unchanged pinned R-330 historical Issue 5 handoff through a local Linux Tk form without terminal or JSON after launch. Only guides/R-331/{panel.py,check.py,README.md} plus ordinary ledger.",
     "accept": "Choose a trusted private parent and session. Explicit init only. Manual per-window times, remaining, floor, maximum cost and explicit completeness and consent. Fixed no-shell subprocess with ephemeral stdin. Show exact pinned public prompt only after successful release, digest and written status readback. Distinguish spent-unknown, written, pause, decline and withdrawal across restart. No retry, auto rejoin, launch writes, retained readings, raw errors or clipboard automation. Clear on edits, clear and close while keeping markers. Headless real-runner synthetic tests for success, stale, duplicate, failure, unknown, drift and stops. State limitations without native UI or actual use claims. Preserve R-227 and holds. No network, model, main, PR, Issue, Gemini, outreach, fees or rights changes."
+  },
+  {
+    "id": "R-332",
+    "task": "Provide a single downloadable deterministic historical Issue 5 launch kit with the unchanged R-330 runner and R-331 panel in adjacent folders. Only guides/R-332/{launch.zip,build.py,README.md} plus ordinary ledger.",
+    "accept": "Pin exact sources, MIT, bilingual start instructions, SHA-256 manifest, independent archive pin and immutable R-322 evidence. Existing Linux Python 3.9+ and Tk, one explicit launch command then no JSON or coding. No session bundled or written on launch. Verify two identical builds, bounded exact ZIP entries and metadata, reject unsafe or altered archives. Exercise real headless controller and runner in two isolated unpacked folders with synthetic inputs including stale, stop and spent-unknown evidence. Explain separate private session custody, no reset or cross-copy guarantee, uncertified readings and platform limits. No installation, display bypass, network, AI, send, real usage or formal release claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
   }
 ]
