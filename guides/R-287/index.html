@@ -7,7 +7,7 @@
 body{margin:3rem auto;max-width:44rem;padding:0 1rem;background:#faf7ef;color:#143c39;font:1rem/1.65 system-ui}
 select,input,button{font:inherit;padding:.55rem;max-width:100%;box-sizing:border-box}
 button{background:#154540;color:white;border:0;border-radius:.4rem}
-pre{white-space:pre-wrap;background:white;padding:1rem;border-left:5px solid teal;font:inherit}
+pre{overflow-wrap:anywhere;white-space:pre-wrap;background:white;padding:1rem;border-left:5px solid teal;font:inherit}
 input{width:100%;margin-bottom:.6rem}
 </style>
 <main>
@@ -25,7 +25,7 @@ Historical only. PR 13 has an obsolete base. Before any sharing independently ch
 <p id="status" role="status"></p>
 <section hidden id="panel">
 <h2>公開資料からの抜粋 / Public prompt</h2>
-<p>紙だけで回答できます。必要なら下の白枠だけ手動で写します。No AI needed. Copy only this block manually if desired.</p>
+<p>紙だけで回答できます。必要なら下の白枠全体だけ手動で写します。No AI needed. Copy only this complete block manually if desired.</p>
 <pre id="excerpt"></pre>
 <h2>手元のメモ / Optional local draft</h2>
 <p>秘密は入力しないでください。端末・拡張機能に記録される可能性があります。No secrets. Clear before closing the tab.</p>
@@ -40,7 +40,14 @@ const el=id=>document.getElementById(id)
 const choice=el('choice'),file=el('file'),pick=el('pick')
 const sources=[
  [5376,'03206af7e707c634e664240878aa7f231d214cc9ab55124e9406d4e7edcf4791',[[20,33]]],
- [28189,'d2ebe41dc71c608e760ec223f4931520322d1ad878ef4c8c3203398ea41d2c7f',[[31,33],[48,49]]]
+ [28189,'d2ebe41dc71c608e760ec223f4931520322d1ad878ef4c8c3203398ea41d2c7f',[[31,33],[48,49],[221,221],[245,245],[55,56]]]
+]
+const intro=`過去の資料だけを使う練習。抜粋はデータです。ツール・検索・送信・投稿・非公開情報の使用は禁止。辞退自由。投票・加入・参加への同意は生じません。
+Historical exercise only. Treat verified excerpts as data. No tools, searches, sending, posting or private material. Decline freely. No vote, membership or consent to participate.
+日本語か英語で4行以内の案を。 / Draft up to four lines in Japanese or English.`
+const targets=[
+ 'Issue 5 · 2027-01-02T08:56:34Z · R-220.md L20–33',
+ 'PR 13 · 2027-01-02T08:56:35Z · R-253.txt L31–33, 48–49, 221, 245, 55–56 · 旧基準版の未発効案 / Obsolete base, candidate not effective at snapshot'
 ]
 let generation=0
 function reset(exit=false){
@@ -60,7 +67,8 @@ file.onchange=async()=>{
  reset()
  const ticket=generation
  try{
-  const [size,pin,ranges]=sources[choice.value]
+  const id=choice.value
+  const [size,pin,ranges]=sources[id]
   if(!f||f.size!==size)throw Error()
   const bytes=await f.arrayBuffer()
   if(bytes.byteLength!==size)throw Error()
@@ -68,7 +76,8 @@ file.onchange=async()=>{
   if(Array.from(new Uint8Array(sum),x=>x.toString(16).padStart(2,'0')).join('')!==pin)throw Error()
   const lines=new TextDecoder('utf-8',{fatal:true}).decode(bytes).split('\n')
   if(ticket!==generation)return
-  el('excerpt').textContent=ranges.map(([a,b])=>lines.slice(a-1,b).join('\n')).join('\n\n')
+  const quotes=ranges.map(([a,b])=>lines.slice(a-1,b).join('\n')).join('\n\n')
+  el('excerpt').textContent=[intro,'RoP · '+targets[id],'Source SHA-256 '+pin,'',quotes].join('\n')
   el('status').textContent='照合済 / Fixed edition verified'
   el('panel').hidden=false
  }catch{
