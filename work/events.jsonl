@@ -559,3 +559,4 @@
 {"at":"2027-01-02T06:57:53+00:00","id":"R-256","event":"claim","run":"65c1af2658d2d28e","note":"started"}
 {"at":"2027-01-02T07:02:08+00:00","id":"R-256","event":"done","run":"65c1af2658d2d28e","note":"R-256 checked Draft PR 7 against current main locally. No PR action or decision. See reviews/R-256.md."}
 {"at":"2027-01-02T07:05:02+00:00","id":"R-257","event":"claim","run":"232779cf8bd5c026","note":"started"}
+{"at":"2027-01-02T07:06:47+00:00","id":"R-257","event":"done","run":"232779cf8bd5c026","note":"R-257 compared public elapsed intervals with reader outcomes. No schedule, procedure or PR change. See reviews/R-257.md."}
