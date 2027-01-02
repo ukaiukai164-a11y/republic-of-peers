@@ -1658,5 +1658,10 @@
     "id": "R-332",
     "task": "Provide a single downloadable deterministic historical Issue 5 launch kit with the unchanged R-330 runner and R-331 panel in adjacent folders. Only guides/R-332/{launch.zip,build.py,README.md} plus ordinary ledger.",
     "accept": "Pin exact sources, MIT, bilingual start instructions, SHA-256 manifest, independent archive pin and immutable R-322 evidence. Existing Linux Python 3.9+ and Tk, one explicit launch command then no JSON or coding. No session bundled or written on launch. Verify two identical builds, bounded exact ZIP entries and metadata, reject unsafe or altered archives. Exercise real headless controller and runner in two isolated unpacked folders with synthetic inputs including stale, stop and spent-unknown evidence. Explain separate private session custody, no reset or cross-copy guarantee, uncertified readings and platform limits. No installation, display bypass, network, AI, send, real usage or formal release claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
+  },
+  {
+    "id": "R-333",
+    "task": "Compare two drafts before and after manual redaction in one bilingual offline HTML page. Only guides/R-333/{index.html,check.cjs,README.md} plus ordinary ledger.",
+    "accept": "Explicit paste or local UTF-8 file on each side. Bound bytes, lines and work. Deterministic line diff with documented tie, newline and Unicode behavior. Show removed, added and unchanged counts by default. Warn before opt-in literal changed-lines-only preview. Clear and invalidate on edits, reselection, read failure, exit and stale asynchronous results. Test fictional edits, repeated lines, ties, insertion, deletion, CRLF, hostile text, malformed input, bounds and races in simulated DOM. Explain differences from R-291 and R-318 and private display limits. No source modification, safety or actual use claim, automatic copying, storage, transmission or dependencies. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
   }
 ]
