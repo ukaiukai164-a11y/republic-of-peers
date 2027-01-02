@@ -1263,5 +1263,10 @@
     "id": "R-253",
     "task": "Make one offline UTF-8 text packet for reading the real PR 13 challenge and comparing both constitutions without GitHub access after acquisition.",
     "accept": "Work only. Include exact separable main and candidate Constitution bytes, R-231 decision, R-251 guide and R-250 Ready snapshot with paths, commits, byte counts and SHA256. Distinguish approved immediate transition from effective law and live status. Provide no-code paper or text reading and private objection retention, skip and later recheck. Verify exact extraction across two local paths and detect changed and truncated copies against independent pins. Compare file counts, bytes and limits with R-251 links and R-211/R-228 portability. No implied authenticity from bundled hashes, fresh status, second channel, receipt or consent. No model, post, PR, main or candidate changes, new authority or merge decision. Preserve the full review window."
+  },
+  {
+    "id": "R-254",
+    "task": "Assess whether a prior ledger spend tied to a single observed GitHub Actions run and first attempt could safely gate a future invitation.",
+    "accept": "Read-only review using public historical run 53176057826, both attempts and jobs, official GitHub documentation and existing grants. Distinguish rerun detection from duplicate execution within one attempt. Assess bounded no-inference waiting, exact event, source, job, request and certificate binding, marker verification, stops, cutoff, controller loss, cancellation, costs and no retry. Assess attempt and job log provenance for R-252 ciphertext, trust limits and remaining owner versus AI checks. Compare label mutation risks. Give evidence-based hold or conditions for later separate review after PR 13 scrutiny. No mock, workflow edit or launch, key or credential handling, rights change, model, label, PR, main or candidate action, authorization or spend."
   }
 ]
