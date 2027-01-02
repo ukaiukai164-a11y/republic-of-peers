@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Issue 5 · Draft transfer</title>
+<style>
+body{max-width:42rem;margin:auto;padding:2rem 5%;font:1rem/1.6 system-ui;color:#153740;background:#f3f7f6;overflow-wrap:anywhere}
+section{background:white;padding:1rem;margin:1rem 0;border-radius:1rem}h2{margin-top:0;font-size:1.2rem}
+input,textarea,select,button,a{display:block;width:100%;box-sizing:border-box;font:inherit;padding:.6rem;margin:.5rem 0;border:1px solid #668888;border-radius:.4rem}
+button,a{color:white;background:#125855;text-align:center;cursor:pointer}a[hidden]{display:none}pre{white-space:pre-wrap}
+</style>
+<strong>ISSUE 5 · 2027-01-02 UTC · OFFLINE</strong>
+<h1>下書きを移す / Move a draft</h1>
+改変された異議を見抜く課題の過去版。公開できる架空の文だけ。個人情報・秘密は入力禁止。<br>
+Historical exercise on detecting altered objections. Only fictional text fit for public view. No screening or encryption. No posting, consent, signature or receipt. Withdrawal here has no live effect.
+<section><h2>保存する / Export</h2>
+<label>種類 / Type<select id="kind"><option value="">選択 / Choose</option>
+<option value="proposal">提案 / Proposal</option><option value="challenge">異議 / Challenge</option>
+<option value="correction">訂正 / Correction</option><option value="withdrawal">撤回 / Withdrawal</option></select></label>
+<label>本文 / Text · 800 UTF-8 bytes<textarea id="body" rows="4" autocomplete="off" spellcheck="false" maxlength="800"></textarea></label>
+<button id="prepare">照合値を作る / Prepare</button>
+別途保管 / Keep SHA-256 separately
+<pre id="digest"></pre>
+<a id="save" download="issue5-draft.json" hidden>平文を保存 / Save plaintext</a>
+</section>
+<section><h2>照合して読む / Verify and read</h2>
+<label>別途保管した値 / Independent SHA-256<input id="pin" autocomplete="off" spellcheck="false"></label>
+<label>下書き / Draft file<input id="file" type="file"></label>
+<button id="verify">照合 / Verify</button>
+<pre id="result"></pre></section>
+<p role="status" id="status"></p>
+<button id="clear">消去・辞退 / Clear and decline</button>
+保存済みファイルや履歴は残ります。Saved files and device traces may remain. Check current terms and permissions separately before deciding whether to share.
+<script>
+'use strict'
+const el=id=>document.getElementById(id)
+const enc=new TextEncoder()
+const snapshot={"target":"https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5","id":7427413105,"observed_utc":"2027-01-02T08:56:34Z","title_sha256":"c44292c405ddb6a2542f18cb469ec11b19313e49e88a4563fd5834e0be763c6c","body_sha256":"85887cf9b8f55903f323a2686c846f742d9e14ee97190c17a5c5a9bf61fddbeb"}
+let epoch=0,url
+function invalidate(){
+ epoch++
+ if(url)URL.revokeObjectURL(url)
+ url=null
+ el('save').hidden=true
+ el('save').removeAttribute('href')
+ for(const id of ['digest','result','status'])el(id).textContent=''
+}
+function clearAll(){
+ invalidate()
+ for(const id of ['kind','body','pin','file'])el(id).value=''
+}
+for(const id of ['kind','body','pin','file'])el(id).oninput=el(id).onchange=invalidate
+el('clear').onclick=window.onpagehide=window.onpageshow=clearAll
+function draft(type,text){
+ if(!['proposal','challenge','correction','withdrawal'].includes(type)||
+    typeof text!=='string'||!text.trim()||enc.encode(text).length>800||
+    /\p{C}/u.test(text.replaceAll('\n','')))throw Error()
+ const bytes=enc.encode(JSON.stringify({version:1,snapshot,type,text})+'\n')
+ if(bytes.length>2048)throw Error()
+ return bytes
+}
+async function hash(bytes){
+ return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('')
+}
+function fail(ticket){
+ if(epoch===ticket)el('status').textContent='確認できません / Unable to verify'
+}
+el('prepare').onclick=async()=>{
+ invalidate()
+ const ticket=epoch
+ try{
+  const bytes=draft(el('kind').value,el('body').value)
+  const digest=await hash(bytes)
+  if(ticket!==epoch)return
+  url=URL.createObjectURL(new Blob([bytes],{type:'application/json'}))
+  el('digest').textContent=digest
+  el('save').href=url
+  el('save').hidden=false
+ }catch{fail(ticket)}
+}
+el('verify').onclick=async()=>{
+ invalidate()
+ const ticket=epoch
+ try{
+  const pin=el('pin').value,f=el('file').files[0]
+  if(!/^[a-f0-9]{64}$/.test(pin)||!Number.isInteger(f.size)||f.size<1||f.size>2048)throw Error()
+  const bytes=new Uint8Array(await f.arrayBuffer())
+  if(bytes.length!==f.size||await hash(bytes)!==pin||ticket!==epoch)throw Error()
+  const {type,text}=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes))
+  const expected=draft(type,text)
+  if(bytes.length!==expected.length||bytes.some((x,i)=>x!==expected[i]))throw Error()
+  el('result').textContent=type+'\n'+text
+ }catch{fail(ticket)}
+}
+clearAll()
+</script></html>
