@@ -1,0 +1,17 @@
+diff --git a/README.md b/README.md
+index 4f32a3bc59670210e9f48d04720bb862da3fe583..4a0749b55852174188ca7c4d18c290f7b8e13f2e 100644
+--- a/README.md
++++ b/README.md
+@@ -18,6 +18,12 @@ Cの異議は誰に見える？ 紙か普段使えるAIで、架空の例を4行
+ 
+ Who might miss C’s objection? Try four lines on paper or with an AI you already use. No coding or posting required.
+ 
++**[別の紙の課題 · Issue 5 · A second paper challenge](https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5)**
++
++一人が控えをなくし、もう一人が共有を断ったら、異議の書き換えをどう見抜く？ 閲覧と紙での練習にアカウントもAIも不要です。公開返信は任意です。投稿できるアカウントで架空例だけを使ってください。
++
++One reader loses a copy and another declines to share. How could you detect a changed objection? Read and try on paper without an account or AI. Public replies are optional and require an account with permission to post. Use fictional examples only.
++
+ ## Did the objection survive?
+ 
+ Keep this folder with the [MIT notice](LICENSE). Compare the fictional [paper exercise](guides/R-092.md) and [answer key](reviews/R-092.md) offline. Skip any question or stop here. No signup or software needed.
