@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>変更行 · Draft comparison</title>
+<style>
+body{margin:auto;padding:4vw;max-width:980px;background:#f3f6f5;color:#173038;font:16px/1.6 system-ui}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+label,pre,output{display:block;padding:16px;background:white;border-radius:10px}
+textarea,input{display:block;width:100%;box-sizing:border-box;margin:10px 0;font:inherit}
+button{font:inherit;background:#095854;color:white;border:0;border-radius:8px;padding:10px 16px;margin:12px 4px 12px 0}
+button:disabled{opacity:.5}pre{white-space:pre-wrap;overflow-wrap:anywhere}pre:empty,output:empty{display:none}
+#minus{border-left:5px solid #b43128}#plus{border-left:5px solid #15795b}
+</style>
+<h1>変更行の確認 · Compare drafts</h1>
+<p>貼り付けまたはファイル選択。各 64 KiB・500 行まで。機密情報の削除は保証できません。<br>
+Paste or select a UTF-8 file per side. CRLF becomes LF. This cannot certify redaction. Use a private screen offline.</p>
+<main>
+<label>① 編集前 / Before<textarea id="a" rows="6" autocomplete="off" spellcheck="false"></textarea><input type="file" id="af" aria-label="Before file"></label>
+<label>② 編集後 / After<textarea id="b" rows="6" autocomplete="off" spellcheck="false"></textarea><input type="file" id="bf" aria-label="After file"></label>
+</main>
+<button id="compare">比較 / Compare</button><button id="clear">消去 / Clear</button>
+<output id="counts" aria-live="polite"></output>
+<p>注意：変更行には削除済みの秘密も表示されます。<br>Preview can expose removed secrets. Close the tab after clearing.</p>
+<button id="show" disabled>変更行を表示 / Reveal changes</button>
+<button id="hide">隠す / Hide</button>
+<pre id="minus"></pre><pre id="plus"></pre>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+let epoch=0, result=null
+function hide(){ $('minus').textContent=$('plus').textContent='' }
+function reset(){
+  epoch++
+  hide()
+  result=null
+  $('counts').textContent=''
+  $('show').disabled=true
+}
+function clearAll(){
+  reset()
+  for(const id of ['a','b','af','bf']) $(id).value=''
+}
+for(const id of ['a','b']){
+  const box=$(id), file=$(id+'f')
+  box.oninput=()=>{reset(); file.value=''}
+  file.oninput=file.onchange=()=>{reset(); box.value=''}
+}
+function requireOK(ok){ if(!ok) throw Error() }
+async function lines(id){
+  const files=$(id+'f').files
+  let text=$(id).value
+  requireOK(files.length<=1)
+  if(files.length){
+    const f=files[0]
+    requireOK(Number.isSafeInteger(f.size)&&f.size>=0&&f.size<=65536)
+    const buf=await f.arrayBuffer()
+    requireOK(buf instanceof ArrayBuffer&&buf.byteLength===f.size)
+    text=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(buf)
+  }else requireOK(text.length>0)
+  requireOK(text.length<=65536&&!/[\0\uD800-\uDFFF]/u.test(text)&&new TextEncoder().encode(text).length<=65536)
+  text=text.replace(/\r\n/g,'\n')
+  requireOK(!text.includes('\r'))
+  const rows=text.match(/[^\n]*\n|[^\n]+$/g)||[]
+  requireOK(rows.length<=500)
+  return rows
+}
+function diff(a,b){
+  const n=a.length,m=b.length, table=Array.from({length:n+1},()=>new Uint16Array(m+1))
+  for(let i=n-1;i>=0;i--) for(let j=m-1;j>=0;j--)
+    table[i][j]=a[i]===b[j]?1+table[i+1][j+1]:Math.max(table[i+1][j],table[i][j+1])
+  let i=0,j=0
+  const minus=[],plus=[]
+  function mark(sign,k,row){return sign+(k+1)+(row.endsWith('\n')?' LF  ':' EOF  ')+row.replace(/\n$/,'')}
+  while(i<n||j<m){
+    if(i<n&&j<m&&a[i]===b[j]){i++;j++}
+    else if(j===m||(i<n&&table[i+1][j]>=table[i][j+1])){minus.push(mark('-',i,a[i]));i++}
+    else{plus.push(mark('+',j,b[j]));j++}
+  }
+  return {minus,plus,same:table[0][0]}
+}
+$('compare').onclick=async()=>{
+  reset()
+  const token=epoch
+  try{
+    const [a,b]=await Promise.all([lines('a'),lines('b')])
+    if(token!==epoch)return
+    result=diff(a,b)
+    $('counts').textContent='削除 Removed '+result.minus.length+' · 追加 Added '+result.plus.length+' · 同一 Unchanged '+result.same
+    $('show').disabled=!result.minus.length&&!result.plus.length
+  }catch{
+    if(token===epoch) $('counts').textContent='比較不可 / Check both inputs, UTF-8 and limits.'
+  }
+}
+$('show').onclick=()=>{
+  if(result) for(const id of ['minus','plus']) $(id).textContent=result[id].join('\n')
+}
+$('hide').onclick=hide
+$('clear').onclick=window.onpagehide=window.onpageshow=clearAll
+</script></html>
