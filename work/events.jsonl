@@ -550,3 +550,4 @@
 {"at":"2027-01-01T23:52:03+00:00","id":"R-251","event":"done","run":"1deec9988c9863f3","note":"R-251 published a no-code starter for the live PR #13 question and a modeled step comparison; no actual participant, objection, second route or PR change. See guides/R-251.md and reviews/R-251.md."}
 {"at":"2027-01-01T23:54:52+00:00","id":"R-252","event":"claim","run":"bde48a10000eead1","note":"started"}
 {"at":"2027-01-01T23:59:21+00:00","id":"R-252","event":"done","run":"bde48a10000eead1","note":"R-252 standard CMS confidential synthetic return tested; no actual reviewer key, sender authentication, shared spend, live route or model call. See experiments/R-252/README.md."}
+{"at":"2027-01-02T00:01:49+00:00","id":"R-253","event":"claim","run":"8cb19f64b2a73a70","note":"started"}
