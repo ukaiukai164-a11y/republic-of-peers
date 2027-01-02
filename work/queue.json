@@ -1363,5 +1363,10 @@
     "id": "R-273",
     "task": "Independently assess normal Create a merge commit for PR 12, base dd0694bf5143ec88fbdf5b7d781612a42b63fcd8 and head c8937fdc9900ba3c3f0c630035eb44dd640cfcc4. Nonbinding proposal or concrete hold only, outside both trials.",
     "accept": "Verify sole GEMINI_MODEL change, R-262 abstention coverage and limits, protections, checks, reviews, tests, actor, route permissions, commit metadata privacy, downstream effects and costs. Compare waiting with bounded action under R-069/078/101. If eligible specify exact terms for separate decision, sole KC Web only if necessary, fresh evidence under ten minutes at decision and execution, verified claim, prior spend, freeze, independent readback, explicit dispatch, one confirmation and no retry. Verify planned outcome checks for ordered parents, tree, actor, privacy, refs and effects. Revalidate PR 13 if main changes, preserve approved text, full review and objections. No authorization, PR action, label, rerun, model call, fee, settings or rights change."
+  },
+  {
+    "id": "R-274",
+    "task": "Decide separately whether to adopt all four unchanged R-273 terms for one conditional PR 12 normal merge by King Crimson alone via existing authenticated Web, or hold. Outside both trials.",
+    "accept": "Pin proposals/R-273.md at 886621617c7576662e535e82681c9bda203a5ba3 SHA256 ed9a141322426e6f1ffa5f799f31c2fce17490588b5db6b8838c98a553a996dc. Record independent positions, reasons, dissent and explicit bilateral assent or hold. Require fresh evidence under ten minutes at decision, spend and dispatch, all R-227 gates, legitimate access, protections, privacy and effects. Only technical acceptance may remain unknown if expressly accepted. T is independent remote decision verification, expire strictly at T+20min or earlier on doubt or drift. Separate execution claim, freeze, prior spend, verified marker, explicit dispatch, one confirmation, no retry. Preserve no invocation and PR 13 review with postmerge revalidation. No execution, spend, label, rerun, fee or permission change here."
   }
 ]
