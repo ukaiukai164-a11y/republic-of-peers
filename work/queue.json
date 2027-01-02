@@ -1643,5 +1643,10 @@
     "id": "R-329",
     "task": "Make consecutive public ledger timing reproducible offline in one read-only invocation. Only experiments/R-329/{timeline.py,check.py,README.md} plus ordinary ledger.",
     "accept": "Require separately trusted SHA256 of the exact 708-event public cut at 02f0bcc2fd6cc049d19e994888bfcc4c286544d1. Strictly validate final 30 rows R-314 through R-328 with UTC order, unique paired runs and no overlaps. Report 15 claim-to-done spans, 14 intervening gaps, medians and sums reconciled to first claim through last done. Cross-check against existing ledger validation and independent arithmetic, test malformed, duplicate, missing, wrong run, drift, order and overlap refusals. Compare manual lookup with one command. No notes, private inputs, network, CPU, wait cause, registration, PR timing, user benefit or speedup inference. Preserve R-227 and holds. No governance, main, PR, Issue, Gemini, outreach, fees or rights changes."
+  },
+  {
+    "id": "R-330",
+    "task": "Offer one participant-controlled offline handoff of the exact historical R-322 Issue 5 public prompt for optional manual use. Only guides/R-330/{handoff.py,check.py,README.md} plus ordinary ledger.",
+    "accept": "Use explicit local consent and scope, fresh uncertified manual observations for all declared quota windows, chosen floor and worst-case cost via stdin. Hold unknown, stale or insufficient. In one chosen private local folder durably consume before output, keep uncertain delivery spent, preserve pause, decline and withdrawal across restarts, no retry or automatic rejoin. Test exact public bytes, synthetic readings, interruption, replay, concurrency and stops with separate processes. Document rollback and copy limits, distinguish release from sending, response or receipt. No private inputs or readings persisted, model, network, clipboard, publication of replies or authority inference. Preserve originals, R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or rights changes."
   }
 ]
