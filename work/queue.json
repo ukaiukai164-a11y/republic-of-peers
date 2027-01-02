@@ -1748,5 +1748,10 @@
     "id": "R-350",
     "task": "Add guides/R-350/{verify.py,check.py,README.md} for portable offline verification of public queue and event extensions using a retained small checkpoint and independently trusted destination pins across variable cuts.",
     "accept": "Python stdlib, no Git or repository runtime for verification. Read bounded regular files only, reject links, duplicate keys, bad schema, missing, reordered, altered, rollback and wrong pins. Verify exact previous queue bytes with closing suffix restored and exact event prefix, counts and both complete new SHA256 pins. Distinguish unchanged from extended. Emit only counts, status and portable next checkpoint, never raw notes. Test separate folders/processes over real 666 to 748 to 750 event cuts and damaged inputs, measure retained bytes. No authority, freshness, Git ancestry or semantic approval inference. No network, private inputs or live actions. Preserve R-227 and holds."
+  },
+  {
+    "id": "R-351",
+    "task": "Enable no-code variable-cut offline public ledger extension checks in guides/R-351/{index.html,check.cjs,README.md} interoperable with R-350 on a documented conservative input subset.",
+    "accept": "Self-contained local WebCrypto page. Two bounded files, independent full SHA256 pins and prior v1 token or explicit init. Require exact queue restoration and event prefix, strict UTF8, duplicate-safe schema and Board replay of both cuts before v1 output. Hold unsupported input. Distinguish continuity, replay, unchanged and no authority or freshness. No notes, network, storage or auto-copy. Clear on edits, stale reads and exit. Compare both directions with pinned R-350 in synthetic DOM on real 666/748/750 and adversarial changed prefix, duplicate keys, order, expiry, run, pin, bounds and race cases. No native or usage claim. Preserve R-227 and holds."
   }
 ]
