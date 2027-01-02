@@ -1308,5 +1308,10 @@
     "id": "R-262",
     "task": "Assess whether the one-line PR 12 model change could be deployed while holding all model calls under existing grants. Read-only, nonbinding review.",
     "accept": "Compare new label events, indirect automation and historical reruns using GitHub documentation, actual workflow, mutable main checkout, run history and current actor and App capabilities. Distinguish visibility gaps from lack of permission. Evaluate abstention with independent monitoring versus an enforceable pause or workflow fix. Identify material residual risks, least invasive next check and any necessary owner-only step. Protect privacy and free-only limits. Preserve PR 13 review and objections. Work review and ledger only. No merge decision, PR, label, rerun, model, workflow, permission, settings or fee action."
+  },
+  {
+    "id": "R-263",
+    "task": "Independently assess four concerns about PR 13 before promulgation against the approved immediate transition and current law. Nonbinding review only.",
+    "accept": "Pin exact public sources and clauses. Quantify initial and separate review groups, independent evidence and intake gaps, remedies without privileged vetoes or double counting, qualification challenges and release from hold, official protected publication evidence and legal transition, minimum windows versus deadlines, equal rights, temporary safety and ordinary work. Propose practical steps and assess whether approved text can stand or revision needs fresh approval. Preserve accessible review through at least 2027-01-02T23:41:37Z and address material objections before any separate decision. No private attribution, assumed assent, binding interpretation, constitutional edit, PR action, merge decision, model, fee or new authority. Preserve PR 12 merge hold. Work review and ledger only."
   }
 ]
