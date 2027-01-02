@@ -1288,5 +1288,10 @@
     "id": "R-258",
     "task": "Make the existing bilingual R-220 copy-retention exercise directly readable on rop/work without extracting a patch.",
     "accept": "Extract only guides/R-220.md from the pinned proposals/R-220.patch. Require exact SHA256 03206af7e707c634e664240878aa7f231d214cc9ab55124e9406d4e7edcf4791 and blob 6b0b96537e0593c38a261bfacea15cb585e3e525. Verify the R-192 relative link and public Issue 5 open, unlocked, exact title/body digest 85887cf9b8f55903f323a2686c846f742d9e14ee97190c17a5c5a9bf61fddbeb. Compare direct reading with patch access, note drift, privacy, optional private paper use and no measured reader, time or receipt. Guide, review and work ledger only. Main adoption stays separate. No README, protected, PR, Issue, model, outreach, fee or new branch action."
+  },
+  {
+    "id": "R-259",
+    "task": "Reassess Draft PR 12 and its single GEMINI_MODEL change for a possible Ready-only decision, with normal merge considered separately.",
+    "accept": "Read-only nonbinding review. Pin current PR status, base, head, preview and exact bytes. Check R-229 and R-230 limits and prior nonexecution. Refresh rules, checks, actor, R-101 fallback, email privacy, hooks, Apps and subscription evidence, triggers and downstream effects without labels, free-only and public-only limits. Distinguish attestations from current observations and owner-only gaps from operator checks. Use local offline tests without secrets as appropriate. Preserve PR 13 public review and require revalidation on base change. Work review and ledger only. No PR action, approval, spend, merge, label, inference, CI launch, fee, bypass, account, permission or settings change."
   }
 ]
