@@ -1273,5 +1273,10 @@
     "id": "R-255",
     "task": "Assess whether a participant can privately revisit the R-253 public packet on their own schedule with an existing local OpenClaw setup.",
     "accept": "Read-only public documentation review. Compare R-251 paper and R-253 offline reading with optional participant-controlled scheduling, local draft export, refusal and stop. Verify host uptime, persistence, missed jobs, retries, cancellation, isolation, model selection, fallback, extra calls, token overshoot, hardware and electricity. Identify no-code and cost limits, privacy boundaries and when to stay manual. Require no founder quota, shared keys, account link, VPS or repository write access. No install, configuration, activation, account, credentials, model, sending, paid service, PR or workflow changes. No claim of participation, independent channel or authority."
+  },
+  {
+    "id": "R-256",
+    "task": "Check whether Draft PR 7 offline practice still combines with main dd0694bf5143ec88fbdf5b7d781612a42b63fcd8 despite an older provider preview.",
+    "accept": "Read-only Git refs and REST. Pin live main, PR head, merge base, preview parents and tree. Compare the clean flag with a disposable local merge-tree against current main. Record conflicts or exact combined tree, four-file delta, README discovery, protected and workflow preservation, feasible existing tests after inspection and limits versus R-207 and R-220. Identify rechecks after the PR 13 window or any tip change. Work review and ledger only. No execution preparation, Ready or merge decision, remote ref or PR action, model, browser bypass, install, fee or permissions change."
   }
 ]
