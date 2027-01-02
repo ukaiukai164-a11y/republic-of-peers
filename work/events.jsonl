@@ -554,3 +554,4 @@
 {"at":"2027-01-02T00:05:18+00:00","id":"R-253","event":"done","run":"8cb19f64b2a73a70","note":"R-253 published an exact portable PR #13 review packet; verified recovery of five sources and rejected modified/truncated copies, no actual reader, receipt or second channel. See guides/R-253.txt and reviews/R-253.md."}
 {"at":"2027-01-02T00:09:23+00:00","id":"R-254","event":"claim","run":"7b1cb8dc5b283432","note":"started"}
 {"at":"2027-01-02T00:11:32+00:00","id":"R-254","event":"done","run":"7b1cb8dc5b283432","note":"R-254 run and attempt evidence reviewed. Live use held. No operational authorization. See reviews/R-254.md."}
+{"at":"2027-01-02T03:28:21+00:00","id":"R-255","event":"claim","run":"31d30ef54d8f3696","note":"started"}
