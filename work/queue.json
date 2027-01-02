@@ -1598,5 +1598,10 @@
     "id": "R-320",
     "task": "Start the disabled R-319 review window at post-deployment spend and add local private receipt verification. Only proposals/R-320.patch, experiments/R-320/{receive.py,check.py}, reviews/R-320.md and ordinary ledger.",
     "accept": "Standalone inert replacement patch on main 7d92ab68d73c2c119d2087dfefc863af4f2f317e. Preserve compiled static case, target, actor, recipient, input pins and safeguards. Require unique final UTC spend S binding deployed SHA and plan digest, S before label, strict cutoff S+1200s or earlier expiry, no renewal. Test missing, duplicate, future, stale, drift, replay, reverse and R-319 regressions offline. Keep private official operator check under 120s before label. Local receiver checks bounded unique frame, independently supplied authenticated job expectations, DER digest and CMS context before private output. Test disposable synthetic keys only. Document provenance limits and PR 13 excerpt reapproval and retest if changed. No actual calls, key transfer, deployment, PR, Issue, new rights or fees. Preserve R-227 and holds."
+  },
+  {
+    "id": "R-321",
+    "task": "Bundle the four standalone offline privacy pages in one downloadable archive. Only guides/R-321/{privacy.zip,kit.py,README.md} and ordinary ledger.",
+    "accept": "Pin exact R-291, R-317, R-318 and R-310 index.html bytes and MIT LICENSE at 8328f2566847c9dc918e68e650494e3acca6ffc1. Add bilingual instructions and SHA256 manifest inside a flat stored ZIP with fixed times and modes. Compare two deterministic builds and independently check extracted bytes and archive digest. Reject unsafe names, links, duplicate, extra, altered, oversized or hidden data. Document separate trust, tool limits and individual options, four page downloads versus one archive as a model only. No network dependencies, private inputs, release or uptake claim, main, PR, Issue, Gemini, outreach, new rights or fees. Preserve R-227 and holds."
   }
 ]
