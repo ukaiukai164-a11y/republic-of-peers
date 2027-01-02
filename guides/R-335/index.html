@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公開前の確認 · Draft review</title>
+<style>
+body{margin:auto;padding:4vw;max-width:980px;background:#f3f6f5;color:#173038;font:16px/1.6 system-ui}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+label,pre,output{display:block;padding:16px;background:white;border-radius:10px}
+textarea,input{display:block;width:100%;box-sizing:border-box;margin:10px 0;font:inherit}
+button{font:inherit;background:#095854;color:white;border:0;border-radius:8px;padding:10px 16px;margin:12px 4px 12px 0}
+button:disabled{opacity:.5}pre{white-space:pre-wrap;overflow-wrap:anywhere}pre:empty,output:empty{display:none}
+#minus{border-left:5px solid #b43128}#plus{border-left:5px solid #15795b}
+output{white-space:pre-line}input[type=checkbox]{display:inline;width:auto}label{margin-bottom:8px}
+</style>
+<h1>公開前の確認 · Draft review</h1>
+<p>貼り付けまたは UTF-8 ファイルを選択。各 64 KiB、比較時は各 500 行まで。<br>
+Paste or select a UTF-8 file per draft. Work offline on a private screen. Inputs and file names are visible.</p>
+<label>修正後 / Revised · 必須 Required
+<textarea id="b" rows="6" autocomplete="off" spellcheck="false"></textarea>
+<input type="file" id="bf" aria-label="Revised file"></label>
+<main>
+<section><label><input id="useTerms" type="checkbox"> 指定語句 / Check terms</label>
+<label>1 行 1 語句 / 1–12 lines, 128 bytes each
+<textarea id="terms" rows="5" autocomplete="off" spellcheck="false" disabled></textarea></label></section>
+<section><label><input id="useDiff" type="checkbox"> 編集前と比較 / Compare original</label>
+<label>編集前 / Original
+<textarea id="a" rows="4" autocomplete="off" spellcheck="false" disabled></textarea>
+<input type="file" id="af" aria-label="Original file" disabled></label></section>
+</main>
+<p>検索は修正後のみ。0件でも安全性や同意は保証されません。<br>
+Searches cover the revised draft only. Zero hits cannot prove privacy or permission. Clear cannot erase device traces.</p>
+<button id="compare">確認 / Scan</button><button id="clear">消去 / Clear</button>
+<output id="counts" aria-live="polite"></output>
+<p>注意：変更行には削除済みの秘密も表示されます。<br>Preview can expose removed secrets. Close the tab after clearing.</p>
+<button id="show" disabled>変更行を表示 / Reveal changes</button>
+<button id="hide">隠す / Hide</button>
+<pre id="minus"></pre><pre id="plus"></pre>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+let epoch=0, result=null
+function hide(){ $('minus').textContent=$('plus').textContent='' }
+function reset(){
+  epoch++
+  hide()
+  result=null
+  $('counts').textContent=''
+  $('show').disabled=true
+}
+function options(){
+  reset()
+  $('a').disabled=$('af').disabled=!$('useDiff').checked
+  $('terms').disabled=!$('useTerms').checked
+}
+for(const id of ['useDiff','useTerms']) $(id).onchange=$(id).oninput=options
+$('terms').oninput=reset
+function clearAll(){
+  for(const id of ['a','b','af','bf','terms']) $(id).value=''
+  $('useTerms').checked=$('useDiff').checked=false
+  options()
+}
+for(const id of ['a','b']){
+  const box=$(id), file=$(id+'f')
+  box.oninput=()=>{reset(); file.value=''}
+  file.oninput=file.onchange=()=>{reset(); box.value=''}
+}
+function requireOK(ok){ if(!ok) throw Error() }
+async function read(id){
+  const files=$(id+'f').files
+  let text=$(id).value
+  requireOK(files.length<=1)
+  if(files.length){
+    const f=files[0]
+    requireOK(Number.isSafeInteger(f.size)&&f.size>=0&&f.size<=65536)
+    const buf=await f.arrayBuffer()
+    requireOK(buf instanceof ArrayBuffer&&buf.byteLength===f.size)
+    text=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(buf)
+  }else requireOK(text.length>0)
+  requireOK(text.length<=65536&&!/[\0\uD800-\uDFFF]/u.test(text)&&new TextEncoder().encode(text).length<=65536)
+  return text
+}
+function lines(text){
+  text=text.replace(/\r\n/g,'\n')
+  requireOK(!text.includes('\r'))
+  const rows=text.match(/[^\n]*\n|[^\n]+$/g)||[]
+  requireOK(rows.length<=500)
+  return rows
+}
+function diff(a,b){
+  const n=a.length,m=b.length, table=Array.from({length:n+1},()=>new Uint16Array(m+1))
+  for(let i=n-1;i>=0;i--) for(let j=m-1;j>=0;j--)
+    table[i][j]=a[i]===b[j]?1+table[i+1][j+1]:Math.max(table[i+1][j],table[i][j+1])
+  let i=0,j=0
+  const minus=[],plus=[]
+  function mark(sign,k,row){return sign+(k+1)+(row.endsWith('\n')?' LF  ':' EOF  ')+row.replace(/\n$/,'')}
+  while(i<n||j<m){
+    if(i<n&&j<m&&a[i]===b[j]){i++;j++}
+    else if(j===m||(i<n&&table[i+1][j]>=table[i][j+1])){minus.push(mark('-',i,a[i]));i++}
+    else{plus.push(mark('+',j,b[j]));j++}
+  }
+  return {minus,plus,same:table[0][0]}
+}
+const rules=[
+ ['メール形式 / Email',/[a-z0-9._%+-]{1,64}@[a-z0-9.-]{1,253}\.[a-z]{2,63}\b/gi],
+ ['URL利用者情報 / URL userinfo',/https?:\/\/[^\s/?#@]{1,512}@[^\s/?#@]/gi],
+ ['秘密鍵ヘッダー / Key header',/-----BEGIN (?:(?:RSA|EC|DSA|OPENSSH|ENCRYPTED) )?PRIVATE KEY-----/g],
+ ['認証の目印 / Credential marker',/\b(?:(?:api[_-]?key|access_token|password)[ \t]*[:=]|bearer[ \t]+\S|ghp_|github_pat_)/gi]
+]
+function check(ok){if(!ok)throw Error()}
+function valid(s,max){
+  check(s.length<=max && s.trim().length && !/[\0\uD800-\uDFFF]/u.test(s))
+  check(new TextEncoder().encode(s).length<=max)
+}
+function count(text,term){
+  let hits=0, start=0
+  while(start<text.length){
+    const i=text.indexOf(term,start)
+    if(i<0)break
+    hits++
+    start=i+1
+  }
+  return hits
+}
+$('compare').onclick=async()=>{
+  reset()
+  const token=epoch, compare=$('useDiff').checked
+  try{
+    let list=[]
+    if($('useTerms').checked){
+      const raw=$('terms').value
+      check(raw.length<=1547 && !/[\r\u0085\u2028\u2029]/u.test(raw))
+      list=raw.split('\n')
+      check(list.length<=12)
+      for(const t of list) valid(t,128)
+    }
+    const [text,old]=await Promise.all([read('b'),compare?read('a'):null])
+    if(token!==epoch)return
+    valid(text,65536)
+    const report=rules.map(([label,re])=>label+'  '+(text.match(re)||[]).length)
+    list.forEach((t,i)=>report.push('語句 Term '+(i+1)+' → '+count(text,t)))
+    if(compare){
+      result=diff(lines(old),lines(text))
+      report.push('削除 Removed '+result.minus.length+' · 追加 Added '+result.plus.length+' · 同一 Unchanged '+result.same)
+      $('show').disabled=!result.minus.length&&!result.plus.length
+    }
+    $('counts').textContent=report.join('\n')
+  }catch{
+    if(token===epoch){reset();$('counts').textContent='確認不可 / Check inputs, encoding and limits.'}
+  }
+}
+$('show').onclick=()=>{
+  if(result) for(const id of ['minus','plus']) $(id).textContent=result[id].join('\n')
+}
+$('hide').onclick=hide
+$('clear').onclick=window.onpagehide=window.onpageshow=clearAll
+</script></html>
