@@ -1733,5 +1733,10 @@
     "id": "R-347",
     "task": "Read the historical Issue 5 packet and optionally save one fictional public-intended draft without cross-page transcription. Only guides/R-347/{index.html,check.cjs,README.md} plus ordinary ledger.",
     "accept": "Standalone bilingual HTML. Preserve R322 exact packet and public prompt, paper, decline and clear-on-view-switch. Never include drafts in prompt. One blank draft input, no default type, explicit plaintext opt-in, exact bounded R325 canonical bytes for all four types, separate digest and manual save only. Refuse incompatible text without silent edits. Invalidate stale results and revoke URLs on edits, switch, clear and exit. Test synthetic old path vs new page and transfer counts, literal hostile input, limits, races and actual R325 import with trusted pin. No network, model, storage, auto-copy, auto-download, real data, submission, authority, withdrawal effect, native use or uptake claims. Verify current terms separately. Preserve originals, R-227 and holds. No main, PR, Issue, Gemini, outreach, fees, settings or rights changes."
+  },
+  {
+    "id": "R-348",
+    "task": "Put the pinned R-347 no-code page first for participation in guides/README.md and bundle the existing historical Issue 5 offline transfer and verification tools in guides/R-348/{participant.zip,build.py,README.md}.",
+    "accept": "Preserve old links and originals. Flat bounded reproducible ZIP with exact R-347/325/337/338 HTML, optional R-341 CLI, R-307 paper, MIT, SHA256 manifest and bilingual first steps. Verify two builds, unpacked pins, malformed refusals and catalogue targets. Model four browser tools to one download plus extraction, reading alone stays one. Read or decline, optional explicit plaintext save, separate trusted pins and external signing only, current terms and consent checked independently. No real inputs, keys, sending, network, authority, native use or adoption claim. Preserve R-227 and all holds."
   }
 ]
