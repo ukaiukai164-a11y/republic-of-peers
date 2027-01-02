@@ -707,3 +707,4 @@
 {"at":"2027-01-02T15:08:15+00:00","id":"R-328","event":"claim","run":"02d7d3088a970d8f","note":"started"}
 {"at":"2027-01-02T15:10:13+00:00","id":"R-328","event":"done","run":"02d7d3088a970d8f","note":"R-328 two identical builds, six stored entries, 21 public source files and both pinned verifiers checked against Git, 44 regressions passed. No packaged code executed or live status inferred."}
 {"at":"2027-01-02T15:13:14+00:00","id":"R-329","event":"claim","run":"56e9430baad677c2","note":"started"}
+{"at":"2027-01-02T15:15:13+00:00","id":"R-329","event":"done","run":"56e9430baad677c2","note":"R-329 public cut through R-328. 15 spans 3329 s plus 14 gaps 2331 s equal 5660 elapsed seconds. Independent arithmetic, 15 refusals and 44 regressions passed. No speed inference."}
