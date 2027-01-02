@@ -711,3 +711,4 @@
 {"at":"2027-01-02T15:18:20+00:00","id":"R-330","event":"claim","run":"15e7fb39193ccf03","note":"started"}
 {"at":"2027-01-02T15:21:23+00:00","id":"R-330","event":"done","run":"15e7fb39193ccf03","note":"R-330 exact 1732-byte historical prompt. Synthetic tests passed 16 input refusals, one concurrent output, failed write spent, replay and terminal stops plus 44 regressions. No model, send or receipt."}
 {"at":"2027-01-02T15:23:55+00:00","id":"R-331","event":"claim","run":"cd335e5259beb290","note":"started"}
+{"at":"2027-01-02T15:29:45+00:00","id":"R-331","event":"done","run":"cd335e5259beb290","note":"R-331 headless controller with pinned R-330 subprocess passed exact output, seven input holds, stops, replay, unknown, readback and drift tests plus 44 regressions. No native GUI test, AI call or send."}
