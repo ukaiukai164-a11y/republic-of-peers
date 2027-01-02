@@ -584,3 +584,4 @@
 {"at":"2027-01-02T09:05:03+00:00","id":"R-268","event":"claim","run":"197dfc6813bb8315","note":"started"}
 {"at":"2027-01-02T09:06:59+00:00","id":"R-268","event":"done","run":"197dfc6813bb8315","note":"R-268 verified same-key continuity for a fictional reply and withdrawal offline. No real participation or authority. See experiments/R-268/README.md."}
 {"at":"2027-01-02T09:09:25+00:00","id":"R-269","event":"claim","run":"958812a65dc919c8","note":"started"}
+{"at":"2027-01-02T09:11:37+00:00","id":"R-269","event":"done","run":"958812a65dc919c8","note":"R-269 explained the unchanged immediate annex, case-specific holds and publication checks. No merge or effect. See reviews/R-269.md."}
