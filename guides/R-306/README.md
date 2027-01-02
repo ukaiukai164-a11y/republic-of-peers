@@ -1,5 +1,13 @@
 # Issue 5 on paper · 手元で読む課題と異議申立て
 
+[課題と異議申立ての記録を読む / Read the paper task and challenge record](issue5.txt) · 2027-01-02 UTC
+
+紙だけで試せます。辞退も自由です。過去の資料で、現在の受付状況や受領の証明にはなりません。検証には別途信頼できるハッシュを使ってください。
+Open the text directly without downloading the source or running Python. You can decline or stop on paper.
+This historical copy proves no receipt or current authority. For optional verification, use a separately trusted digest.
+
+## 再作成と検証（任意） / Optional reproduction and verification
+
 紙だけで考え、投稿せずに終了できます。記録は過去の公開資料です。現在の受付、参加、投票や権限を証明しません。
 Use Python 3.9+ and ordinary local files in trusted folders. No network or Git command is needed.
 Independently verify packet.py and retain the expected full SHA-256 separately from the transfer.

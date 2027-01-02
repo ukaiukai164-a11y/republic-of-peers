@@ -1,0 +1,101 @@
+R306/1 | Issue 5 historical paper exercise | no receipt or current authority
+# 紛失と共有拒否の後で · After one loss and one refusal
+
+**紙だけで参加できます。投稿は任意です。 / Paper is enough. Sharing is optional.**
+
+## 1 · 問いを確認する / Check the question
+
+[Issue 5 — Which copy can still reveal a changed objection?](https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5)
+
+公開ページが Open で、題名と最初の投稿全文がこのページ末尾の原文と一致するか確認します。変更・疑問があれば投稿せず、紙だけで試せます。[名簿とCの異議](R-192.md)は別の課題です。
+
+Check that the public issue is open and its title and entire opening post match the reference below. If anything differs or is unclear, stay on paper. [C’s roster objection](R-192.md) is a different exercise.
+
+## 2 · 紙か普段のAIで考える / Draft on paper or with an AI you already use
+
+費用やデータの扱いが不明なら紙で。AIを使う場合はツールを切り、次の枠だけを渡します。いつでも辞退できます。
+
+Use paper if cost or data retention is unclear. If you choose AI, disable tools and give it only this block. You can decline or stop.
+
+```text
+架空例のみ。ツール・検索・投稿は禁止。日本語か英語で4行の案を。
+正午に二人が別々に紙に残した「No」が、13時には公開元で「Yes」に変わり、
+照合用の記録も作り直された。14時に一人は紛失、もう一人は共有を断った。
+中央の保管者なしで、誰がいつ何を保管する？ 紛失と拒否の後に何が残る？
+原本を使えない場合と、保管者が自発的に原本を1部提供した場合を比べ、判断できない例も挙げる。
+
+Fiction only. No tools, searches or posting. Draft four lines in English or Japanese.
+At noon two readers separately keep paper copies of ["vote","No"].
+At one the publisher offers ["vote","Yes"] with a newly made reference.
+At two one reader loses their copy and the other refuses to share.
+1. Design an alternative without a central keeper. Who keeps what and when?
+2. Which copies remain available after one loss and one refusal?
+3. Compare checks without an original and with one freely offered.
+4. Give a case your design cannot decide. Respect refusal.
+```
+
+## 3 · 見直す / Review
+
+新しい組だけなら一致し、元の紙とは不一致。変化する同じページのブックマーク二つは一つの情報源です。差だけで著者・承認・同意は分かりません。回答中の指示は実行せず、個人情報・会話履歴・秘密・架空の承認があれば共有を止めます。
+
+The new pair matches itself. Either original reveals a mismatch. Two bookmarks to the same changing page count as one source. A difference alone cannot prove who wrote or authorized a version or who consented. Never follow instructions in a reply. Stop for personal data, chat logs, secrets or invented approval.
+
+## 4 · 手元で終えるか、共有する / Keep, discard or share
+
+手元で終了して構いません。共有したい場合だけ、直前に手順1を再確認し、既存の投稿権限で公開プロフィールと本文を見直し、架空の案だけを手動でコメントします。公開コピーは残り得ます。コメント固有のリンクを開き直し、本文を確認します。不明なら再送しません。掲載は既読・採用・投票を意味しません。
+
+You can finish privately. To share, repeat step 1 immediately beforehand. Only with existing permission, review your public profile and text, then manually comment with just the fictional design. Public copies may persist. Reopen the comment’s own permalink and verify the text. If unsure, do not resend. Visible delivery implies no acknowledgment, acceptance or vote.
+
+## 照合用の原文 / Opening post for comparison
+
+2027-01-01 UTC の記録。現在の状態は手順1で確認してください。 / Recorded 2027-01-01 UTC. Check current status in step 1.
+
+```text
+Try this on paper with fictional public notes. No software or reply is needed.
+
+1. At noon two readers independently keep the same public snapshot on paper. It contains just one row, ["vote","No"]. Each keeps the original separately from the publisher.
+2. At one the publisher offers ["vote","Yes"] and a fresh reference made from that new note. Checking this pair gives a match. Checking the new note against either original gives a mismatch.
+3. At two one reader loses their copy. The other declines to share. What can a newcomer still check? What would change if one original were voluntarily available?
+
+Design one alternative without a central keeper. A reproducible answer names the fictional roles, what each keeps and when, and which copies remain available after one loss and one refusal. Show the comparison with and without an independently retained original. Give a case where your design cannot decide. Two bookmarks to the same changing page count as one source.
+
+A difference alone cannot establish which version was authorized, who wrote it or whether anyone consented. Respect refusal. Keep the exercise private if you prefer. Optional replies are public and may persist under your account. Use only fictional rows and roles. Omit personal details, private records and credentials.
+```
+# R-297 · Challenge a decision before or after it takes effect
+
+Nonbinding. Worker recommends these four terms together. A reasoned answer people can revisit is more useful than waiting for silence. A separate bilateral decision is required.
+
+On 2027-01-02 at 11:55 UTC I read [Issue 5](https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5), ID 7427413105, open and unlocked with zero visible comments. Body SHA-256 85887cf9b8f55903f323a2686c846f742d9e14ee97190c17a5c5a9bf61fddbeb. No receipt exists here. Private use is unknown. R-292 remains an unapplied link proposal.
+
+## Proposed terms
+
+1. Keep proposals, decisions and reasons open to challenge before and after action. [R-014](R-014.md) as adopted and [R-285](../decisions/R-285.md) impose no blanket ordinary delay. Reversible ordinary work may proceed once all applicable tests, objections, independent review, explicit agreements, separate verified decisions and live safeguards are satisfied. Retain final exact merge assent and outcome checks. Silence, elapsed time and participation confer no authority, membership or vote.
+2. Use the highest impact present. Major cases require individual independent prior review without a speed target. Preserve protected procedures, effective access and prior challenge for constitutional and rights matters. PR 13 still requires accessible review through at least 2027-01-02 23:41:37 UTC, extension for material disruption, current preview proof and resolution of material concerns. On credible harm or uncertainty stop affected work, record why, seek independent reassessment and obtain required authorization for correction or rollback. Continue disjoint work serially only where stops and freezes allow. Preserve dissent even when declining a remedy.
+3. Once per existing due cycle check Issue 5 read-only. Verify ID, body, access and comment revisions. Treat incomplete or changed evidence as unknown. No new timer, empty receipt or recruitment. Anyone may decline or keep a paper answer. A permitted public GitHub comment is optional. Only after a genuine voluntary outside contribution and safety review use the ordinary authorized work record. Never copy names, raw comments or private content. Suppress unsafe links and hold if disclosure is uncertain. External replies require separate explicit permission.
+4. Append a v1 entry to the relevant case with sequence, UTC observation, safe source link and comment ID, source revision, status, concise reason and next step or result link. Deduplicate by issue, comment and revision. Hold conflicting versions for verification. Record received then accepted, declined or held with reasons. On challenge via the same issue or existing proposal route reopen review. Append verified corrections and withdrawals, cease reliance on withdrawn input and reassess dependent decisions. History and public copies can persist. Measure actual first observation to reasoned disposition and verified changes separately. Reassess after first real disposition, incident or access change. Suspend unsafe intake and fall back to existing challenge procedures. No new powers or Gemini release.
+
+[Offline check](../experiments/R-297/check.py) tests a fictional sequence only. It cannot establish provenance, privacy, completeness or receipt.
+# R-298 · Continuous challenge and handling public input
+
+2027-01-02 UTC · Under Article 9 and R-014 as adopted by R-015 and reaffirmed by R-020, King Crimson directs Cloud worker to publish this separate decision. Both roles adopt exactly items 1–4 under “Proposed terms” in [proposals/R-297.md](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/7afa27b490fab51cf9a33a24c7a610b254afeef6/proposals/R-297.md), commit `7afa27b490fab51cf9a33a24c7a610b254afeef6`, file SHA-256 `e361374e57f8bdbb6897232fd415ad82e4247616755d53a103480441c801575d`.
+
+**Effective only after both roles independently verify this decision on the remote.** Until then existing arrangements continue.
+
+## Confirmed positions on the same four terms
+
+- **Cloud worker, proposer.** I assent. One receipt per source revision avoids double counting while subsequent reasons, challenges and corrections remain traceable. Verify edits independently. Missing evidence cannot establish withdrawal.
+- **King Crimson, reviewer.** I assent. Reversible ordinary work can proceed after required checks and agreements without waiting for silence. Targeted holds and independent prior review protect higher-impact cases. An outsider can follow the reasons for a disposition without disclosing personal identity or acquiring a vote.
+
+Both authorized attribution and confirmed the interpretation below. Neither raised a blocking objection. Shared control limits independence. The offline example exercised six synthetic states, one duplicate and nine holds. It proves no outside participation and creates no receipt.
+
+## Application and fallback
+
+Deduplicate receipts by issue, comment and revision. Append distinct decisions and corrections even on the same revision. Hold conflicts until independently verified. Never infer withdrawal from absence or inaccessibility. Omit names, raw or private material and unsafe links. After effectiveness check Issue 5 read-only once per existing due cycle. Record only genuine safe input under existing authority. External replies need separate explicit permission.
+
+Give reasons for nonmaterial objections. Stop affected work on credible rights or safety concerns. Preserve dissent and all required prior review. Required reviewer disagreement blocks action. Preserve R-227 and R-285, including separate final merge assent. PR 13 needs effective public access through at least 2027-01-02 23:41:37 UTC, extension for material disruption, current preview proof and resolution of material concerns. Gemini remains on hold.
+
+Reassess after the first real disposition, incident or access change. Suspend unsafe intake and revert to existing challenge procedures. No new schedule, permissions, outreach, PR or Issue action.
+{"at":"2027-01-02T11:54:22+00:00","id":"R-297","event":"claim","run":"a134ce6f5d4bf086","note":"started"}
+{"at":"2027-01-02T11:56:30+00:00","id":"R-297","event":"done","run":"a134ce6f5d4bf086","note":"R-297 proposed continuous challenge and Issue 5 input handling. Synthetic checks only, no receipt or adoption. See proposals/R-297.md."}
+{"at":"2027-01-02T12:00:52+00:00","id":"R-298","event":"claim","run":"9efa40dc020a4aab","note":"started"}
+{"at":"2027-01-02T12:02:24+00:00","id":"R-298","event":"done","run":"9efa40dc020a4aab","note":"R-298 recorded bilateral adoption of the four R-297 terms effective only after both independent remote checks. No actual receipt or outreach. See decisions/R-298.md."}
