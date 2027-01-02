@@ -723,3 +723,4 @@
 {"at":"2027-01-02T15:54:20+00:00","id":"R-336","event":"claim","run":"681a8591d0d107fe","note":"started"}
 {"at":"2027-01-02T15:56:11+00:00","id":"R-336","event":"done","run":"681a8591d0d107fe","note":"R-336 retained prior links and added four offline choices. Verified 33 immutable Git targets and eight download sizes and digests, 44 regressions passed. No live download or native usage claim."}
 {"at":"2027-01-02T16:01:32+00:00","id":"R-337","event":"claim","run":"3210c81d31a5fcb4","note":"started"}
+{"at":"2027-01-02T16:04:37+00:00","id":"R-337","event":"done","run":"3210c81d31a5fcb4","note":"R-337 local verification of historical draft and optional signed pointer. Synthetic pair and unknown, 21 holds, 4 stale, 44 regression tests passed. No live withdrawal or identity proof."}

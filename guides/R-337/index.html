@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Issue 5 · Signed draft</title>
+<style>
+body{max-width:42rem;margin:auto;padding:2rem 5%;font:1rem/1.6 system-ui;color:#153740;background:#f3f7f6;overflow-wrap:anywhere}
+section{background:white;padding:1rem;margin:1rem 0;border-radius:1rem}h2{margin-top:0;font-size:1.2rem}
+input,textarea,select,button,a{display:block;width:100%;box-sizing:border-box;font:inherit;padding:.6rem;margin:.5rem 0;border:1px solid #668888;border-radius:.4rem}
+button,a{color:white;background:#125855;text-align:center;cursor:pointer}a[hidden]{display:none}pre{white-space:pre-wrap}
+</style>
+<strong>ISSUE 5 · 2027-01-02 UTC · OFFLINE</strong>
+<h1>署名を照合 / Check signatures</h1>
+過去の下書き専用。秘密鍵や個人情報を入力しないでください。<br>
+Historical public drafts only. Never enter a private key. Obtain the public key and draft hash independently.
+<section><h2>下書き / R-325 draft</h2>
+<label>公開鍵 / Raw Ed25519 public key · 64 hex<input id="key" autocomplete="off" spellcheck="false"></label>
+<label>下書き / Draft SHA-256 · 64 lowercase hex<input id="pin" autocomplete="off" spellcheck="false"></label>
+<label>下書き / Draft file<input id="file" type="file"></label>
+<label>署名 / Draft signature · 128 hex<input id="sig" autocomplete="off" spellcheck="false"></label></section>
+<section><h2>撤回記録 / Optional revocation</h2>
+両方または空欄 / Provide both or leave both empty.
+<label>記録 / Pointer file<input id="ptr" type="file"></label>
+<label>別署名 / Pointer signature · 128 hex<input id="second" autocomplete="off" spellcheck="false"></label></section>
+<button id="verify">照合 / Verify</button>
+<p role="status" id="status"></p>
+<button id="clear">消去 / Clear</button>
+本人確認・同意・実際の撤回の証明にはなりません。端末に履歴が残る場合があります。<br>
+No proof of identity, consent, vote, receipt or live withdrawal. Device traces may remain.
+<script>
+'use strict'
+const el=id=>document.getElementById(id)
+const enc=new TextEncoder()
+const snapshot={"target":"https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5","id":7427413105,"observed_utc":"2027-01-02T08:56:34Z","title_sha256":"c44292c405ddb6a2542f18cb469ec11b19313e49e88a4563fd5834e0be763c6c","body_sha256":"85887cf9b8f55903f323a2686c846f742d9e14ee97190c17a5c5a9bf61fddbeb"}
+function draft(type,text){
+ if(!['proposal','challenge','correction','withdrawal'].includes(type)||
+    typeof text!=='string'||!text.trim()||enc.encode(text).length>800||
+    /\p{C}/u.test(text.replaceAll('\n','')))throw Error()
+ const bytes=enc.encode(JSON.stringify({version:1,snapshot,type,text})+'\n')
+ if(bytes.length>2048)throw Error()
+ return bytes
+}
+async function hash(bytes){
+ return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('')
+}
+let epoch=0
+const ids=['file','key','pin','sig','ptr','second']
+function invalidate(){epoch++;el('status').textContent=''}
+for(const id of ids)el(id).oninput=el(id).onchange=invalidate
+el('clear').onclick=window.onpagehide=window.onpageshow=()=>{
+ invalidate()
+ for(const id of ids)el(id).value=''
+}
+function hex(s,n){
+ if(s.length!==2*n||/[^a-fA-F0-9]/.test(s))throw Error()
+ return Uint8Array.from(s.match(/../g),v=>parseInt(v,16))
+}
+async function read(f,max){
+ if(!Number.isInteger(f.size)||f.size<1||f.size>max)throw Error()
+ const b=new Uint8Array(await f.arrayBuffer())
+ if(b.length!==f.size)throw Error()
+ return b
+}
+function same(a,b){
+ if(a.length!==b.length||a.some((x,i)=>x!==b[i]))throw Error()
+}
+el('verify').onclick=async()=>{
+ invalidate()
+ const t=epoch
+ let result='保留 / HOLD'
+ try{
+  const [f,k,pin,s,r,q]=ids.map(id=>['file','ptr'].includes(id)?Array.from(el(id).files):el(id).value)
+  if(f.length!==1||r.length>1||Boolean(r.length)!==Boolean(q)||!/^[a-f0-9]{64}$/.test(pin))throw Error()
+  const bytes=await read(f[0],2048)
+  if(await hash(bytes)!==pin)throw Error()
+  const {type,text}=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes))
+  same(bytes,draft(type,text))
+  const key=await crypto.subtle.importKey('raw',hex(k,32),'Ed25519',false,['verify'])
+  if(!await crypto.subtle.verify('Ed25519',key,hex(s,64),bytes))throw Error()
+  if(r.length){
+   const pointer=await read(r[0],256)
+   same(pointer,enc.encode(JSON.stringify({version:1,target:snapshot.target,revoke_sha256:pin})+'\n'))
+   if(!await crypto.subtle.verify('Ed25519',key,hex(q,64),pointer))throw Error()
+   result='両署名一致 / Draft and linked revocation signatures match'
+  }else result='下書き署名一致・撤回不明 / Draft signature matches · revocation UNKNOWN'
+ }catch{}
+ if(t===epoch)el('status').textContent=result
+}
+</script></html>
