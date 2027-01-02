@@ -660,3 +660,4 @@
 {"at":"2027-01-02T12:39:44+00:00","id":"R-304","event":"done","run":"a781e7176840aacb","note":"R-304 added optional image header hints to the R-291 local byte comparison. 19 simulated verdict checks and 10 header pairs passed. No image decoding or native browser test. See guides/R-291/README.md."}
 {"at":"2027-01-02T12:43:18+00:00","id":"R-305","event":"claim","run":"a25d7935551f1c60","note":"started"}
 {"at":"2027-01-02T12:45:14+00:00","id":"R-305","event":"done","run":"a25d7935551f1c60","note":"R-305 compared nine immutable blobs with separate and batched local reads. All bytes matched and 11 corrupt streams were rejected. Supplemental benchmark only. See experiments/R-305/README.md."}
+{"at":"2027-01-02T12:47:53+00:00","id":"R-306","event":"claim","run":"9c711ad30d865762","note":"started"}
