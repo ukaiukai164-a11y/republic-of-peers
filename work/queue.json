@@ -1723,5 +1723,10 @@
     "id": "R-345",
     "task": "Independently decode actual R343 and R344 prepared copies offline with existing Pillow. Only experiments/R-345/{check.py,README.md} plus ordinary ledger.",
     "accept": "Pin both unchanged HTML files before running their real inline scripts in a Node simulated DOM. Generate bounded synthetic valid PNG with transparency and all three text types and asymmetric baseline JPEG with Exif orientation 6 and COM. Capture actual Blob outputs for all seven PNG and three JPEG choices. Independently compare decoded dimensions, mode and raw pixels against each encoded input, verify selected metadata changes and demonstrate orientation-aware display difference versus COM-only. Include negative controls for pixel drift and wrong pin. State versions, counts and limits. No installs, network, real images, native download, universal pixel, validity or privacy claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees, settings or rights changes."
+  },
+  {
+    "id": "R-346",
+    "task": "Consolidate seven offline privacy pages in one reproducible work-branch candidate. Only guides/R-346/{privacy-v3.zip,kit.py}, guides/README.md and ordinary ledger.",
+    "accept": "Preserve older editions and links. Bundle exact pinned R340 four pages plus R342 URL, R343 PNG and R344 JPEG, MIT LICENSE, bilingual README.txt and SHA256SUMS. Fixed flat bounded stored ZIP, no extra metadata. Verify two identical builds, independent entry bytes against tested sources, manifest and malformed archive refusals. Add catalogue download path, bytes, SHA256, source and pinned R345 evidence link. Explain manual separate saves, Exif orientation and residual data, synthetic decoder limits, no privacy, native use, adoption or release guarantee. No network or new dependencies for kit. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees, settings or rights changes."
   }
 ]
