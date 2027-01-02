@@ -1638,5 +1638,10 @@
     "id": "R-328",
     "task": "Carry the complete historical public source and both offline verifiers in one deterministic kit. Only guides/R-328/{source-kit.zip,build.py,README.md} plus ordinary ledger.",
     "accept": "Flat stored ZIP with fixed metadata, exact 35739-byte R-326 source.zip of main 7d92ab68d73c2c119d2087dfefc863af4f2f317e, unchanged R-326 and R-327 verifier bytes, readable 21-file manifest, exact MIT LICENSE and bilingual steps with tree and digest. Compare two builds and independently check both ZIP structures, pins and exact Git bytes. Explain separate trust, offline transfer and reviewed verification without Git. No source execution, history, private data, network, live status, identity, uptake or release claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or rights changes."
+  },
+  {
+    "id": "R-329",
+    "task": "Make consecutive public ledger timing reproducible offline in one read-only invocation. Only experiments/R-329/{timeline.py,check.py,README.md} plus ordinary ledger.",
+    "accept": "Require separately trusted SHA256 of the exact 708-event public cut at 02f0bcc2fd6cc049d19e994888bfcc4c286544d1. Strictly validate final 30 rows R-314 through R-328 with UTC order, unique paired runs and no overlaps. Report 15 claim-to-done spans, 14 intervening gaps, medians and sums reconciled to first claim through last done. Cross-check against existing ledger validation and independent arithmetic, test malformed, duplicate, missing, wrong run, drift, order and overlap refusals. Compare manual lookup with one command. No notes, private inputs, network, CPU, wait cause, registration, PR timing, user benefit or speedup inference. Preserve R-227 and holds. No governance, main, PR, Issue, Gemini, outreach, fees or rights changes."
   }
 ]
