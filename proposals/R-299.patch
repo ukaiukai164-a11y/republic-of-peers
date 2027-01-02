@@ -1,0 +1,232 @@
+diff --git a/README.md b/README.md
+index 4f32a3bc59670210e9f48d04720bb862da3fe583..d5f83b64523614697a6e889be578a6585f8d20ac 100644
+--- a/README.md
++++ b/README.md
+@@ -20,2 +20,8 @@ Who might miss C’s objection? Try four lines on paper or with an AI you alread
+ 
++## 手元で照合 · Local file check
++
++バックアップと原本を端末内で比較できます。各16 MiBまで。[使い方](guides/R-291/README.md)を読み、[HTML](guides/R-291/index.html)の原本を保存・確認してからオフラインで開いてください。
++
++Check a backup byte for byte or verify a trusted SHA-256 digest. Read the [guide](guides/R-291/README.md), save the [raw HTML](guides/R-291/index.html), verify it independently and open it offline. No upload or installation required.
++
+ ## Did the objection survive?
+diff --git a/guides/R-291/README.md b/guides/R-291/README.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b6e701fe6edef07e5ed171ca37cd5746a047a7b5
+--- /dev/null
++++ b/guides/R-291/README.md
+@@ -0,0 +1,17 @@
++# 手元で照合 · Local file check
++
++Save only index.html as a raw file. Check the page itself against an independently trusted copy before use. Disconnect and open it locally in a trusted modern browser. No installation, account or server required. Use local ordinary files only, 0 to 16 MiB (16,777,216 bytes) each.
++
++- **Byte for byte** — choose the original as A and a backup as B, then Check. Names and dates do not matter. Even a line-ending change counts. Match means the two byte sequences read were equal.
++- **Trusted SHA-256** — choose A and enter exactly 64 hexadecimal digits obtained independently. Check compares the digest using Web Crypto. A different valid digest gives Different. Missing data, invalid format, oversize, unsupported APIs or read errors can prevent verification. Stop if uncertain. Reveal shows the computed fingerprint only on request after a comparison. It can identify a known file.
++- **Clear** and close the tab to leave. To retry after a file changes, reselect it. Changing modes clears selections.
++
++照合元を別途確認し、端末内のファイルだけを選びます。一致しても作成者や安全性は確認できません。実測ハッシュの表示は任意です。終了時は消去して閉じてください。
++
++No file parsing, uploads, external dependencies, app storage, automatic copy or download. A match cannot establish origin, independent custody or safety. A malicious page can lie. The OS picker can show names, cloud drives may fetch files, and browsers, extensions, clipboard history and devices may retain traces. Clear suppresses late results but cannot securely erase memory or cancel all in-flight reads. Avoid shared devices and untrusted software.
++
++Try [index.html](index.html) with a plain file containing only the three ASCII bytes `abc` (no newline or BOM). Its SHA-256 is `ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad`. A copy should match. Add a newline to the copy and expect Different. Use an independent trusted source for real checks.
++
++練習用に半角の `abc` だけを改行やBOMなしで保存し、上記の値と照合します。コピーの末尾に改行を足すと不一致になります。
++
++Optional test from this folder with trusted Node 18+ and reviewed files: `node check.cjs`. Uses built-in modules and synthetic bytes. Simulated DOM only. Native browser behavior and actual use remain untested.
+diff --git a/guides/R-291/check.cjs b/guides/R-291/check.cjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..d6d4fc8e47496a4c993e29678f9619f1f51701c0
+--- /dev/null
++++ b/guides/R-291/check.cjs
+@@ -0,0 +1,75 @@
++'use strict'
++const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/strict')
++const html=fs.readFileSync(__dirname+'/index.html','utf8')
++const ui=Object.fromEntries([...html.matchAll(/ id="(\w+)"/g)].map(m=>[m[1],{files:[]}]))
++for(const k of ['a','b'])Object.defineProperty(ui[k],'value',{set(){this.files=[]}})
++const win={},crypto={subtle:require('node:crypto').webcrypto.subtle}
++ui.mode.value='pair'
++vm.runInNewContext(html.split('<script>')[1].split('</script>')[0],
++ {window:win,document:{getElementById:k=>ui[k]},crypto,ArrayBuffer})
++const file=data=>({name:'PRIVATE',size:data.length,arrayBuffer:async()=>Uint8Array.from(data).buffer})
++function set(k,...files){ui[k].files=files;ui[k].onchange()}
++function mode(v){ui.mode.value=v;ui.mode.onchange()}
++const go=()=>ui.go.onclick()
++const match='一致 / Match',diff='不一致 / Different',hold='照合不可 / Check inputs, size and browser'
++let count=0
++function verdict(want){
++ assert.equal(ui.result.textContent,want)
++ assert.equal(ui.digest.textContent,'')
++ assert(!Object.values(ui).some(o=>String(o.textContent).includes('PRIVATE')))
++ count++
++}
++async function trial(){
++ const start=performance.now(),empty=file([]),limit=file(Buffer.alloc(16777216))
++ const sample=Buffer.from('abc')
++ const pin='ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad'
++ const other=Buffer.from('abc\n')
++ const changed=Buffer.from(sample)
++ changed[changed.length-1]^=1
++ let reads=0
++ const spy={size:1,arrayBuffer(){reads++;throw Error('PRIVATE')}}
++ for(const [a,b,want] of [
++  [file(sample),file(sample),match],[file(sample),file(other),diff],
++  [file(sample),file(changed),diff],[empty,empty,match],[limit,limit,match],
++  [spy,{size:16777217},hold],[spy,{size:-1},hold]
++ ]){
++  set('a',a);set('b',b);await go();verdict(want)
++ }
++ assert.equal(reads,0)
++ set('b',empty);await go();verdict(hold)
++ set('a');await go();verdict(hold)
++ set('a',empty,empty);await go();verdict(hold)
++ set('a',{...empty,size:1});await go();verdict(hold)
++ mode('hash')
++ set('a',file(sample))
++ for(const [value,want] of [[pin.toUpperCase(),match],['0'.repeat(64),diff],
++  [pin.slice(1),hold],[pin+'0',hold],['g'.repeat(64),hold]]){
++  ui.pin.value=value;ui.pin.oninput();await go();verdict(want)
++  assert.equal(ui.warning.hidden,want===hold)
++  ui.reveal.onclick()
++  assert.equal(ui.digest.textContent,want===hold?'':pin)
++ }
++ let release
++ const delayed={...empty,arrayBuffer:()=>new Promise(r=>{release=r})}
++ set('a',delayed);ui.pin.value=pin
++ const old=go()
++ mode('pair')
++ set('a',file([1]));set('b',file([2]));await go()
++ release(new ArrayBuffer(0));await old;verdict(diff)
++ set('a',delayed)
++ const pending=go()
++ ui.clear.onclick();release(new ArrayBuffer(0));await pending;verdict('')
++ mode('hash');set('a',empty);ui.pin.value=pin
++ let started
++ const ready=new Promise(r=>{started=r})
++ crypto.subtle={digest:()=>new Promise(r=>{release=r;started()})}
++ const stale=go()
++ await ready
++ ui.pin.oninput();release(new ArrayBuffer(32));await stale
++ ui.reveal.onclick();verdict('')
++ win.onpagehide()
++ assert(!ui.pin.value&&!ui.a.files.length&&ui.warning.hidden)
++ assert(!/innerHTML|fetch\(|clipboard|localStorage|XMLHttpRequest|sendBeacon|\.name\b|\.text\(/.test(html))
++ console.log(count,'verdict checks passed',Math.round(performance.now()-start),'ms')
++}
++trial().catch(()=>{console.error('FAIL');process.exitCode=1})
+diff --git a/guides/R-291/index.html b/guides/R-291/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..dc728fe79f03b2e5691db5ad202f0f1e4cc100a0
+--- /dev/null
++++ b/guides/R-291/index.html
+@@ -0,0 +1,109 @@
++<!doctype html>
++<html lang="ja"><meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
++<meta name="viewport" content="width=device-width,initial-scale=1">
++<title>手元で照合 · Local file check</title>
++<style>
++*{box-sizing:border-box}body{background:#edf2ed;color:#183832;font:1rem/1.6 system-ui;margin:0}
++main{max-width:39rem;margin:6vh auto;padding:1.5rem}h1{margin:.4rem 0}
++section{background:white;padding:1.4rem;border-radius:1rem;box-shadow:0 8px 28px #1232}
++button,input,select{font:inherit;padding:.65rem;border:1px solid #66847b;border-radius:.5rem;max-width:100%;background:white;color:inherit}
++button{cursor:pointer}input,select,.file{width:100%;margin:.4rem 0}
++button:hover{background:#def5ef}#go{background:#06574e;color:white}
++output{display:block;font-weight:bold;font-size:1.25rem;margin-top:1rem}
++code{overflow-wrap:anywhere}small{display:block;margin:.7rem 0}
++</style>
++<main>
++<b>LOCAL FILE CHECK　/　0–16 MiB each</b>
++<h1>手元で照合</h1>
++<p>ファイル名・内容は表示しません。No upload. Matching cannot prove origin or safety.</p>
++<section>
++<label>比較方法 / Compare
++<select id="mode"><option value="pair">2ファイル · Byte for byte</option><option value="hash">1ファイル · Trusted SHA-256</option></select></label>
++<input id="a" type="file" hidden><input id="b" type="file" hidden>
++<button class="file" id="A"></button>
++<button class="file" id="B"></button>
++<label hidden id="label">別途確認した値 / Trusted 64 hex digits
++<input id="pin" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
++<p><button id="go">照合 / Check</button> <button id="clear">消去 / Clear</button></p>
++<output id="result" role="status"></output>
++<div id="warning" hidden>
++<small>ハッシュでファイルを識別できる場合があります。A digest may identify this file.</small>
++<button id="reveal">実測値を表示 / Reveal SHA-256</button>
++<p><code id="digest"></code></p>
++</div>
++</section>
++<small>終了時は消去してタブを閉じます。Clear and close to exit. Your browser or device may retain traces.</small>
++</main>
++<script>
++'use strict'
++const el=id=>document.getElementById(id)
++const mode=el('mode'), pin=el('pin'), result=el('result')
++let generation=0, fingerprint=''
++function invalidate(){
++ generation++
++ fingerprint=result.textContent=el('digest').textContent=''
++ el('warning').hidden=true
++}
++function select(key){
++ invalidate()
++ el(key.toUpperCase()).textContent=key.toUpperCase()+
++  (el(key).files.length===1?'　選択済 / Selected':'　選択 / Choose file')
++}
++for(const k of ['a','b']){
++ const input=el(k)
++ input.onchange=()=>select(k)
++ el(k.toUpperCase()).onclick=()=>{
++  input.value=''
++  select(k)
++  input.click()
++ }
++}
++function clearAll(){
++ pin.value=''
++ for(const k of ['a','b']){
++  el(k).value=''
++  select(k)
++ }
++ el('B').hidden=mode.value!=='pair'
++ el('label').hidden=mode.value!=='hash'
++}
++mode.onchange=el('clear').onclick=window.onpageshow=window.onpagehide=clearAll
++pin.oninput=invalidate
++el('reveal').onclick=()=>{el('digest').textContent=fingerprint}
++el('go').onclick=async()=>{
++ invalidate()
++ const ticket=generation
++ try{
++  const pair=mode.value==='pair', expected=pin.value
++  if(!pair && (mode.value!=='hash'||expected.length!==64||/[^0-9a-f]/i.test(expected)))throw Error()
++  const files=(pair?['a','b']:['a']).map(k=>{
++   const list=el(k).files,f=list[0]
++   if(list.length!==1||!Number.isSafeInteger(f.size)||f.size<0||f.size>16777216)throw Error()
++   return f
++  })
++  result.textContent='照合中 / Checking'
++  const [a,b]=await Promise.all(files.map(async f=>{
++   const data=await f.arrayBuffer()
++   if(!(data instanceof ArrayBuffer)||data.byteLength!==f.size)throw Error()
++   return new Uint8Array(data)
++  }))
++  if(ticket!==generation)return
++  let match
++  if(pair){
++   match=a.length===b.length
++   for(let i=0;match&&i<a.length;i++)match=a[i]===b[i]
++  }else{
++   const buffer=await crypto.subtle.digest('SHA-256',a)
++   if(ticket!==generation)return
++   fingerprint=Array.from(new Uint8Array(buffer),n=>n.toString(16).padStart(2,'0')).join('')
++   match=fingerprint===expected.toLowerCase()
++   el('warning').hidden=false
++  }
++  result.textContent=match?'一致 / Match':'不一致 / Different'
++ }catch{
++  if(ticket===generation)result.textContent='照合不可 / Check inputs, size and browser'
++ }
++}
++clearAll()
++</script></html>
