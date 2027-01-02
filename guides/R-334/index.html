@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>語句の確認 · Check terms</title>
+<style>
+body{margin:auto;padding:4vw;max-width:980px;background:#f3f6f5;color:#173038;font:16px/1.6 system-ui}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+label,pre,output{display:block;padding:16px;background:white;border-radius:10px}
+textarea,input{display:block;width:100%;box-sizing:border-box;margin:10px 0;font:inherit}
+button{font:inherit;background:#095854;color:white;border:0;border-radius:8px;padding:10px 16px;margin:12px 4px 12px 0}
+button:disabled{opacity:.5}pre{white-space:pre-wrap;overflow-wrap:anywhere}pre:empty,output:empty{display:none}
+output{white-space:pre-line;font-variant-numeric:tabular-nums}
+</style>
+<h1>語句の確認 · Check terms</h1>
+<p>通信を切り、画面を共有せずに使います。入力欄とファイル名は画面に見えます。<br>
+Use offline on a private screen. Inputs and file names may be visible. Clear cannot erase clipboard or device traces.</p>
+<main>
+<label>① 下書き / Draft · 64 KiB
+<textarea id="draft" rows="9" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off"></textarea>
+貼り付け、または選択 / Paste or select UTF-8
+<input id="file" type="file"></label>
+<label>② 語句 / Terms · 1–12
+<textarea id="terms" rows="9" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off" wrap="off"></textarea>
+1 行に 1 語句、各 128 バイトまで。空行不可。<br>One per line, up to 128 UTF-8 bytes each. No blank lines.</label>
+</main>
+<button id="scan">照合 / Scan</button><button id="clear">消去 / Clear</button>
+<p>行番号 → 一致件数（重なりを含む） / Term number → matches including overlaps</p>
+<output id="counts" aria-live="polite"></output>
+<p>大文字小文字・空白・異なる文字表現を区別します。部分一致や見落としがあります。0 件でも公開の安全性や同意は保証されません。<br>
+Exact substrings only. Case, spaces and Unicode forms matter. Check context and permission separately. Zero hits cannot prove privacy or consent.</p>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const draft=$('draft'), terms=$('terms'), file=$('file'), out=$('counts')
+let version=0
+function reset(){version++; out.textContent=''}
+function clearAll(){reset(); draft.value=terms.value=file.value=''}
+draft.oninput=()=>{reset();file.value=''}
+file.onchange=file.oninput=()=>{reset();draft.value=''}
+terms.oninput=reset
+$('clear').onclick=window.onpageshow=window.onpagehide=clearAll
+
+function check(ok){if(!ok)throw Error()}
+function valid(s,max){
+  check(s.length<=max && s.trim().length && !/[\0\uD800-\uDFFF]/u.test(s))
+  check(new TextEncoder().encode(s).length<=max)
+}
+function count(text,term){
+  let hits=0, start=0
+  while(start<text.length){
+    const i=text.indexOf(term,start)
+    if(i<0)break
+    hits++
+    start=i+1
+  }
+  return hits
+}
+$('scan').onclick=async()=>{
+  reset()
+  const token=version
+  try{
+    const raw=terms.value
+    check(raw.length<=1547 && !/[\r\u0085\u2028\u2029]/u.test(raw))
+    const list=raw.split('\n')
+    check(list.length<=12)
+    for(const t of list)valid(t,128)
+    let text=draft.value
+    check(file.files.length<=1)
+    if(file.files.length){
+      const f=file.files[0]
+      check(!text && Number.isSafeInteger(f.size) && f.size>0 && f.size<=65536)
+      const data=await f.arrayBuffer()
+      if(token!==version)return
+      check(data instanceof ArrayBuffer && data.byteLength===f.size)
+      text=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(data)
+    }
+    valid(text,65536)
+    out.textContent=list.map((term,i)=>(i+1)+' → '+count(text,term)).join('\n')
+  }catch{
+    if(token===version)out.textContent='確認不可 / Check draft, terms, UTF-8 and limits.'
+  }
+}
+</script></html>
