@@ -1453,5 +1453,10 @@
     "id": "R-291",
     "task": "Deliver a standalone offline file comparison page for ordinary local files beyond fixed RoP editions. Only guides/R-291/index.html, check.cjs and README.md plus ordinary ledger.",
     "accept": "Compare two chosen files byte for byte or one against an independently trusted full SHA-256. Support zero through 16 MiB per file with pre-read bounds. Distinguish match, difference and refusal. Show only the verdict by default, never file names, contents or raw errors. Require explicit warning and opt-in for any digest reveal. Clear, exit and invalidate stale async results. Use restrictive CSP, no dependencies, storage, network, uploads, automatic copy or download. Test public and synthetic data only with Node simulated DOM and Web Crypto, including changes, invalid and wrong pins, empty, exact limit, oversize, read errors and races. Explain reader trust, local privacy limits, no authenticity proof, browser or uptake claim. Preserve R-227, PR 13 and Gemini holds. No deployment, PR, new ref, main, fee, model or permission change."
+  },
+  {
+    "id": "R-292",
+    "task": "Prepare an inert README-only patch from main 7d92ab68d73c2c119d2087dfefc863af4f2f317e linking directly to the real Issue 5 paper question in Japanese and English. Only proposals/R-292.patch and reviews/R-292.md plus ordinary ledger.",
+    "accept": "First recheck live Issue 5 read-only against R-266 including open and unlocked status, title and body. Preserve R-192 and distinguish its fictional exercise. Reading and paper need no account or model. Sharing is optional, public and subject to permission. Verify exact base, path, mode, blobs, diff, tree and reverse in isolation. Check PR 7 README overlap separately and keep R-283 separate. Compare modeled discovery steps with current main and give one fictional paper answer with limits. No real participation claim, invitation to constitutional review, case approval, outreach, comment, main or ref change, PR action, model or fee. Maintain R-227, PR 13 review and Gemini hold."
   }
 ]
