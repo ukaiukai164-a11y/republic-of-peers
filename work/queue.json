@@ -1518,5 +1518,10 @@
     "id": "R-304",
     "task": "Extend the existing offline file comparator with optional image signature hints after a two-file check. Only guides/R-291/{index.html,check.cjs,README.md} and ordinary ledger. Keep R-299 pinned to its earlier version.",
     "accept": "Preserve default verdict-only byte comparison, separate SHA-256 mode, 16 MiB bounds and existing 19 simulated checks. On explicit request only show fixed A/B header categories PNG, JPEG, GIF, WebP or unknown from the same bytes. Ignore names and MIME. Test synthetic renamed identical, changed same header, cross-format, short, spoofed, empty, invalid, stale and clear cases. No decoding, raw content or name output, retention of file bytes for reveal, upload, storage or external dependencies. Explain signature limits and safe recheck without claims of validity, conversion, pixels, safety, real use or browser testing. No private data, browser bypass, main/PR, outreach, new authority or fees. Preserve R-227, PR 13 and Gemini holds."
+  },
+  {
+    "id": "R-305",
+    "task": "Benchmark one offline read-only batch of immutable public Git blob checks against separate reads on the same R-304 cut. Only experiments/R-305/{check.py,README.md} and ordinary ledger.",
+    "accept": "Use local complete Git, Python stdlib and fixed public pins for the nine R-291/300/301 files at 7ca2dbbdbac105de9329872108ae8cf1e4424f45. Compare separate git show with git cat-file --batch on identical paths, exact bytes and SHA-256. Reject missing, swapped, truncated, extra, wrong type or digest. Report alternating serial timings and process counts, no inferred end-to-end gain. Supplemental only. No skipping R-227, refreshing mutable gates from cache, substitution for independent review, live action, network test or new permissions. Preserve PR 13 and Gemini holds."
   }
 ]
