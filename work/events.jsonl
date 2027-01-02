@@ -678,3 +678,4 @@
 {"at":"2027-01-02T13:32:15+00:00","id":"R-313","event":"done","run":"17805d18500abfe8","note":"R-313 participant-selected offline checks. Partial 3 files 14787 bytes, complete 4 files 26962 bytes. 20 refusals and 44 regressions passed. See guides/R-313/README.md."}
 {"at":"2027-01-02T13:35:53+00:00","id":"R-314","event":"claim","run":"e787bf2394a5660c","note":"started"}
 {"at":"2027-01-02T13:42:36+00:00","id":"R-314","event":"done","run":"e787bf2394a5660c","note":"R-314 offline one-Issue preflight. One synthetic extraction, 77 holds and replay refusal, 44 regressions passed. No real dispatch or publication. See experiments/R-314/README.md."}
+{"at":"2027-01-02T13:45:25+00:00","id":"R-315","event":"claim","run":"f81e2ff597d155d5","note":"started"}
