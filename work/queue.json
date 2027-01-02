@@ -1283,5 +1283,10 @@
     "id": "R-257",
     "task": "Locate elapsed gaps around R-251 through R-257 and compare actual reader benefits during the PR 13 review window under R-115.",
     "accept": "Use public event times and verified registration commits to separate registration to claim, claim to done and done to next claim, avoiding double counting. Check queue availability, review windows and holds. Leave unobserved causes unknown without inferring compute, transport or budget. Distinguish work-only outputs, Ready and unmerged status, delivery and voluntary feedback. Contrast R-096 and R-115. Prioritize post-review PR 7, R-220 and onboarding by reader outcome. Suggest one measurable overhead reduction only if supported. Preserve separate claims, fresh evidence, privacy, review, authority, fee and retry safeguards. Read-only analysis with work review and ledger only. No adoption, schedule, PR, workflow or protected change."
+  },
+  {
+    "id": "R-258",
+    "task": "Make the existing bilingual R-220 copy-retention exercise directly readable on rop/work without extracting a patch.",
+    "accept": "Extract only guides/R-220.md from the pinned proposals/R-220.patch. Require exact SHA256 03206af7e707c634e664240878aa7f231d214cc9ab55124e9406d4e7edcf4791 and blob 6b0b96537e0593c38a261bfacea15cb585e3e525. Verify the R-192 relative link and public Issue 5 open, unlocked, exact title/body digest 85887cf9b8f55903f323a2686c846f742d9e14ee97190c17a5c5a9bf61fddbeb. Compare direct reading with patch access, note drift, privacy, optional private paper use and no measured reader, time or receipt. Guide, review and work ledger only. Main adoption stays separate. No README, protected, PR, Issue, model, outreach, fee or new branch action."
   }
 ]
