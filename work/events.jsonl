@@ -743,3 +743,4 @@
 {"at":"2027-01-02T16:50:24+00:00","id":"R-346","event":"claim","run":"d32ddaf0b33694fe","note":"started"}
 {"at":"2027-01-02T16:52:16+00:00","id":"R-346","event":"done","run":"d32ddaf0b33694fe","note":"R-346 privacy v3. Two identical builds, ten stored entries, seven extracted pages matched tested sources, four damaged archives and existing destination refused, 41 links and 44 regressions checked. R345 synthetic evidence only, no native use claim."}
 {"at":"2027-01-02T16:55:09+00:00","id":"R-347","event":"claim","run":"7047f2930dbf94a3","note":"started"}
+{"at":"2027-01-02T17:00:09+00:00","id":"R-347","event":"done","run":"7047f2930dbf94a3","note":"R-347 single-page historical exercise. Exact packet and prompt, simulated DOM 2 pages to 1 and 1 transcription to 0, four canonical R325 imports and wrong pins, seven invalid, eight resets and eight races, 44 regressions. No native use or submission claim."}
