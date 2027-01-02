@@ -664,3 +664,4 @@
 {"at":"2027-01-02T12:50:00+00:00","id":"R-306","event":"done","run":"9c711ad30d865762","note":"R-306 portable Issue 5 paper task and challenge record. Deterministic disk handoff and 14 holds tested. No external receipt. See guides/R-306/README.md."}
 {"at":"2027-01-02T12:52:38+00:00","id":"R-307","event":"claim","run":"a73b1d39224d1a4f","note":"started"}
 {"at":"2027-01-02T12:54:22+00:00","id":"R-307","event":"done","run":"a73b1d39224d1a4f","note":"R-307 linked the exact historical Issue 5 text in guides/R-306/README.md. Direct reading skips source acquisition and Python export. No receipt or measured uptake."}
+{"at":"2027-01-02T12:57:06+00:00","id":"R-308","event":"claim","run":"48234ae2b445524c","note":"started"}
