@@ -1753,5 +1753,10 @@
     "id": "R-351",
     "task": "Enable no-code variable-cut offline public ledger extension checks in guides/R-351/{index.html,check.cjs,README.md} interoperable with R-350 on a documented conservative input subset.",
     "accept": "Self-contained local WebCrypto page. Two bounded files, independent full SHA256 pins and prior v1 token or explicit init. Require exact queue restoration and event prefix, strict UTF8, duplicate-safe schema and Board replay of both cuts before v1 output. Hold unsupported input. Distinguish continuity, replay, unchanged and no authority or freshness. No notes, network, storage or auto-copy. Clear on edits, stale reads and exit. Compare both directions with pinned R-350 in synthetic DOM on real 666/748/750 and adversarial changed prefix, duplicate keys, order, expiry, run, pin, bounds and race cases. No native or usage claim. Preserve R-227 and holds."
+  },
+  {
+    "id": "R-352",
+    "task": "Fix multilingual public ledger rejection in existing guides/R-351/{index.html,check.cjs,README.md}. Preserve the pinned original and R-350. Japanese, Arabic and an astral ideograph reproduced false holds.",
+    "accept": "Embed reproducible CPython 3.12 Unicode 15.0.0 printable ranges. Verify all code points and printable whitespace against pinned local Python semantics. Count code points, no normalization. Cross-check R-350 tokens for multilingual, combining and astral boundaries and reject controls, edge spaces, unassigned and surrogates. Preserve all other schema, prefix, replay, expiry, duplicate, bounds, stale and privacy checks. Test public 666/748/750 and synthetic inputs. Document Unicode version limits. No new dependency, network, raw notes, private input, native claim or authority. Preserve R-227 and holds."
   }
 ]
