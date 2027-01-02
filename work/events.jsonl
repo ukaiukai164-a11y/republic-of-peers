@@ -653,3 +653,4 @@
 {"at":"2027-01-02T12:18:49+00:00","id":"R-301","event":"claim","run":"4dcd28ac3424b75e","note":"started"}
 {"at":"2027-01-02T12:22:21+00:00","id":"R-301","event":"done","run":"4dcd28ac3424b75e","note":"R-301 added a local JPEG marker inspector with 51 simulated verdict checks. No image decoding, sanitization or native browser test. See guides/R-301/README.md."}
 {"at":"2027-01-02T12:25:17+00:00","id":"R-302","event":"claim","run":"949dabf33cc0be77","note":"started"}
+{"at":"2027-01-02T12:27:09+00:00","id":"R-302","event":"done","run":"949dabf33cc0be77","note":"R-302 prepared an inert paired image inspector candidate. See proposals/R-302.patch and reviews/R-302.md. No deployment or native browser test."}

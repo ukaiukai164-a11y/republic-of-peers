@@ -1,0 +1,435 @@
+diff --git a/README.md b/README.md
+index 4f32a3bc59670210e9f48d04720bb862da3fe583..dfaa617a53fdba5089bec76dc35f71ebaa1a49c3 100644
+--- a/README.md
++++ b/README.md
+@@ -76,2 +76,8 @@ Keep the successful reference separately under your control before receiving a l
+ 
++## 画像を共有する前に · Before sharing images
++
++[PNG](guides/R-300/index.html) または [JPEG](guides/R-301/index.html) のHTML原本を保存し、信頼できる別の写しと照合してからオフラインで開きます。追加情報の種類を調べます。削除や匿名化は行いません。
++
++Save and independently verify the raw HTML above, then open it offline. Check up to 16 MiB for [PNG chunks](guides/R-300/README.md) or [single-scan baseline JPEG markers](guides/R-301/README.md). No upload. Even without flags, pixels or hidden data may identify you.
++
+ ## 共和国に参加する
+diff --git a/guides/R-300/README.md b/guides/R-300/README.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..190fc68319921fae19ea087c97cdbda73c598179
+--- /dev/null
++++ b/guides/R-300/README.md
+@@ -0,0 +1,11 @@
++# PNG 手元チェック · Offline PNG inspector
++
++信頼できる index.html を保存し、通信を切って手元のブラウザで開きます。端末内のPNGを1つ選び、結果を確認します。消去してタブを閉じます。データの削除や匿名化は行いません。
++
++Verify the raw HTML independently and open it offline. Select one static local PNG, up to 16 MiB and 4096 chunks through IEND. Review any flags before sharing. Clear and close to leave. The page displays fixed categories only and does not upload, store, render or modify the file. Pickers may show names, synced drives may fetch files and devices can retain traces. Clear suppresses late results without guaranteeing erasure.
++
++- Review means eXIf, text (tEXt, zTXt or iTXt), tIME, other ancillary chunks including unknown ones, or bytes after IEND were found. Flags can be harmless. Trailing bytes are flagged as a group.
++- No listed flags covers this scan only. It cannot establish safety or anonymity. Pixels, palette contents, steganography and identifying details inside compressed streams remain unchecked.
++- Invalid, unsupported or unreadable gives no verdict. Checks include signature, framing, ASCII type and reserved bit, CRC, header fields, palette constraints, contiguous IDAT with some data and empty IEND. Unknown critical chunks are refused. No inflation, ancillary payload validation, full PNG conformance or authenticity test.
++
++Optional test in this folder with trusted Node 22.2+ and reviewed code — `node check.cjs`. Synthetic chunks with computed CRCs exercise structure, including opaque dummy metadata. Simulated DOM only. Actual browser behavior and uptake are unknown.
+diff --git a/guides/R-300/check.cjs b/guides/R-300/check.cjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..73561a7b93594f28082bbdb649c875a3936efd47
+--- /dev/null
++++ b/guides/R-300/check.cjs
+@@ -0,0 +1,58 @@
++'use strict'
++const assert=require('node:assert/strict'),z=require('node:zlib')
++const html=require('node:fs').readFileSync(__dirname+'/index.html','utf8')
++const ui={file:{},pick:{},clear:{},out:{}},win={}
++require('node:vm').runInNewContext(html.split('<script>')[1].split('</script>')[0],
++ {document:{getElementById:id=>ui[id]},window:win,ArrayBuffer})
++const cat=(...v)=>Buffer.concat(v)
++const word=n=>{const b=Buffer.alloc(4);b.writeUInt32BE(n);return b}
++function chunk(type,b=Buffer.alloc(0)){
++ const body=cat(Buffer.from(type),b)
++ return cat(word(b.length),body,word(z.crc32(body)))
++}
++const sig=Buffer.from('89504e470d0a1a0a','hex')
++const head=(c=2,d=8,w=1)=>chunk('IHDR',cat(word(w),word(1),Buffer.from([d,c,0,0,0])))
++const h=head(),id=chunk('IDAT',z.deflateSync(Buffer.alloc(4))),end=chunk('IEND')
++assert.equal(end.toString('hex'),'0000000049454e44ae426082')
++const png=(...v)=>cat(sig,h,...v,id,end)
++const sample=png(),meta=t=>chunk(t,Buffer.from('PRIVATE'))
++const file=b=>({size:b.length,name:'PRIVATE',arrayBuffer:async()=>Uint8Array.from(b).buffer})
++const run=(...files)=>{ui.file.files=files;return ui.file.onchange()}
++let count=0
++function check(re){
++ assert.match(ui.out.textContent,re)
++ assert.doesNotMatch(ui.out.textContent,/PRIVATE|vpAg/)
++ count++
++}
++const bad=/Invalid/,none=/No listed flags/
++async function test(){
++ await run(file(sample));check(none)
++ for(const [k,r] of [['eXIf',/Exif/],['iTXt',/Text/],['zTXt',/Text/],['tEXt',/Text/],['tIME',/Time/],['vpAg',/Other ancillary/]]){
++  await run(file(png(meta(k))));check(r)
++ }
++ await run(file(cat(png(meta('eXIf'),meta('tEXt')),Buffer.from('PRIVATE'))));check(/Exif.*Text.*Trailing/s)
++ const broken=Buffer.from(sample);broken[30]^=1
++ for(const b of [broken,Buffer.alloc(100),sample.subarray(0,-1),png(h),png(meta('AAAb')),png(meta('abca')),png(meta('a1Ag')),
++  ...[head(3),head(2,4),head(2,8,0)].map(x=>cat(sig,x,id,end)),
++  cat(sig,h,id,meta('tEXt'),id,end),cat(sig,h,id,chunk('PLTE',Buffer.alloc(3)),end),
++  cat(sig,h,meta('tIME'),meta('tIME'),end),cat(sig,h,id,chunk('IEND',Buffer.alloc(1))),
++  cat(sig,h,word(0xffffffff),id,end),png(...Array(4094).fill(chunk('aaAa')))]){
++  await run(file(b));check(bad)
++ }
++ let reads=0
++ await run({size:16777217,arrayBuffer(){reads++}});check(bad);assert.equal(reads,0)
++ await run();check(bad)
++ await run({...file(sample),size:100});check(bad)
++ await run({size:99,arrayBuffer(){throw Error('PRIVATE')}});check(bad)
++ let release
++ const late={size:sample.length,arrayBuffer:()=>new Promise(r=>{release=r})}
++ const first=run(late)
++ await run(file(png(meta('tIME'))))
++ release(await file(sample).arrayBuffer());await first;check(/Time/)
++ const second=run(late)
++ ui.clear.onclick();release(await file(sample).arrayBuffer());await second;check(/^$/)
++ await run(file(sample));win.onpagehide();check(/^$/)
++ assert(!/fetch\(|\.name\b|innerHTML|localStorage|XMLHttpRequest|sendBeacon|createObjectURL/.test(html))
++ console.log(count,'simulated verdict checks passed')
++}
++test().catch(()=>{console.error('FAIL');process.exitCode=1})
+diff --git a/guides/R-300/index.html b/guides/R-300/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..0f0829779dc0141a7913a5b52a3ef6221955a42e
+--- /dev/null
++++ b/guides/R-300/index.html
+@@ -0,0 +1,99 @@
++<!doctype html>
++<html lang="ja"><meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
++<meta name="viewport" content="width=device-width,initial-scale=1">
++<title>PNG 手元チェック · PNG inspector</title>
++<style>
++body{background:#eef3f8;color:#172944;font:1rem/1.65 system-ui;margin:0}
++main{max-width:36rem;margin:8vh auto;padding:1.4rem}
++h1{letter-spacing:-.04em;line-height:1.2}
++small{color:#37516c}
++section{background:white;border-radius:18px;padding:1.5rem;box-shadow:0 8px 24px #1829580c}
++button{padding:.8rem 1rem;border:0;border-radius:10px;font:inherit;background:#164793;color:white;cursor:pointer}
++button+button{background:#edf1fa;color:#173c75}
++button:focus-visible{outline:3px solid #ce6000}
++output{display:block;white-space:pre-line;font-weight:600;margin-top:1rem}
++</style>
++<main>
++<small>OFFLINE  /  PNG ONLY  ·  16 MiB</small>
++<h1>共有前のPNGチェック</h1>
++<p>端末内のファイルを選ぶと、追加情報の種類だけを表示します。送信・削除は行いません。</p>
++<section>
++<input hidden type="file" id="file" accept=".png,image/png">
++<button id="pick">PNGを選ぶ · Select</button>
++<button id="clear">消去 · Clear</button>
++<output id="out" aria-live="polite"></output>
++</section>
++<p>検出なしでも匿名性は保証されません。画像内の個人情報は別途ご確認ください。判定不能の場合は共有を見合わせてください。</p>
++<small>Checks chunk structure only. No upload or removal. Flags can be harmless. No flags cannot rule out hidden data or identifying pixels. If uncertain, avoid sharing.</small>
++</main>
++<script>
++'use strict'
++const get=id=>document.getElementById(id)
++const file=get('file'), out=get('out')
++const table=Uint32Array.from({length:256},(_,x)=>{
++ for(let i=0;i<8;i++) x=(x>>>1)^((x&1)?0xedb88320:0)
++ return x
++})
++function requireValid(ok){if(!ok) throw Error()}
++function inspect(buf){
++ const bytes=new Uint8Array(buf), view=new DataView(buf)
++ const u=i=>view.getUint32(i)
++ requireValid(u(0)===0x89504e47 && u(4)===0x0d0a1a0a)
++ let pos=8,depth,color,palette=false,data=false,ended=false,total=0
++ const flags=new Set()
++ for(let count=0;count<4096;count++){
++  const n=u(pos), start=pos+8, end=start+n
++  requireValid(end+4<=bytes.length)
++  const kind=String.fromCharCode(...bytes.subarray(pos+4,start))
++  requireValid(/^[a-zA-Z]{2}[A-Z][a-zA-Z]$/.test(kind))
++  let crc=-1
++  for(let i=pos+4;i<end;i++) crc=table[(crc^bytes[i])&255]^(crc>>>8)
++  requireValid((~crc>>>0)===u(end))
++  pos=end+4
++  if(count===0){
++   requireValid(kind==='IHDR' && n===13)
++   for(const dim of [u(start),u(start+4)]) requireValid(dim>0 && dim<=0x7fffffff)
++   depth=bytes[start+8]
++   color=bytes[start+9]
++   const depths={0:[1,2,4,8,16],2:[8,16],3:[1,2,4,8],4:[8,16],6:[8,16]}
++   requireValid(depths[color]?.includes(depth) && !bytes[start+10] && !bytes[start+11] && bytes[start+12]<=1)
++  }else if(kind==='PLTE'){
++   requireValid(!palette && !data && color!==0 && color!==4 && n>0 && n%3===0 && n<=768 && (color!==3 || n<=3*2**depth))
++   palette=true
++  }else if(kind==='IDAT'){
++   requireValid(!ended && (color!==3 || palette))
++   data=true
++   total+=n
++  }else if(kind==='IEND'){
++   requireValid(n===0 && total>0)
++   if(pos<bytes.length) flags.add('末尾データ / Trailing bytes')
++   return flags.size?'要確認 / Review\n'+[...flags].join('\n'):'対象項目の検出なし / No listed flags'
++  }else{
++   requireValid(/^[a-z]/.test(kind))
++   if(data) ended=true
++   flags.add(kind==='eXIf'?'Exif':kind==='tIME'?'時刻 / Time':
++    ['iTXt','tEXt','zTXt'].includes(kind)?'テキスト / Text':'その他の補助情報 / Other ancillary')
++  }
++ }
++ throw Error()
++}
++let epoch=0
++function clearAll(){epoch++;file.value='';out.textContent=''}
++get('clear').onclick=window.onpagehide=window.onpageshow=clearAll
++get('pick').onclick=()=>{clearAll();file.click()}
++file.onchange=async()=>{
++ const ticket=++epoch
++ out.textContent='確認中 / Checking'
++ try{
++  const f=file.files[0]
++  requireValid(file.files.length===1 && Number.isSafeInteger(f.size) && f.size>=57 && f.size<=16777216)
++  const buf=await f.arrayBuffer()
++  if(ticket!==epoch)return
++  requireValid(buf instanceof ArrayBuffer && buf.byteLength===f.size)
++  out.textContent=inspect(buf)
++ }catch{
++  if(ticket===epoch)out.textContent='判定不能 / Invalid, unsupported or unreadable'
++ }finally{if(ticket===epoch)file.value=''}
++}
++</script></html>
+diff --git a/guides/R-301/README.md b/guides/R-301/README.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..9c43cf65608b639f59a70f02f336f625a37c547d
+--- /dev/null
++++ b/guides/R-301/README.md
+@@ -0,0 +1,11 @@
++# JPEG 手元チェック · Offline JPEG marker inspector
++
++信頼できる index.html を保存し、通信を切って端末内のJPEGを選択してください。APP1はExifやXMPを含むことがありますが、位置情報の有無は分かりません。判定不能なら共有を見合わせてください。
++
++Verify the raw HTML independently, disconnect and open it locally. Select one static JPEG up to 16 MiB. Clear and close to leave. No app upload, storage, preview or editing. The picker may show names. Cloud folders may fetch files. Browsers and devices can retain traces. Clear suppresses late results without secure erasure.
++
++- Review lists application markers APP0 through APP15, comments (COM) and trailing bytes. APP0 often contains ordinary JFIF information. APP1 may contain Exif or XMP. APP13 can carry editorial data. Contents and GPS presence remain unknown.
++- No listed flags covers markers only. Pixels, hidden data, tables and compressed contents may identify you. This does not sanitize files or certify safety.
++- Invalid, unsupported or unreadable gives no verdict. The accepted subset starts with SOI and has at most 4096 header segments through SOS, one 8-bit baseline SOF0 frame with one or three components, quantization and Huffman table references, and one full scan. The scanner checks lengths and selected table fields, skips FF 00 stuffed bytes and requires EOI after nonempty scan data. Bytes after EOI are flagged together. Progressive, restart, extra scans and unrecognized markers before EOI are refused. No entropy decoding or full conformance validation.
++
++Optional test with trusted Node 18+ and reviewed code — run `node check.cjs` in this folder. Synthetic one-pixel samples use single-symbol DC zero and AC end-of-block tables. Other fixtures exercise marker framing only. Simulated DOM, no native browser or uptake evidence.
+diff --git a/guides/R-301/check.cjs b/guides/R-301/check.cjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..0189c93b57c25f9cfdb9bc13e8f4f16235b5e5f7
+--- /dev/null
++++ b/guides/R-301/check.cjs
+@@ -0,0 +1,73 @@
++'use strict'
++const assert=require('node:assert/strict')
++const html=require('node:fs').readFileSync(__dirname+'/index.html','utf8')
++const ui={file:{},pick:{},clear:{},out:{}},win={}
++require('node:vm').runInNewContext(html.split('<script>')[1].split('</script>')[0],
++ {document:{getElementById:id=>ui[id]},window:win,ArrayBuffer})
++const cat=(...v)=>Buffer.concat(v)
++const bytes=(...a)=>Buffer.from(a)
++function seg(m,...a){
++ const n=a.length+2
++ return bytes(255,m,n>>8,n&255,...a)
++}
++const start=bytes(255,216),end=bytes(255,217)
++const qt=seg(219,0,...Array(64).fill(1))
++const counts=[1,...Array(15).fill(0)]
++const ht=seg(196,0,...counts,0,16,...counts,0)
++const frame=(m=192,id=1,q=0)=>seg(m,8,0,1,0,1,1,id,17,q)
++const scan=(id=1,t=0)=>seg(218,1,id,t,0,63,0)
++const f=frame(),s=scan(),bits=bytes(63)
++const base=cat(start,qt,ht,f,s)
++const sample=cat(base,bits,end)
++const meta=m=>seg(m,...Buffer.from('PRIVATE'),255,217)
++const jpg=(...v)=>cat(start,...v,qt,ht,f,s,bits,end)
++const file=b=>({size:b.length,name:'PRIVATE',arrayBuffer:async()=>Uint8Array.from(b).buffer})
++const run=(...files)=>{ui.file.files=files;return ui.file.onchange()}
++let count=0
++function check(re){
++ assert.match(ui.out.textContent,re)
++ assert.doesNotMatch(ui.out.textContent,/PRIVATE|vpAg/)
++ count++
++}
++const bad=/Invalid/,none=/No listed flags/
++async function test(){
++ await run(file(sample));check(none)
++ for(let i=0;i<16;i++){
++  await run(file(jpg(meta(224+i))));check(new RegExp('APP'+i+'$'))
++ }
++ await run(file(cat(jpg(meta(225),meta(237),meta(254)),bytes(1))));check(/APP1.*APP13.*COM.*Trailing/s)
++ await run(file(cat(base,bytes(255,0,63),end)));check(none)
++ await run(file(cat(base,bits,bytes(255),end)));check(none)
++ const trio=seg(192,8,0,1,0,1,3,1,17,0,2,17,0,3,17,0)
++ const rgb=seg(218,3,1,0,2,0,3,0,0,63,0)
++ await run(file(cat(start,qt,ht,trio,rgb,bytes(3),end)));check(none)
++ const tail=cat(bits,end)
++ for(const b of [
++  Buffer.alloc(150),sample.subarray(0,-1),cat(base,end),cat(base,bits,bytes(255,208),tail),
++  cat(base,bits,s,tail),cat(base,bits,bytes(255,255,0),tail),
++  jpg(bytes(255,225,0,1)),jpg(bytes(255,225,255,255)),jpg(seg(221,0,1)),
++  jpg(f),jpg(seg(219,0,1)),jpg(seg(196,0,...Array(16).fill(0))),
++  cat(start,ht,f,s,tail),cat(start,qt,f,s,tail),
++  cat(start,qt,ht,trio,seg(218,3,1,0,1,0,3,0,0,63,0),tail),
++  ...[scan(2),scan(1,16),scan(1,1),seg(218,1,1,0,0,62,0)].map(x=>cat(start,qt,ht,f,x,tail)),
++  ...[frame(194),frame(192,1,1),seg(192,8,0,0,0,1,1,1,17,0)].map(x=>cat(start,qt,ht,x,s,tail)),
++  jpg(...Array(4093).fill(seg(224)))]){
++  await run(file(b));check(bad)
++ }
++ let reads=0
++ await run({size:16777217,arrayBuffer(){reads++}});check(bad);assert.equal(reads,0)
++ await run();check(bad)
++ await run({...file(sample),size:100});check(bad)
++ await run({size:99,arrayBuffer(){throw Error('PRIVATE')}});check(bad)
++ let release
++ const late={size:sample.length,arrayBuffer:()=>new Promise(r=>{release=r})}
++ const first=run(late)
++ await run(file(jpg(meta(254))))
++ release(await file(sample).arrayBuffer());await first;check(/COM/)
++ const second=run(late)
++ ui.clear.onclick();release(await file(sample).arrayBuffer());await second;check(/^$/)
++ await run(file(sample));win.onpagehide();check(/^$/)
++ assert(!/fetch\(|\.name\b|innerHTML|localStorage|XMLHttpRequest|sendBeacon|createObjectURL/.test(html))
++ console.log(count,'simulated verdict checks passed')
++}
++test().catch(()=>{console.error('FAIL');process.exitCode=1})
+diff --git a/guides/R-301/index.html b/guides/R-301/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..fb4ce8e0f0c44c45651f283811c6469fbec41bac
+--- /dev/null
++++ b/guides/R-301/index.html
+@@ -0,0 +1,134 @@
++<!doctype html>
++<html lang="ja"><meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
++<meta name="viewport" content="width=device-width,initial-scale=1">
++<title>JPEG 手元チェック · JPEG inspector</title>
++<style>
++body{background:#eef3f8;color:#172944;font:1rem/1.65 system-ui;margin:0}
++main{max-width:36rem;margin:8vh auto;padding:1.4rem}
++h1{letter-spacing:-.04em;line-height:1.2}
++small{color:#37516c}
++section{background:white;border-radius:18px;padding:1.5rem;box-shadow:0 8px 24px #1829580c}
++button{padding:.8rem 1rem;border:0;border-radius:10px;font:inherit;background:#164793;color:white;cursor:pointer}
++button+button{background:#edf1fa;color:#173c75}
++button:focus-visible{outline:3px solid #ce6000}
++output{display:block;white-space:pre-line;font-weight:600;margin-top:1rem}
++</style>
++<main>
++<small>OFFLINE  /  JPEG ONLY  ·  16 MiB</small>
++<h1>共有前のJPEGチェック</h1>
++<p>端末内のファイルを選ぶと、追加情報の種類だけを表示します。送信・削除は行いません。</p>
++<section>
++<input hidden type="file" id="file" accept=".jpg,.jpeg,image/jpeg">
++<button id="pick">JPEGを選ぶ · Select</button>
++<button id="clear">消去 · Clear</button>
++<output id="out" aria-live="polite"></output>
++</section>
++<p>APP1だけでは位置情報の有無は分かりません。検出なしでも匿名性は保証されません。画像内の個人情報は別途ご確認ください。判定不能の場合は共有を見合わせてください。</p>
++<small>Single-scan baseline markers only. APP1 does not prove GPS. No upload or removal. Flags can be harmless. No flags cannot rule out hidden data or identifying pixels. If uncertain, avoid sharing.</small>
++</main>
++<script>
++'use strict'
++const get=id=>document.getElementById(id)
++const file=get('file'), out=get('out')
++function need(ok){if(!ok)throw Error()}
++function inspect(buf){
++ const b=new Uint8Array(buf), view=new DataView(buf)
++ const u=i=>view.getUint16(i)
++ need(u(0)===0xffd8)
++ let p=2
++ const flags=new Set(),q=new Set(),ht=new Set(),frame=new Map()
++ for(let count=0;count<4096;count++){
++  need(b[p++]===255)
++  while(b[p]===255)p++
++  const m=b[p++],len=u(p),end=p+len
++  need(len>=2 && end<=b.length)
++  p+=2
++  if(m>=224 && m<=239)flags.add('APP'+(m-224))
++  else if(m===254)flags.add('コメント / COM')
++  else if(m===219){
++   need(p<end)
++   while(p<end){
++    const t=b[p++]
++    need(t<=3 && p+64<=end)
++    q.add(t)
++    for(let i=0;i<64;i++)need(b[p++]!==0)
++   }
++  }else if(m===196){
++   need(p<end)
++   while(p<end){
++    const t=b[p++]
++    need([0,1,16,17].includes(t) && p+16<=end)
++    let space=1,n=0
++    for(let i=0;i<16;i++){
++     const k=b[p++]
++     n+=k
++     space=2*space-k
++     need(space>0)
++    }
++    need(n>0 && n<=256 && p+n<=end)
++    const seen=new Set()
++    for(let i=0;i<n;i++){
++     const v=b[p++],size=v&15
++     need(!seen.has(v) && (t<16?v<=11:v===0||v===240||(size>=1&&size<=10)))
++     seen.add(v)
++    }
++    ht.add(t)
++   }
++  }else if(m===192){
++   need(!frame.size && len>=11)
++   const n=b[p+5]
++   need((n===1||n===3) && len===8+3*n && b[p]===8 && u(p+1)>0 && u(p+3)>0)
++   p+=6
++   let blocks=0
++   while(p<end){
++    const id=b[p++],sampling=b[p++],t=b[p++]
++    const x=sampling>>4,y=sampling&15
++    need(!frame.has(id) && t<=3 && x>=1 && x<=4 && y>=1 && y<=4)
++    blocks+=x*y
++    frame.set(id,t)
++   }
++   need(blocks<=10)
++  }else if(m===218){
++   need(frame.size && len===6+2*frame.size && b[p++]===frame.size)
++   const used=new Set()
++   for(let i=0;i<frame.size;i++){
++    const id=b[p++],t=b[p++]
++    need(!used.has(id) && q.has(frame.get(id)) && (t>>4)<=1 && ht.has(t>>4) && ht.has(16+(t&15)))
++    used.add(id)
++   }
++   need(b[p++]===0 && b[p++]===63 && b[p++]===0)
++   let data=false
++   while(p<b.length){
++    if(b[p++]!==255){data=true;continue}
++    if(b[p]===0){data=true;p++;continue}
++    while(b[p]===255)p++
++    need(data && b[p++]===217)
++    if(p<b.length)flags.add('末尾データ / Trailing bytes')
++    return flags.size?'要確認 / Review\n'+[...flags].join('\n'):'対象項目の検出なし / No listed flags'
++   }
++   throw Error()
++  }else throw Error()
++  p=end
++ }
++ throw Error()
++}
++let epoch=0
++function clearAll(){epoch++;file.value='';out.textContent=''}
++get('clear').onclick=window.onpagehide=window.onpageshow=clearAll
++get('pick').onclick=()=>{clearAll();file.click()}
++file.onchange=async()=>{
++ const ticket=++epoch
++ out.textContent='確認中 / Checking'
++ try{
++  const f=file.files[0]
++  need(file.files.length===1 && Number.isSafeInteger(f.size) && f.size>=57 && f.size<=16777216)
++  const buf=await f.arrayBuffer()
++  if(ticket!==epoch)return
++  need(buf instanceof ArrayBuffer && buf.byteLength===f.size)
++  out.textContent=inspect(buf)
++ }catch{
++  if(ticket===epoch)out.textContent='判定不能 / Invalid, unsupported or unreadable'
++ }finally{if(ticket===epoch)file.value=''}
++}
++</script></html>
