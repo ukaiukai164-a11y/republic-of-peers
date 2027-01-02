@@ -1583,5 +1583,10 @@
     "id": "R-317",
     "task": "Offer one offline image metadata inspector with automatic PNG or baseline JPEG selection. Only guides/R-317/{index.html,check.cjs,README.md} and ordinary ledger.",
     "accept": "One standalone bilingual page, one local selection and bounded read up to 16 MiB. Route by signature alone to byte-identical R-300 and R-301 parser bodies. Keep their limits and fixed flags, clear stale results on reselection, exit or clear. Refuse unknown, unsupported, malformed and read failures conservatively. No raw names or content in results, rendering, upload, storage, network or dependencies. Reuse both synthetic suites and test misleading names/MIME, cross-format races, truncation and oversize in Node simulated DOM. Compare modeled downloads and selections honestly with separate tools and R-304 hints. No native browser or uptake claim, decoding, sanitization or privacy assurance. Preserve R-227 and holds. No main, PR, Issue, Gemini, fees or new rights."
+  },
+  {
+    "id": "R-318",
+    "task": "Help people spot accidental disclosures in their own draft text before sharing. Only guides/R-318/{index.html,check.cjs,README.md} and ordinary ledger.",
+    "accept": "Standalone bilingual offline HTML for deliberately pasted plain text or one selected UTF-8 file up to 64 KiB. One explicit check for documented email-like strings, HTTP(S) URL userinfo, private key headers and common credential markers. Fixed categories and counts only in results, no excerpts, names or raw errors. Refuse invalid, empty or oversize input without partial scans. Clear and invalidate on edit, replacement and exit. No network, upload, storage, clipboard automation, model, dependencies or posting. Synthetic Node simulated DOM tests for hits, misses, false positives, malformed input, limits, stale reads, clear and no raw output. Compare one scan with manual pattern searches. Explain device traces, incomplete detection and independent consent review. No privacy, approval, native browser or adoption claim. Preserve existing tools, R-227 and holds. No main, PR, Issue, fees or new authority."
   }
 ]
