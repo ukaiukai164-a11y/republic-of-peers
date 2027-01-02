@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台帳の追記確認 · Ledger continuity</title>
+<style>body{font:1rem/1.6 system-ui;margin:3vh auto;padding:1rem;max-width:48rem;color:#153644;background:#f4f8fa}fieldset{background:white;border:1px solid #aac;border-radius:.6rem}label{display:block;margin:.7rem 0}input:not([type=checkbox]){display:block;width:100%;box-sizing:border-box;padding:.5rem}button{padding:.7rem;background:#155660;color:white;border:none;border-radius:.3rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
+<h1>台帳の追記確認 · Ledger continuity</h1>
+<p>公開ファイルのみ。別経路で確認した同じ時点の SHA-256 を入力。各1 MiBまで。<br>Public files only. Use independent hashes from one cut. 1 MiB each.</p>
+<fieldset><legend>対象 / Destination</legend>
+<label>queue.json <input id="q" type="file"></label>
+<label>Queue SHA-256 <input id="qp" autocomplete="off" spellcheck="false"></label>
+<label>events.jsonl <input id="e" type="file"></label>
+<label>Events SHA-256 <input id="ep" autocomplete="off" spellcheck="false"></label>
+<label>保管済みの照合値 / Retained v1 token <input id="old" autocomplete="off" spellcheck="false"></label>
+<label><input id="init" type="checkbox"> 初回のみ / Initialize without a prior token</label>
+<button id="go">照合 / Verify</button> <button id="clear">消去 / Clear</button></fieldset>
+<pre id="out" role="status"></pre>
+<p>BASE 初回・EXTENDED 追記・UNCHANGED 同一。成功時は v1 行を別に保存。HOLD なら中止。初期化で回避しないでください。</p>
+<p>Keep the v1 line separately. Stop on HOLD, including unsupported formats. Never reset to bypass failure.</p>
+<p>現時点の停止状態・権限・承認は不明です。Current stop status, authority, freshness and approval remain unknown.</p>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+function need(ok){if(!ok)throw Error()}
+const decode=b=>new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(b)
+async function hash(b){
+ return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')
+}
+// For the flat string-only schema, every member must contribute two string tokens.
+function parse(text,keys,array=false){
+ const data=JSON.parse(text), list=array?data:[data]
+ need(Array.isArray(list)&&list.length>0&&list.length<=(array?2048:1))
+ let n=0
+ for(let i=0;i<text.length;i++){
+  if(text[i]==='\\') i++
+  else if(text[i]==='"') n++
+ }
+ need(n===4*keys.length*list.length)
+ for(const r of list){
+  need(r&&Object.keys(r).join(',')===keys.join(','))
+  for(const k of keys){
+   const s=r[k]
+   need(typeof s==='string'&&s.length>0&&s.length<=1200&&s===s.trim()&&!/[^ -~–’ぐす上乙甲]/.test(s))
+  }
+ }
+ return data
+}
+function replay(q,e){
+ const a=decode(q),b=decode(e)
+ need(a.endsWith('\n]\n')&&b.endsWith('\n')&&!/[\r]/.test(a+b))
+ const tasks=parse(a,['id','task','accept'],true), states=new Map(), seen=new Set()
+ tasks.forEach(({id},i)=>{
+  need(id==='R-'+String(i+1).padStart(3,'0'))
+  states.set(id,{id,status:'ready',miss:0})
+ })
+ let last=0,active=null,until=0,count=0
+ for(const line of b.slice(0,-1).split('\n')){
+  need(++count<=4096)
+  const {at,id,event,run}=parse(line,['at','id','event','run','note'])
+  const now=Date.parse(at), t=states.get(id)
+  need(t&&/^20\d\d-/.test(at)&&now>=last&&new Date(now).toISOString().replace('.000Z','+00:00')===at)
+  last=now
+  if(active&&now>=until){
+   if(++active.miss>=2) active.status='stalled'
+   active=null
+  }
+  if(event==='claim'){
+   need(!active&&!seen.has(run)&&/^[a-f0-9]{16}$/.test(run))
+   need(Array.from(states.values()).find(x=>x.status==='ready')===t)
+   seen.add(run);active=t;t.run=run;until=now+5400000
+  }else if(event==='retry'){
+   need(!active&&['hold','stalled'].includes(t.status)&&run==='-')
+   t.status='ready';t.miss=0
+  }else{
+   need(active===t&&run===t.run&&['save','release','done','hold'].includes(event))
+   t.miss=0
+   if(event==='save') until=now+5400000
+   else{active=null;t.status=event==='release'?'ready':event}
+  }
+ }
+ return [tasks.length,count]
+}
+async function inspect(q,e){
+ const [n,m]=replay(q,e)
+ return ['v1',q.length,n,await hash(q),e.length,m,await hash(e)].join(':')
+}
+async function read(input){
+ const f=input.files[0]
+ need(input.files.length===1&&f.size>0&&f.size<=1048576)
+ const data=new Uint8Array(await f.arrayBuffer())
+ need(data.length===f.size)
+ return data
+}
+async function check(){
+ const prior=$('old').value,init=$('init').checked,p=$('qp').value,r=$('ep').value
+ need(init?prior==='':prior.startsWith('v1:')&&prior.length<=200)
+ const [q,e]=await Promise.all([read($('q')),read($('e'))])
+ need(await hash(q)===p&&await hash(e)===r)
+ const token=await inspect(q,e)
+ if(init)return 'BASE · replay OK\n'+token
+ const fields=prior.split(':'),i=Number(fields[1])-3,j=Number(fields[4])
+ need(i>0&&i<=q.length-3&&j>0&&j<=e.length)
+ const before=q.slice(0,i+3)
+ before.set([10,93,10],i)
+ need(await inspect(before,e.slice(0,j))===prior)
+ need(i===q.length-3||(q[i]===44&&q[i+1]===10&&+fields[2]<+token.split(':')[2]))
+ return (prior===token?'UNCHANGED':'EXTENDED')+' · prefix + replay OK\n'+token
+}
+let version=0
+function reset(){version++;$('out').textContent=''}
+const inputs=['q','e','qp','ep','old','init'].map($)
+for(const field of inputs)field.oninput=field.onchange=reset
+$('go').onclick=async()=>{
+ reset()
+ const v=version
+ let result='HOLD'
+ try{result=await check()}catch{}
+ if(v===version)$('out').textContent=result
+}
+$('clear').onclick=window.onpagehide=()=>{
+ reset()
+ for(const field of inputs)field.value=''
+ $('init').checked=false
+}
+</script></html>
