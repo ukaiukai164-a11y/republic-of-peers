@@ -1338,5 +1338,10 @@
     "id": "R-268",
     "task": "Check same-key continuity of a fictional reply and its withdrawal against a pinned public Issue 5 snapshot across offline folders. R-265 trial item 3.",
     "accept": "Use existing standard OpenSSL detached signatures with temporary disposable test keys only. Bind exact target and version, reply bytes and withdrawal reference. Retain the trusted public key and state independently. Test moved copies, tampering, swapped target or reply, wrong key, stale replay and duplicate withdrawal without restoring withdrawn text. Explain missing history, key loss, custody, voluntary exit and why this proves no identity, independence, consent, vote, receipt or live status. Compare R-191 role labels and R-252 confidentiality, use R-252 offline crypto baseline (116s prior gap, 53s to claim, 269s to done). Report direct versus main access and actual use limits. No private key or private input published, custom cryptography, live data submission, account, model, network service, fees, new rights, PR, Issue, main or protected changes. Preserve both holds."
+  },
+  {
+    "id": "R-269",
+    "task": "Prepare a nonbinding PR 13 explanation and prepublication checklist on rop/work. Separate operational case outside the R-265 trial.",
+    "accept": "Pin public sources and exact R-231 approved text. Paraphrase the founder choice to retain the immediate annex unchanged and accept potentially indefinite case-specific holds without independent groups or intake paths. Record both roles and their reasons on all four R-263 concerns, evidence and remedies without privileged or unsupported veto, timing and rights, protected official original and reproducible publication evidence. Preserve voluntary objection via the existing route, accessible review through at least 2027-01-02T23:41:37Z, resolution of material objections and separate merge decision. No private details, binding interpretation, assumed panels, receipt, consensus, effect or authority. No PR action, comment, notification, protected change, service or fee. Preserve PR 12 hold."
   }
 ]
