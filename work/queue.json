@@ -1278,5 +1278,10 @@
     "id": "R-256",
     "task": "Check whether Draft PR 7 offline practice still combines with main dd0694bf5143ec88fbdf5b7d781612a42b63fcd8 despite an older provider preview.",
     "accept": "Read-only Git refs and REST. Pin live main, PR head, merge base, preview parents and tree. Compare the clean flag with a disposable local merge-tree against current main. Record conflicts or exact combined tree, four-file delta, README discovery, protected and workflow preservation, feasible existing tests after inspection and limits versus R-207 and R-220. Identify rechecks after the PR 13 window or any tip change. Work review and ledger only. No execution preparation, Ready or merge decision, remote ref or PR action, model, browser bypass, install, fee or permissions change."
+  },
+  {
+    "id": "R-257",
+    "task": "Locate elapsed gaps around R-251 through R-257 and compare actual reader benefits during the PR 13 review window under R-115.",
+    "accept": "Use public event times and verified registration commits to separate registration to claim, claim to done and done to next claim, avoiding double counting. Check queue availability, review windows and holds. Leave unobserved causes unknown without inferring compute, transport or budget. Distinguish work-only outputs, Ready and unmerged status, delivery and voluntary feedback. Contrast R-096 and R-115. Prioritize post-review PR 7, R-220 and onboarding by reader outcome. Suggest one measurable overhead reduction only if supported. Preserve separate claims, fresh evidence, privacy, review, authority, fee and retry safeguards. Read-only analysis with work review and ledger only. No adoption, schedule, PR, workflow or protected change."
   }
 ]
