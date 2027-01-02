@@ -1693,5 +1693,10 @@
     "id": "R-339",
     "task": "Surface selected invisible Unicode controls in the offline R-335 draft review. Update only guides/R-335/{index.html,check.cjs,README.md} plus ordinary ledger. Preserve the pinned original edition.",
     "accept": "Keep existing bounded input, pattern, literal and diff functions. Count only in revised text, separately for bidi controls (061C, 200E-F, 202A-E, 2066-69), selected zero-width characters (200B-D, 2060) and FEFF. Fixed labels and counts only. Warn before optional literal diff reveal about misleading display in either draft and legitimate language or emoji uses. No normalization, automatic edits, maliciousness or privacy inference. Test synthetic pattern and literal misses, controls, ZWJ emoji, plain Unicode, bounds, stale reads, clear and old suites. No real data, network, storage, automatic copy or native use claim. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or new rights."
+  },
+  {
+    "id": "R-340",
+    "task": "Fix the offline privacy kit and catalogue delivery gap for Unicode draft review. Only guides/R-340/{privacy-v2.zip,kit.py}, guides/README.md and ordinary ledger.",
+    "accept": "Keep historical editions. Make pinned R-339 review the direct first choice and supply a local relative kit link with exact size and SHA-256. Build a reproducible flat stored ZIP twice with R-339 draft, exact prior comparator, image and signature pages, MIT, bilingual first steps and manifest. Verify bounded entries, pins and metadata before isolated unpack. Reject altered archive and existing destination. Test the actual unpacked pages against all four original harnesses including synthetic Unicode file input, optional reveal, stale reads and clear. Verify catalogue targets. No browser restriction bypass, real data, runtime network, native use, adoption or release claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees, settings or rights changes."
   }
 ]
