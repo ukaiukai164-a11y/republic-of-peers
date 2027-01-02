@@ -721,3 +721,4 @@
 {"at":"2027-01-02T15:48:40+00:00","id":"R-335","event":"claim","run":"dc98da448d86f20f","note":"started"}
 {"at":"2027-01-02T15:51:45+00:00","id":"R-335","event":"done","run":"dc98da448d86f20f","note":"R-335 simulated DOM passed 6 combinations, one revised file read, 10 refusals, 11 races, reveal and reset plus R-318/333/334 suites and 44 regressions. Synthetic only, no native UI or uptake claims."}
 {"at":"2027-01-02T15:54:20+00:00","id":"R-336","event":"claim","run":"681a8591d0d107fe","note":"started"}
+{"at":"2027-01-02T15:56:11+00:00","id":"R-336","event":"done","run":"681a8591d0d107fe","note":"R-336 retained prior links and added four offline choices. Verified 33 immutable Git targets and eight download sizes and digests, 44 regressions passed. No live download or native usage claim."}

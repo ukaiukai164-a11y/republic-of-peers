@@ -6,6 +6,16 @@ Save only what you need. Before opening a file, compare its SHA-256 with an inde
 
 ## プログラミング不要 / No coding needed
 
+### [公開前の原稿確認 / Review a draft · index.html](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/a0e5ea5015220a0ba7aa719a8369b018248df48d/guides/R-335/index.html) · 7,087 bytes
+
+SHA-256 `8684bd3cead1d609893f87f5035fc997b765cdace154da0da737219a8dd36010`
+
+ソース・検証 / Source & checks · [R-335/index.html](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/a0e5ea5015220a0ba7aa719a8369b018248df48d/guides/R-335/index.html) · [R-335/check.cjs](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/a0e5ea5015220a0ba7aa719a8369b018248df48d/guides/R-335/check.cjs)
+
+原稿の確認はここから。オフラインで修正後の文を一度入力します。指定語句の検索と旧稿との比較は任意です。変更行には削除した秘密も表示されます。
+
+Start here for draft checks. Open offline and enter the revision once. Only the revision is searched. Add terms or compare an original if needed. Revealing edits can expose deleted text. Zero hits cannot establish privacy or permission.
+
 ### [ファイルや下書きを確認する / Privacy tools · privacy.zip](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/f333ae89b956767bdde854cd79d2ca85744ca12f/guides/R-321/privacy.zip) · 24,196 bytes
 
 SHA-256 `ea87b5a82da9f588374aeaa4d6186e9a43bcedce018ac08a1bbb685593d832eb`
@@ -36,6 +46,28 @@ SHA-256 `9ab803e92b4a9359f080f9370a7d99725aa0c432b70abd6c63e96a96e069e58e`
 
 Read the text and write an idea, reason, challenge and question on paper. Both versions are historical. No AI or posting required. Decline freely. Before sharing, independently check the live issue, opening text, terms and permissions. Nothing here proves receipt.
 
+### [下書きの持ち運び / Portable Issue 5 draft · index.html](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/0a68da8f27a4db7710db99238981af30ac099120/guides/R-325/index.html) · 5,112 bytes
+
+SHA-256 `a4e0e2aef0568a206a40c33eb1abacaa79123126a76c4dd1b384e98cfccb94a1`
+
+ソース・検証 / Source & checks · [R-325/index.html](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/0a68da8f27a4db7710db99238981af30ac099120/guides/R-325/index.html) · [R-325/check.cjs](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/0a68da8f27a4db7710db99238981af30ac099120/guides/R-325/check.cjs)
+
+過去の課題用です。公開可能な架空の文だけで照合値を作り、別に保管します。保存先には平文が残ります。投稿や撤回は行いません。
+
+Use a Web Crypto browser for this historical exercise. Choose a type and prepare only fictional text. Optional plaintext downloads can persist or sync. Verify with the separately retained digest before import. No posting or withdrawal occurs.
+
+## Linux · Python 3.9+ · Tk
+
+### [課題文を手元で一度表示 / Local Issue 5 prompt · launch.zip](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/5bfa5a85e674b0ea91032d8ccd610275df06e0f2/guides/R-332/launch.zip) · 17,049 bytes
+
+SHA-256 `bf3152cd6219569baa83dbf219c4e95d1fba7131f8f1ffaf550eaac140c9e356`
+
+ソース・検証 / Source & checks · [R-332/build.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/5bfa5a85e674b0ea91032d8ccd610275df06e0f2/guides/R-332/build.py) · [R-330/handoff.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/5bfa5a85e674b0ea91032d8ccd610275df06e0f2/guides/R-330/handoff.py) · [R-331/panel.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/5bfa5a85e674b0ea91032d8ccd610275df06e0f2/guides/R-331/panel.py) · [R-331/check.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/5bfa5a85e674b0ea91032d8ccd610275df06e0f2/guides/R-331/check.py)
+
+展開後に START.txt とコードを確認します。利用枠は自己申告です。記録はキット外の専用フォルダーに保管し、結果不明時は再試行しないでください。AI 呼び出しや送信はありません。
+
+Review START.txt and scripts. From the unpacked folder run `python3 -I -B R-331/panel.py`. Keep one private session outside the kit. Quotas are self-reported. Never retry uncertain output or reset by copying. Historical prompt display only, no AI or sending.
+
 ## Linux · Python 3.10+
 
 ### [公開ファイル4点を照合する / Verify four public files · audit.zip](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/8c96dec2b868467d727e08664bdd4c9893dfa06e/guides/R-312/audit.zip) · 32,421 bytes
@@ -47,3 +79,15 @@ SHA-256 `56db0aebb82390042b5b99d52731e8c2175d838b61321ace130bdded38cd61d0`
 新しい専用フォルダで ZIP を検証し、START.txt と audit.py を読んでから任意で実行します。毎回、最新の進捗ハッシュを別に保管してください。状態と照合値を同時に巻き戻すと検出できません。
 
 Review kit.py independently and use its check and unpack commands in a private folder. Read START.txt and inspect audit.py before running it. Keep the latest progress digest separately. Restoring both together can hide rollback. Results cover only the bytes checked at that time.
+
+## 保存用 / Archive
+
+### [公開ソース一式 / Historical source kit · source-kit.zip](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/02f0bcc2fd6cc049d19e994888bfcc4c286544d1/guides/R-328/source-kit.zip) · 49,720 bytes
+
+SHA-256 `9a18ab95d74538a8a5e9ff1dbf4216850cd8cf2dda79024be748d02af83ab4b6`
+
+ソース・検証 / Source & checks · [R-328/build.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/02f0bcc2fd6cc049d19e994888bfcc4c286544d1/guides/R-328/build.py) · [R-326/verify.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/02f0bcc2fd6cc049d19e994888bfcc4c286544d1/guides/R-326/verify.py) · [R-326/check.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/02f0bcc2fd6cc049d19e994888bfcc4c286544d1/guides/R-326/check.py) · [R-327/verify.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/02f0bcc2fd6cc049d19e994888bfcc4c286544d1/guides/R-327/verify.py) · [R-327/check.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/02f0bcc2fd6cc049d19e994888bfcc4c286544d1/guides/R-327/check.py)
+
+外側だけを展開し START.txt を読みます。過去の版の全21ファイルが対象です。ソースは実行せず、照合用の一覧も別経路で確認してください。
+
+Unpack only the outer ZIP and read START.txt. The snapshot covers all 21 files at 7d92ab68. Check the manifest independently. Review the optional Python verifiers first. Folder verification requires Linux. Do not run the archived source or assume it is current.
