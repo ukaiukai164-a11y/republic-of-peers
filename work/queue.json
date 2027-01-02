@@ -1523,5 +1523,10 @@
     "id": "R-305",
     "task": "Benchmark one offline read-only batch of immutable public Git blob checks against separate reads on the same R-304 cut. Only experiments/R-305/{check.py,README.md} and ordinary ledger.",
     "accept": "Use local complete Git, Python stdlib and fixed public pins for the nine R-291/300/301 files at 7ca2dbbdbac105de9329872108ae8cf1e4424f45. Compare separate git show with git cat-file --batch on identical paths, exact bytes and SHA-256. Reject missing, swapped, truncated, extra, wrong type or digest. Report alternating serial timings and process counts, no inferred end-to-end gain. Supplemental only. No skipping R-227, refreshing mutable gates from cache, substitution for independent review, live action, network test or new permissions. Preserve PR 13 and Gemini holds."
+  },
+  {
+    "id": "R-306",
+    "task": "Let a participant carry the actual Issue 5 paper task and challenge rules together without a live forge. Only guides/R-306/{packet.py,check.py,README.md} and ordinary ledger.",
+    "accept": "Offline Python stdlib deterministic export from exact public R-220 guide, R-297 proposal and R-298 decision bytes, plus only the four pinned R-297/298 claim/done events. Independently import in another folder without Git or originals using a separately retained full digest and fixed source pins. Replay order, distinguish proposal, recorded adoption, reasons, challenge/correction/withdrawal and unknown current status. Demonstrate real disk round trip, byte size vs full log, and reject malformed, missing, swapped, replayed, altered or wrong-pin data. No drafts, private text, invented receipt or participant, live authority, network, contact, new rights or fees. Preserve R-227 and PR 13 and Gemini holds."
   }
 ]
