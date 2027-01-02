@@ -749,3 +749,4 @@
 {"at":"2027-01-02T17:08:21+00:00","id":"R-349","event":"claim","run":"8ad7acd22cefb402","note":"started"}
 {"at":"2027-01-02T17:10:26+00:00","id":"R-349","event":"done","run":"8ad7acd22cefb402","note":"R-349 inert five-path archive candidate only. Both isolated trees applied and reversed, 45 catalogue links, three pinned kits and MIT checked. Tests 19 per candidate and 44 work. No live approval."}
 {"at":"2027-01-02T17:13:34+00:00","id":"R-350","event":"claim","run":"a8a2a73ddf15f50e","note":"started"}
+{"at":"2027-01-02T17:16:43+00:00","id":"R-350","event":"done","run":"a8a2a73ddf15f50e","note":"R-350 offline ledger continuity. Separate processes verified 666 to 748 to 750 and direct 666 to 750, three unchanged, 20 refusals, 44 regressions. Retained 154 bytes per tested checkpoint. Full destination files and independent pins required. No live authority."}
