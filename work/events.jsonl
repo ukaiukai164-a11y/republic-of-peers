@@ -739,3 +739,4 @@
 {"at":"2027-01-02T16:41:55+00:00","id":"R-344","event":"claim","run":"90ad027915fd3553","note":"started"}
 {"at":"2027-01-02T16:43:53+00:00","id":"R-344","event":"done","run":"90ad027915fd3553","note":"R-344 JPEG copy. Synthetic Node simulated DOM: 3 exact subsets and 2 one-pixel copies, 5 URL revocations, 14 malformed or unsupported holds, oversize, read error, absent match, 2 stale reads, 44 regressions. Structural only, no decoding or native use claim."}
 {"at":"2027-01-02T16:46:12+00:00","id":"R-345","event":"claim","run":"33ad3a4239de2220","note":"started"}
+{"at":"2027-01-02T16:48:08+00:00","id":"R-345","event":"done","run":"33ad3a4239de2220","note":"R-345 pinned R343 and R344 simulated DOM Blobs. Pillow matched raw pixels and expected metadata for 7 PNG and 3 JPEG outputs. Oriented JPEG 5x9 COM-only vs 9x5 without Exif. Wrong pin and two pixel changes detected, 44 regressions. Synthetic only."}
