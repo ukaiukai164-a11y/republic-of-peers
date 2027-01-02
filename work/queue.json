@@ -1258,5 +1258,10 @@
     "id": "R-252",
     "task": "Measure whether standard OpenSSL CMS can support confidential prepublication review of a synthetic reply, addressing the missing R-242 return path.",
     "accept": "Work only. Use installed OpenSSL CMS AuthEnvelopedData AES-GCM and disposable local test keys in private temporary storage. Verify exact bounded UTF-8 roundtrip, size, rejection of wrong recipient or damaged input without releasing partial output, and containment of plaintext in simulated logs and errors. Require independent trusted source and case binding and replay checks before release. Separate confidentiality from runner identity, log integrity, key custody, public ciphertext retention and unknown cost. Record measured results or concrete hold and remaining live gates including shared spend. No retained keys or real data, network test, model, label, workflow, permission, infrastructure, PR or protected change. No live authorization."
+  },
+  {
+    "id": "R-253",
+    "task": "Make one offline UTF-8 text packet for reading the real PR 13 challenge and comparing both constitutions without GitHub access after acquisition.",
+    "accept": "Work only. Include exact separable main and candidate Constitution bytes, R-231 decision, R-251 guide and R-250 Ready snapshot with paths, commits, byte counts and SHA256. Distinguish approved immediate transition from effective law and live status. Provide no-code paper or text reading and private objection retention, skip and later recheck. Verify exact extraction across two local paths and detect changed and truncated copies against independent pins. Compare file counts, bytes and limits with R-251 links and R-211/R-228 portability. No implied authenticity from bundled hashes, fresh status, second channel, receipt or consent. No model, post, PR, main or candidate changes, new authority or merge decision. Preserve the full review window."
   }
 ]
