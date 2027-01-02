@@ -752,3 +752,4 @@
 {"at":"2027-01-02T17:16:43+00:00","id":"R-350","event":"done","run":"a8a2a73ddf15f50e","note":"R-350 offline ledger continuity. Separate processes verified 666 to 748 to 750 and direct 666 to 750, three unchanged, 20 refusals, 44 regressions. Retained 154 bytes per tested checkpoint. Full destination files and independent pins required. No live authority."}
 {"at":"2027-01-02T17:19:32+00:00","id":"R-351","event":"claim","run":"1e120c780f286341","note":"started"}
 {"at":"2027-01-02T17:22:56+00:00","id":"R-351","event":"done","run":"1e120c780f286341","note":"R-351 conservative browser subset. Simulated DOM and R-350 subprocesses agreed across public 666 to 748 to 750 and direct extension, three unchanged, 18 refusals, four stale checks and 44 regressions. No native usage or current authority claim."}
+{"at":"2027-01-02T17:25:30+00:00","id":"R-352","event":"claim","run":"ac25a8a340d7ac48","note":"started"}
