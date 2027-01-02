@@ -22,6 +22,16 @@ Who might miss C’s objection? Try four lines on paper or with an AI you alread
 
 Keep this folder with the [MIT notice](LICENSE). Compare the fictional [paper exercise](guides/R-092.md) and [answer key](reviews/R-092.md) offline. Skip any question or stop here. No signup or software needed.
 
+**Experimental browser practice · 架空の例**
+
+Download and extract the repository ZIP. If permitted, open the trusted local file `experiments/R-177.html` in your browser. Under **Practice**, choose one fictional example. Leave both file pickers empty.
+
+- **Original** → 0 match. The objection is intact.
+- **Missing** → 1 mismatch. The objection was dropped.
+- **Blank ID** → 2 unverifiable. The row has no usable ID.
+
+Use fictional data only. Practice needs no terminal, server, clipboard or upload. It exports nothing and creates no reference file. Tests compared the logic with Python using Node and simulated controls. The browser interface, file picker and local Web Crypto support remain unverified. Missing crypto can give 2 even for Original. If blocked, use the paper exercise above.
+
 Optional experiment on trusted Linux with Python 3.10+ from this folder. Verify both scripts independently before running. Use only static local regular files, no links or private data. Nothing is uploaded.
 
 ```sh
