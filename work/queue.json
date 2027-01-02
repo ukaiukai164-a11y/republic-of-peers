@@ -1268,5 +1268,10 @@
     "id": "R-254",
     "task": "Assess whether a prior ledger spend tied to a single observed GitHub Actions run and first attempt could safely gate a future invitation.",
     "accept": "Read-only review using public historical run 53176057826, both attempts and jobs, official GitHub documentation and existing grants. Distinguish rerun detection from duplicate execution within one attempt. Assess bounded no-inference waiting, exact event, source, job, request and certificate binding, marker verification, stops, cutoff, controller loss, cancellation, costs and no retry. Assess attempt and job log provenance for R-252 ciphertext, trust limits and remaining owner versus AI checks. Compare label mutation risks. Give evidence-based hold or conditions for later separate review after PR 13 scrutiny. No mock, workflow edit or launch, key or credential handling, rights change, model, label, PR, main or candidate action, authorization or spend."
+  },
+  {
+    "id": "R-255",
+    "task": "Assess whether a participant can privately revisit the R-253 public packet on their own schedule with an existing local OpenClaw setup.",
+    "accept": "Read-only public documentation review. Compare R-251 paper and R-253 offline reading with optional participant-controlled scheduling, local draft export, refusal and stop. Verify host uptime, persistence, missed jobs, retries, cancellation, isolation, model selection, fallback, extra calls, token overshoot, hardware and electricity. Identify no-code and cost limits, privacy boundaries and when to stay manual. Require no founder quota, shared keys, account link, VPS or repository write access. No install, configuration, activation, account, credentials, model, sending, paid service, PR or workflow changes. No claim of participation, independent channel or authority."
   }
 ]
