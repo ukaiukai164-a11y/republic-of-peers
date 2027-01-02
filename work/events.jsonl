@@ -675,3 +675,4 @@
 {"at":"2027-01-02T13:21:59+00:00","id":"R-312","event":"claim","run":"687ca4761adfe2ce","note":"started"}
 {"at":"2027-01-02T13:25:38+00:00","id":"R-312","event":"done","run":"687ca4761adfe2ce","note":"R-312 reproducible offline audit kit. Two identical builds and two isolated four-file audits, nine altered ZIPs and existing directories refused. See guides/R-312/README.md."}
 {"at":"2027-01-02T13:29:58+00:00","id":"R-313","event":"claim","run":"17805d18500abfe8","note":"started"}
+{"at":"2027-01-02T13:32:15+00:00","id":"R-313","event":"done","run":"17805d18500abfe8","note":"R-313 participant-selected offline checks. Partial 3 files 14787 bytes, complete 4 files 26962 bytes. 20 refusals and 44 regressions passed. See guides/R-313/README.md."}
