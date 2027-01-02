@@ -1553,5 +1553,10 @@
     "id": "R-311",
     "task": "Let a participant independently audit four fixed public files offline one at a time with durable local progress. Only guides/R-311/{audit.py,check.py,README.md} and ordinary ledger.",
     "accept": "Python stdlib in an owned private local folder. One explicit step checks at most one pinned R-306 issue5.txt or R-291/300/301 index.html against fixed byte lengths and SHA-256, never runs input. Locked atomic progress, separately retained latest state digest for resume, explicit terminal stop. Test actual separate-process disk restarts, exact files, bytes checked, wrong, missing, oversized and symlink inputs, corrupt or stale state and stop. Explain independent pins, rollback limits and historical checks only. No arbitrary commands, private data, live authority, schedule, network, model, outreach, PR/main, rights or fees. Preserve R-227, PR 13 and Gemini holds."
+  },
+  {
+    "id": "R-312",
+    "task": "Offer a single reproducible offline R-311 audit kit on work. Only guides/R-312/{audit.zip,kit.py,README.md} and ordinary ledger.",
+    "accept": "Python stdlib, bounded deterministic stored ZIP from fixed public allowlist at fa714774d1d7d3ca9be0b23bc1f953cc0d440ad0. Exact audit.py, issue5.txt, 291.html, 300.html, 301.html, LICENSE, short instructions and manifest only. Compare two builds and independently pinned bytes before extraction. Reject altered, oversized, duplicate, unknown, link and unsafe paths. Verify separate new private folders, run reviewed R-311 on real four files and rerun existing tests. Document trusted digest, manual review before execution, rollback limits, five to one payload acquisition model excluding verification, no uptake claim. No auto-run, private state, network, install, release, outreach, model, PR/main, rights, fees or timer. Preserve R-227, PR 13 and Gemini holds."
   }
 ]
