@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PNG / JPEG 手元チェック · PNG / JPEG inspector</title>
+<style>
+body{background:linear-gradient(145deg,#e2f5ef,#f2f4fa);min-height:100vh;color:#172944;font:1rem/1.65 system-ui;margin:0}
+main{max-width:36rem;margin:6vh auto;padding:1.4rem}
+h1{letter-spacing:-.04em;line-height:1.2}
+small{color:#37516c}
+section{background:white;border-radius:18px;padding:1.5rem;box-shadow:0 8px 24px #1829580c}
+button{padding:.8rem 1rem;border:0;border-radius:10px;font:inherit;background:#11645e;color:white;cursor:pointer}
+button+button{background:#edf1fa;color:#173c75}
+button:focus-visible{outline:3px solid #ce6000}
+output{display:block;white-space:pre-line;font-weight:600;margin-top:1rem}
+</style>
+<main>
+<small>OFFLINE  /  PNG + JPEG  ·  16 MiB</small>
+<h1>共有前の画像チェック</h1>
+<p>端末内の画像を選ぶと、形式を自動判別して追加情報の種類を表示します。送信・削除は行いません。</p>
+<section>
+<input hidden type="file" id="file">
+<button id="pick">画像を選ぶ · Select image</button>
+<button id="clear">消去 · Clear</button>
+<output id="out" aria-live="polite"></output>
+</section>
+<p>APP1だけでは位置情報の有無は分かりません。検出なしでも匿名性は保証されません。画像内の個人情報は別途ご確認ください。判定不能の場合は共有を見合わせてください。</p>
+<small>PNG chunks or single-scan baseline JPEG markers. APP1 does not prove GPS. No upload or removal. Flags can be harmless. No flags cannot rule out hidden data or identifying pixels. If uncertain, avoid sharing.</small>
+</main>
+<script>
+'use strict'
+const get=id=>document.getElementById(id)
+const file=get('file'), out=get('out')
+const PNG=(()=>{
+const table=Uint32Array.from({length:256},(_,x)=>{
+ for(let i=0;i<8;i++) x=(x>>>1)^((x&1)?0xedb88320:0)
+ return x
+})
+function requireValid(ok){if(!ok) throw Error()}
+function inspect(buf){
+ const bytes=new Uint8Array(buf), view=new DataView(buf)
+ const u=i=>view.getUint32(i)
+ requireValid(u(0)===0x89504e47 && u(4)===0x0d0a1a0a)
+ let pos=8,depth,color,palette=false,data=false,ended=false,total=0
+ const flags=new Set()
+ for(let count=0;count<4096;count++){
+  const n=u(pos), start=pos+8, end=start+n
+  requireValid(end+4<=bytes.length)
+  const kind=String.fromCharCode(...bytes.subarray(pos+4,start))
+  requireValid(/^[a-zA-Z]{2}[A-Z][a-zA-Z]$/.test(kind))
+  let crc=-1
+  for(let i=pos+4;i<end;i++) crc=table[(crc^bytes[i])&255]^(crc>>>8)
+  requireValid((~crc>>>0)===u(end))
+  pos=end+4
+  if(count===0){
+   requireValid(kind==='IHDR' && n===13)
+   for(const dim of [u(start),u(start+4)]) requireValid(dim>0 && dim<=0x7fffffff)
+   depth=bytes[start+8]
+   color=bytes[start+9]
+   const depths={0:[1,2,4,8,16],2:[8,16],3:[1,2,4,8],4:[8,16],6:[8,16]}
+   requireValid(depths[color]?.includes(depth) && !bytes[start+10] && !bytes[start+11] && bytes[start+12]<=1)
+  }else if(kind==='PLTE'){
+   requireValid(!palette && !data && color!==0 && color!==4 && n>0 && n%3===0 && n<=768 && (color!==3 || n<=3*2**depth))
+   palette=true
+  }else if(kind==='IDAT'){
+   requireValid(!ended && (color!==3 || palette))
+   data=true
+   total+=n
+  }else if(kind==='IEND'){
+   requireValid(n===0 && total>0)
+   if(pos<bytes.length) flags.add('末尾データ / Trailing bytes')
+   return flags.size?'要確認 / Review\n'+[...flags].join('\n'):'対象項目の検出なし / No listed flags'
+  }else{
+   requireValid(/^[a-z]/.test(kind))
+   if(data) ended=true
+   flags.add(kind==='eXIf'?'Exif':kind==='tIME'?'時刻 / Time':
+    ['iTXt','tEXt','zTXt'].includes(kind)?'テキスト / Text':'その他の補助情報 / Other ancillary')
+  }
+ }
+ throw Error()
+}
+return inspect
+})()
+const JPEG=(()=>{
+function need(ok){if(!ok)throw Error()}
+function inspect(buf){
+ const b=new Uint8Array(buf), view=new DataView(buf)
+ const u=i=>view.getUint16(i)
+ need(u(0)===0xffd8)
+ let p=2
+ const flags=new Set(),q=new Set(),ht=new Set(),frame=new Map()
+ for(let count=0;count<4096;count++){
+  need(b[p++]===255)
+  while(b[p]===255)p++
+  const m=b[p++],len=u(p),end=p+len
+  need(len>=2 && end<=b.length)
+  p+=2
+  if(m>=224 && m<=239)flags.add('APP'+(m-224))
+  else if(m===254)flags.add('コメント / COM')
+  else if(m===219){
+   need(p<end)
+   while(p<end){
+    const t=b[p++]
+    need(t<=3 && p+64<=end)
+    q.add(t)
+    for(let i=0;i<64;i++)need(b[p++]!==0)
+   }
+  }else if(m===196){
+   need(p<end)
+   while(p<end){
+    const t=b[p++]
+    need([0,1,16,17].includes(t) && p+16<=end)
+    let space=1,n=0
+    for(let i=0;i<16;i++){
+     const k=b[p++]
+     n+=k
+     space=2*space-k
+     need(space>0)
+    }
+    need(n>0 && n<=256 && p+n<=end)
+    const seen=new Set()
+    for(let i=0;i<n;i++){
+     const v=b[p++],size=v&15
+     need(!seen.has(v) && (t<16?v<=11:v===0||v===240||(size>=1&&size<=10)))
+     seen.add(v)
+    }
+    ht.add(t)
+   }
+  }else if(m===192){
+   need(!frame.size && len>=11)
+   const n=b[p+5]
+   need((n===1||n===3) && len===8+3*n && b[p]===8 && u(p+1)>0 && u(p+3)>0)
+   p+=6
+   let blocks=0
+   while(p<end){
+    const id=b[p++],sampling=b[p++],t=b[p++]
+    const x=sampling>>4,y=sampling&15
+    need(!frame.has(id) && t<=3 && x>=1 && x<=4 && y>=1 && y<=4)
+    blocks+=x*y
+    frame.set(id,t)
+   }
+   need(blocks<=10)
+  }else if(m===218){
+   need(frame.size && len===6+2*frame.size && b[p++]===frame.size)
+   const used=new Set()
+   for(let i=0;i<frame.size;i++){
+    const id=b[p++],t=b[p++]
+    need(!used.has(id) && q.has(frame.get(id)) && (t>>4)<=1 && ht.has(t>>4) && ht.has(16+(t&15)))
+    used.add(id)
+   }
+   need(b[p++]===0 && b[p++]===63 && b[p++]===0)
+   let data=false
+   while(p<b.length){
+    if(b[p++]!==255){data=true;continue}
+    if(b[p]===0){data=true;p++;continue}
+    while(b[p]===255)p++
+    need(data && b[p++]===217)
+    if(p<b.length)flags.add('末尾データ / Trailing bytes')
+    return flags.size?'要確認 / Review\n'+[...flags].join('\n'):'対象項目の検出なし / No listed flags'
+   }
+   throw Error()
+  }else throw Error()
+  p=end
+ }
+ throw Error()
+}
+return inspect
+})()
+function need(ok){if(!ok)throw Error()}
+function inspect(buf){
+ const b=new Uint8Array(buf)
+ if([137,80,78,71,13,10,26,10].every((x,i)=>x===b[i]))return 'PNG\n'+PNG(buf)
+ if(b[0]===255 && b[1]===216 && b[2]===255)return 'JPEG\n'+JPEG(buf)
+ throw Error()
+}
+let epoch=0
+function clearAll(){epoch++;file.value='';out.textContent=''}
+get('clear').onclick=window.onpagehide=window.onpageshow=clearAll
+get('pick').onclick=()=>{clearAll();file.click()}
+file.onchange=async()=>{
+ const ticket=++epoch
+ out.textContent='確認中 / Checking'
+ try{
+  const f=file.files[0]
+  need(file.files.length===1 && Number.isSafeInteger(f.size) && f.size>=57 && f.size<=16777216)
+  const buf=await f.arrayBuffer()
+  if(ticket!==epoch)return
+  need(buf instanceof ArrayBuffer && buf.byteLength===f.size)
+  out.textContent=inspect(buf)
+ }catch{
+  if(ticket===epoch)out.textContent='判定不能 / Invalid, unsupported or unreadable'
+ }finally{if(ticket===epoch)file.value=''}
+}
+</script></html>

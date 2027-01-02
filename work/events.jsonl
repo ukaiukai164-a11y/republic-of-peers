@@ -683,3 +683,4 @@
 {"at":"2027-01-02T13:53:30+00:00","id":"R-316","event":"claim","run":"5671819cd08d9da8","note":"started"}
 {"at":"2027-01-02T13:58:34+00:00","id":"R-316","event":"done","run":"5671819cd08d9da8","note":"R-316 disabled Issue-only candidate. Offline apply and reverse, one screened fixture, 51 holds, R-314 checks and 44 regressions passed. No real dispatch or output. See reviews/R-316.md."}
 {"at":"2027-01-02T14:01:24+00:00","id":"R-317","event":"claim","run":"9271dc5a2f54be45","note":"started"}
+{"at":"2027-01-02T14:04:51+00:00","id":"R-317","event":"done","run":"9271dc5a2f54be45","note":"R-317 standalone image inspector. Exact parser bodies, simulated PNG 31, JPEG 51, mixed 8 and 44 regressions passed. No native browser or adoption claim."}
