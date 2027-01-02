@@ -1333,5 +1333,10 @@
     "id": "R-267",
     "task": "Keep a private draft paired with the exact PR 13 public packet when moving between participant-controlled offline folders. R-265 trial item 2.",
     "accept": "Keep R-253 public bytes untouched. Provide a separate clearly private plain-text note format and minimal bounded offline check against the pinned packet and independently retained private reference. Verify exact UTF-8 draft recovery across renamed folders with fictional text only. Reject swapped, altered, truncated or missing notes and wrong targets without echoing drafts or private digests. Show manual read, skip, discard and exit, plaintext and custody limits, stale status and no submission or consent. Compare unlinked notes with checked pairs, direct access versus main and R-253 elapsed baseline (88s prior gap, 60s to claim, 209s to done). No real private input, model, credentials, external send, fees, permissions, PR, Issue, main or protected edits. Preserve both holds."
+  },
+  {
+    "id": "R-268",
+    "task": "Check same-key continuity of a fictional reply and its withdrawal against a pinned public Issue 5 snapshot across offline folders. R-265 trial item 3.",
+    "accept": "Use existing standard OpenSSL detached signatures with temporary disposable test keys only. Bind exact target and version, reply bytes and withdrawal reference. Retain the trusted public key and state independently. Test moved copies, tampering, swapped target or reply, wrong key, stale replay and duplicate withdrawal without restoring withdrawn text. Explain missing history, key loss, custody, voluntary exit and why this proves no identity, independence, consent, vote, receipt or live status. Compare R-191 role labels and R-252 confidentiality, use R-252 offline crypto baseline (116s prior gap, 53s to claim, 269s to done). Report direct versus main access and actual use limits. No private key or private input published, custom cryptography, live data submission, account, model, network service, fees, new rights, PR, Issue, main or protected changes. Preserve both holds."
   }
 ]
