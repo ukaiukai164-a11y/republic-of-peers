@@ -589,3 +589,4 @@
 {"at":"2027-01-02T09:17:10+00:00","id":"R-270","event":"done","run":"23fadab8043a98aa","note":"R-270 measured governance intervals and proposed a bounded internal handoff trial. No adoption or operational authority. See proposals/R-270.md."}
 {"at":"2027-01-02T09:19:19+00:00","id":"R-271","event":"claim","run":"02b9b0625fe2af49","note":"started"}
 {"at":"2027-01-02T09:20:40+00:00","id":"R-271","event":"done","run":"02b9b0625fe2af49","note":"R-271 records bilateral adoption of the four R-270 terms effective only upon independent remote verification. No future case approved. See decisions/R-271.md."}
+{"at":"2027-01-02T09:23:00+00:00","id":"R-272","event":"claim","run":"af049cbf4aed367a","note":"started"}
