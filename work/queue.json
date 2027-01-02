@@ -1498,5 +1498,10 @@
     "id": "R-300",
     "task": "Build a standalone offline PNG chunk privacy checker for local use before sharing. Only guides/R-300/{index.html,check.cjs,README.md} and ordinary ledger.",
     "accept": "Bound file size before read and chunk count. Check PNG signature, chunk framing, types, CRC and supported critical structure. Report only fixed flags for eXIf, tEXt/zTXt/iTXt, tIME, other ancillary including unknown, and bytes after IEND. Separate no detected flags from invalid or unsupported. No decoding, rendering, filenames in results, raw data or error display, uploads, app storage, dependencies or network. Clear and suppress stale reads. Test synthetic CRC-valid fixtures, malformed, oversized, truncated, trailing, unknown and race cases with Node simulated DOM. Explain structural limits, pixels, steganography and OS traces. No sanitization, safety or anonymity claim, browser bypass, install, deployment, PR/main, outreach, Gemini, fees or new rights. Preserve R-227 and existing holds."
+  },
+  {
+    "id": "R-301",
+    "task": "Build a standalone offline JPEG marker privacy checker for local use before sharing. Only guides/R-301/{index.html,check.cjs,README.md} and ordinary ledger.",
+    "accept": "Bound size before reading and cap segment count. Support a documented single-scan baseline SOF0 subset with checked SOI, lengths, frame and scan fields, table references, entropy byte stuffing and EOI. Refuse restart, progressive, malformed or unsupported structures separately from no listed flags. Flag APP0 through APP15, COM and trailing bytes without inferring GPS. No decoding, rendering, names in results, payload display, raw errors, network, storage or dependencies. Clear and suppress stale reads. Node simulated DOM tests with self-contained synthetic markers and minimal JPEG, stuffing, truncation, limits, flags and races. Explain structural limits, hidden data, pixels and OS traces. No full conformance, sanitization or safety claim. Preserve R-227, PR 13 and Gemini holds. No browser bypass, installation, deployment, live PR/main, outreach, fees or new rights."
   }
 ]
