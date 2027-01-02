@@ -1678,5 +1678,10 @@
     "id": "R-336",
     "task": "Extend the existing bilingual offline download catalogue in guides/README.md only plus ordinary ledger. Add R-335 integrated draft review, R-325 portable plaintext draft, R-332 local prompt panel kit and R-328 historical source kit.",
     "accept": "Preserve four prior downloads, immutable links, limitations and pinned R-323 edition. Give concise first steps and requirements, revised-only searches, explicit plaintext risk, local display without AI or sending, independent digest trust and historical limits. Verify immutable direct links, byte sizes, SHA-256, Git blobs and source/test references against trusted local objects. No native, uptake, release or current authority claims. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fee or rights changes."
+  },
+  {
+    "id": "R-337",
+    "task": "Verify a historical Issue 5 R-325 draft and optional separately signed revocation pointer together offline. Only guides/R-337/{index.html,check.cjs,README.md} plus ordinary ledger.",
+    "accept": "Verify-only WebCrypto Ed25519 using the same independently pinned raw public key for both exact byte signatures. Require full trusted draft SHA-256 and unchanged canonical R-325 snapshot, type and text rules. Bounded canonical revocation binds target and exact draft digest with no free text. Missing revocation means status unknown, partial or invalid evidence holds. No raw output, network, storage, signing or private key entry. Clear and invalidate stale results. Synthetic ephemeral tests for valid pair, absent, wrong key, signature, pin, target, hash, malformed and noncanonical cases. No claims of identity, vote, consent, receipt, live withdrawal, protocol adoption or actual use. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or new rights."
   }
 ]
