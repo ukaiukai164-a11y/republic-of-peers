@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R-278 • Local archive</title>
+<style>
+body{background:#f3f4ee;color:#152e32;font:17px/1.6 system-ui;max-width:48rem;margin:auto;padding:4vw}
+main,pre{background:white;padding:1.2rem;border-radius:12px}
+small{color:#146454;letter-spacing:.12em}h1{line-height:1.1}
+input,button,select{padding:.65rem;font:inherit;border:1px solid #567;border-radius:6px;margin:.35rem 0}
+input{width:100%;box-sizing:border-box}button{background:#145649;color:white;cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:65vh;overflow:auto;font:inherit}
+</style>
+<small>REPUBLIC OF PEERS / R-278</small>
+<h1>Read a historical copy</h1>
+<p>公開記録の照合 · Local only. Never select private data. Close this page to decline. A matching digest cannot establish origin, present status or authority.</p>
+<main>
+<label>1 · Trusted SHA-256 from a separate source<input id="pin" autocomplete="off" spellcheck="false"></label>
+<input type="file" id="file" hidden>
+<button id="pick">2 · Choose public snapshot.json</button>
+<button id="verify">3 · Verify</button>
+<button id="clear">Clear / 消去</button>
+<p id="status" role="status"></p>
+<select id="view" aria-label="Historical text" disabled>
+<option value="board">277 task states</option>
+<option value="effective">Constitution then in effect</option>
+<option value="candidate">Approved candidate · not in force</option>
+<option value="approval">Approval record</option>
+<option value="proposal">R-277 proposal</option>
+<option value="decision">R-277 decision</option>
+<option value="queue">Queue</option>
+<option value="events">Event log</option>
+</select>
+</main>
+<pre hidden tabindex="0" id="out"></pre>
+<script>
+'use strict'
+const get=id=>document.getElementById(id)
+const pin=get('pin'), file=get('file'), view=get('view'), out=get('out'), msg=get('status')
+const edition='72fdc74ce157d1cd0ce2888c78419eab045aa4d4503b150f29e7b4b733b2d453'
+const keys=['effective','candidate','approval','proposal','decision','queue','events']
+function requireOK(ok){if(!ok) throw Error()}
+async function hash(bytes){
+  const digest=await crypto.subtle.digest('SHA-256',bytes)
+  return Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('')
+}
+function replay(files){
+  const states=new Map(JSON.parse(files.queue).map(t=>[t.id,'ready']))
+  const rows=files.events.trimEnd().split('\n')
+  requireOK(states.size===277 && rows.length===606)
+  let prev=0, active=null
+  for(const line of rows){
+    const {id,event,at,run}=JSON.parse(line)
+    const now=Date.parse(at), who=id+'/'+run
+    requireOK(now>=prev && states.has(id))
+    if(now-prev>=5400000) active=null
+    prev=now
+    if(event==='claim'){
+      requireOK(!active && states.get(id)==='ready')
+      active=who
+    }else if(event==='retry'){
+      requireOK(states.get(id)==='hold')
+      states.set(id,'ready')
+    }else{
+      requireOK(active===who && ['save','release','done','hold'].includes(event))
+      if(event!=='save'){
+        states.set(id,event==='release'?'ready':event)
+        active=null
+      }
+    }
+  }
+  const held=[...states].filter(([,s])=>s==='hold').map(([id])=>id).sort()
+  requireOK(!active && held.join()==='R-226,R-230,R-235' && [...states.values()].filter(s=>s==='done').length===274)
+  return JSON.stringify(Object.fromEntries(states),null,2)+'\n'
+}
+let generation=0, verified=null
+function reset(){
+  generation++
+  verified=null
+  view.disabled=true
+  view.value='board'
+  out.hidden=true
+  out.textContent=msg.textContent=''
+}
+function clearAll(){reset(); pin.value=file.value=''}
+get('clear').onclick=window.onpagehide=clearAll
+pin.oninput=reset
+get('pick').onclick=()=>{reset();file.value='';file.click()}
+file.onchange=()=>{reset();if(file.files.length===1)msg.textContent='File selected.'}
+view.onchange=()=>{
+  out.textContent=verified && Object.hasOwn(verified,view.value)?verified[view.value]:''
+  out.hidden=!out.textContent
+}
+get('verify').onclick=async()=>{
+  reset()
+  const token=generation
+  try{
+    const f=file.files[0]
+    requireOK(pin.value.toLowerCase()===edition && file.files.length===1 && f.size===490583)
+    msg.textContent='Checking…'
+    const raw=await f.arrayBuffer()
+    requireOK(token===generation && raw.byteLength===490583 && await hash(raw)===edition)
+    const doc=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw))
+    requireOK(Object.keys(doc.sources).length===7)
+    const texts=Object.create(null)
+    for(const key of keys){
+      const src=doc.sources[key]
+      const bytes=new TextEncoder().encode(texts[key]=src.lines.join(''))
+      requireOK(bytes.length<=490583 && await hash(bytes)===src.sha256)
+    }
+    texts.board=replay(texts)
+    const pr=doc.observations['13']
+    requireOK(doc.observations['12'].mergeOrPreview===doc.main && !pr.merged && pr.base!==doc.main)
+    if(token!==generation)return
+    verified=texts
+    view.disabled=false
+    msg.textContent='Verified R-278 · 2 Jan 2027 UTC. 09:57:57 ledger · 606 events, 274 done, held R-226, R-230, R-235. 10:01 observation · PR 12 merged, PR 13 open with stale preview. Candidate not in force.'
+    view.onchange()
+  }catch{
+    if(token===generation){reset();msg.textContent='Cannot verify. Check the public edition, digest and browser support.'}
+  }
+}
+clearAll()
+</script></html>
