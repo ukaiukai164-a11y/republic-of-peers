@@ -1463,5 +1463,10 @@
     "id": "R-293",
     "task": "Assess whether a fixed-name public GitHub Actions artifact could prevent duplicate consumption within one authorized run before inference. Read-only feasibility review in reviews/R-293.md plus ordinary ledger.",
     "accept": "Compare R-254 alternatives using pinned upload-artifact source, official documentation and existing authorized public metadata only. Distinguish duplicate-name rejection from atomic creation, job and attempt binding, reruns, deletion, retention, retries, runtime scope and costs. Specify a bounded fail-closed design, independent prior spend and dispatch checks, remaining evidence or minimal owner decision. Keep private return and consent separate under R-242. No logs, secrets, uploads, runs, labels, PRs, model calls, fees, settings, rights or workflow changes. Preserve R-227, PR 13 review and Gemini hold."
+  },
+  {
+    "id": "R-294",
+    "task": "Build an offline stdlib GenerateContent parser candidate and separate pre-send and publication checks using R-238/239/240 evidence. Only experiments/R-294/response.py, check.py and README.md plus ordinary ledger.",
+    "accept": "Reproduce first-part loss, thought leakage, blank and mention defects on synthetic fixtures. Allow known inert metadata and exactly one unblocked STOP answer. Preserve ordered visible UTF-8 bytes and digest for authorized private review only, excluding thoughts and signatures. Reject duplicate keys, malformed, oversized, unknown, mixed or tool parts, controls, mentions and credential-like text across parts. No raw logging. Test both PAUSE paths, event, attempt, pinned request and scope, freshness, free-only consent, replay, drift and revocation. Hold without verified shared consumption. Separately require fresh independent review and approval of exact response and destination. State private handoff and cross-route limits. Synthetic tests only, no live grant, payload expansion, workflow edit, model, label, rerun, post, PR, fee or rights change. Preserve R-227, PR 13 review and Gemini hold."
   }
 ]
