@@ -1508,5 +1508,10 @@
     "id": "R-302",
     "task": "Prepare a single inert main candidate for finding and using the two offline image privacy inspectors. Only proposals/R-302.patch, reviews/R-302.md and ordinary ledger on work.",
     "accept": "Reconstruct 7d92ab68d73c2c119d2087dfefc863af4f2f317e locally. Add one bilingual README entry with relative links, limits and no anonymity claim plus only the six unchanged guides/R-300 and R-301 files at a9eeb432f3784c629cc63cdc3f7a8594f2fdcac4. Verify paths, modes, hashes, tree, reverse recovery, isolated 31 and 51 simulated verdict tests and regression. Compare modeled discovery with current main. Check R-292 and R-299 compatibility separately offline, report overlaps and exclude both from delivery. No browser or uptake claim, deployment, PR/main or new ref, outreach, package, fee or authority. Preserve R-227, PR 13 review and Gemini hold."
+  },
+  {
+    "id": "R-303",
+    "task": "Prepare a standalone README-only alternative superseding the R-292 candidate on main 7d92ab68d73c2c119d2087dfefc863af4f2f317e. Only inert proposals/R-303.patch, reviews/R-303.md and ordinary ledger on work.",
+    "accept": "One concise bilingual entry linking the real Issue 5 paper question and pinned R-298 handling decision. Preserve voluntary offline practice, optional authorized public fictional input, privacy, reasons, challenge, correction and withdrawal limits. No promised receipt, publication, erasure, reply, vote or inferred participation. Verify dated public target evidence, exact pins, paths, tree, reverse and regression. Compare modeled discovery with main and R-292. Check R-299 and R-302 separately offline without incorporating either. No actual intake, outreach, schedule, PR/main/ref action, new rights or fees. Preserve R-227, PR 13 review and Gemini hold."
   }
 ]
