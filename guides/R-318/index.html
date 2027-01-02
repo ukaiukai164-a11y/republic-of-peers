@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>下書きの確認 · Draft check</title>
+<style>
+body{margin:0;background:#f4f3ec;color:#182f37;font:1rem/1.6 system-ui}
+main{max-width:40rem;margin:5vh auto;padding:1.25rem}
+small{color:#365860}h1{line-height:1.25;letter-spacing:-.035em}
+section{border:1px solid #d6dad6;border-radius:1rem;background:white;padding:1.3rem}
+textarea{display:block;box-sizing:border-box;width:100%;margin:.5rem 0 1rem;padding:.8rem;border:1px solid #819b99;border-radius:.5rem;font:inherit;resize:vertical}
+button{font:inherit;cursor:pointer;padding:.6rem .9rem;background:#e8efee;border:none;color:#104744;border-radius:.5rem;margin:.2rem 0}
+#scan{background:#075952;color:white}
+:focus-visible{outline:3px solid #cb611b;outline-offset:2px}
+output{display:block;white-space:pre-line;font-weight:600;margin-top:1rem}
+</style>
+<main>
+<small>OFFLINE &nbsp; / &nbsp; UTF-8 &nbsp; · &nbsp; 64 KiB</small>
+<h1>公開前の確認 · Draft check</h1>
+<p>下書きを貼り付けるか、端末内のファイルを選択します。入力を切り替えると前の内容は消えます。</p>
+<p lang="en">Paste your draft or choose one local file. Switching replaces the previous input. Check counts only. No upload or posting.</p>
+<section>
+<label for="draft">下書き · Plain text</label>
+<textarea id="draft" rows="6" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+<input type="file" id="file" hidden>
+<button id="pick">ファイル · File</button>
+<button id="scan">確認 · Check</button>
+<button id="clear">消去 · Clear</button>
+<output id="out" aria-live="polite"></output>
+</section>
+<p>誤検出や見落としがあります。0件でも安全は保証されません。内容と公開の同意を別途確認してください。</p>
+<small lang="en">Limited patterns can miss sensitive material and flag harmless examples. Review the original and consent separately. Use a trusted offline device. Clipboard, extensions and system traces may remain after Clear.</small>
+</main>
+<script>
+'use strict'
+const get=id=>document.getElementById(id)
+const draft=get('draft'),file=get('file'),out=get('out'),limit=65536
+const rules=[
+ ['メール形式 / Email',/[a-z0-9._%+-]{1,64}@[a-z0-9.-]{1,253}\.[a-z]{2,63}\b/gi],
+ ['URL利用者情報 / URL userinfo',/https?:\/\/[^\s/?#@]{1,512}@[^\s/?#@]/gi],
+ ['秘密鍵ヘッダー / Key header',/-----BEGIN (?:(?:RSA|EC|DSA|OPENSSH|ENCRYPTED) )?PRIVATE KEY-----/g],
+ ['認証の目印 / Credential marker',/\b(?:(?:api[_-]?key|access_token|password)[ \t]*[:=]|bearer[ \t]+\S|ghp_|github_pat_)/gi]
+]
+let epoch=0
+function invalidate(){epoch++;out.textContent=''}
+function clear(){invalidate();draft.value='';file.value=''}
+get('clear').onclick=window.onpagehide=window.onpageshow=clear
+draft.oninput=()=>{invalidate();file.value=''}
+get('pick').onclick=()=>{invalidate();file.click()}
+file.onchange=()=>{
+ invalidate()
+ if(file.files.length){draft.value='';out.textContent='選択済み / File selected'}
+}
+function need(ok){if(!ok)throw Error()}
+get('scan').onclick=async()=>{
+ const ticket=++epoch
+ out.textContent='確認中 / Checking'
+ try{
+  let text=draft.value
+  if(file.files.length){
+   const f=file.files[0]
+   need(!text && file.files.length===1 && Number.isSafeInteger(f.size) && f.size>0 && f.size<=limit)
+   const buf=await f.arrayBuffer()
+   if(ticket!==epoch)return
+   need(buf instanceof ArrayBuffer && buf.byteLength===f.size)
+   text=new TextDecoder('utf-8',{fatal:true}).decode(buf)
+  }
+  need(text.length<=limit && text.trim() && !/[\0\uD800-\uDFFF]/u.test(text))
+  need(new TextEncoder().encode(text).length<=limit)
+  out.textContent=rules.map(([label,re])=>label+'  '+(text.match(re)||[]).length).join('\n')
+ }catch{
+  if(ticket===epoch)out.textContent='確認不能 / Check input, encoding and size'
+ }
+}
+</script></html>
