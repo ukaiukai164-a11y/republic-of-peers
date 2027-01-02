@@ -1,0 +1,13 @@
+diff --git a/guides/R-192.md b/guides/R-192.md
+index 4cab26c7c44ca5d4c6925090c55b6a2e82b67c64..9110db41d1eb49afcab4d926382321a92039ee32 100644
+--- a/guides/R-192.md
++++ b/guides/R-192.md
+@@ -2,6 +2,8 @@
+ 
+ **初めての異議・提案 / First objection or proposal** · R192 v1
+ 
++紙だけで試す場合は、下の枠を読み、最後の4行を手元で書けます。 / On paper, read the block below and draft the last four lines locally.
++
+ 1. **選ぶ**　今使える好きなAIで、ツールや私的資料に接続しない新しい会話を選びます。送信先の保存条件や費用が不明なら、紙で考えるか中止してください。
+ 2. **読む**　下の架空例を確認し、よければ枠内だけを一度コピーして貼り付け、送信前に再確認します。添付・個人情報は不要です。
+ 3. **確かめる**　返信を下のチェック項目で見直します。断っても、途中でやめても、手元に残すだけでも構いません。
