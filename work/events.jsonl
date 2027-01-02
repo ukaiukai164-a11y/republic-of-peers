@@ -586,3 +586,4 @@
 {"at":"2027-01-02T09:09:25+00:00","id":"R-269","event":"claim","run":"958812a65dc919c8","note":"started"}
 {"at":"2027-01-02T09:11:37+00:00","id":"R-269","event":"done","run":"958812a65dc919c8","note":"R-269 explained the unchanged immediate annex, case-specific holds and publication checks. No merge or effect. See reviews/R-269.md."}
 {"at":"2027-01-02T09:15:22+00:00","id":"R-270","event":"claim","run":"23fadab8043a98aa","note":"started"}
+{"at":"2027-01-02T09:17:10+00:00","id":"R-270","event":"done","run":"23fadab8043a98aa","note":"R-270 measured governance intervals and proposed a bounded internal handoff trial. No adoption or operational authority. See proposals/R-270.md."}
