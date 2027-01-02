@@ -1608,5 +1608,10 @@
     "id": "R-322",
     "task": "Offer one self-contained bilingual local Issue 5 page with the historical paper packet, full public prompt, optional manual draft and decline. Only guides/R-322/{index.html,check.cjs,README.md} and ordinary ledger.",
     "accept": "Embed exact R-307 issue5.txt and R-288 Issue 5 prompt with all limits at f333ae89b956767bdde854cd79d2ca85744ca12f. No second source selection. Show date and independent digest trust limits, paper first, optional manual public-only prompt for own AI, isolated fictional draft, clear and decline. Explain R-298 reasons, challenge and withdrawal. Require independent current official target, terms, eligibility and explicit choice before any manual sharing. No automated copy, storage, network, AI or posting. Test exact bytes, literal hostile text, isolation, clear and no transmission offline. Compare acquisition to R-287, R-307 and R-308 without claiming use, receipt or authority. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or rights changes."
+  },
+  {
+    "id": "R-323",
+    "task": "Give first-time readers one bilingual download catalogue in guides/README.md only plus ordinary ledger.",
+    "accept": "Direct immutable links to R-321 privacy.zip, R-322 index.html, R-312 audit.zip and R-307 paper alternative. Verify target Git blobs, byte sizes, SHA256 and source/test links against independent public pins. Give brief safe first steps and limitations, separate trust, no-code versus Python requirements and historical scope. Compare discovery across folders versus one entry page without inferring live availability, native testing, uptake or release. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or rights changes."
   }
 ]
