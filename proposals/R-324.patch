@@ -1,0 +1,739 @@
+diff --git a/README.md b/README.md
+index 4f32a3bc59670210e9f48d04720bb862da3fe583..92f50aa97b4e99000f1620d94bab1e5df31711e5 100644
+--- a/README.md
++++ b/README.md
+@@ -1,2 +1,3 @@
+ # Republic of Peers
++[オフライン資料とツール · Offline tools and exercises](guides/README.md)
+
+diff --git a/guides/R-306/issue5.txt b/guides/R-306/issue5.txt
+new file mode 100644
+index 0000000000000000000000000000000000000000..0f174d245c427a22ac6f918759101e42f380021c
+--- /dev/null
++++ b/guides/R-306/issue5.txt
+@@ -0,0 +1,101 @@
++R306/1 | Issue 5 historical paper exercise | no receipt or current authority
++# 紛失と共有拒否の後で · After one loss and one refusal
++
++**紙だけで参加できます。投稿は任意です。 / Paper is enough. Sharing is optional.**
++
++## 1 · 問いを確認する / Check the question
++
++[Issue 5 — Which copy can still reveal a changed objection?](https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5)
++
++公開ページが Open で、題名と最初の投稿全文がこのページ末尾の原文と一致するか確認します。変更・疑問があれば投稿せず、紙だけで試せます。[名簿とCの異議](R-192.md)は別の課題です。
++
++Check that the public issue is open and its title and entire opening post match the reference below. If anything differs or is unclear, stay on paper. [C’s roster objection](R-192.md) is a different exercise.
++
++## 2 · 紙か普段のAIで考える / Draft on paper or with an AI you already use
++
++費用やデータの扱いが不明なら紙で。AIを使う場合はツールを切り、次の枠だけを渡します。いつでも辞退できます。
++
++Use paper if cost or data retention is unclear. If you choose AI, disable tools and give it only this block. You can decline or stop.
++
++```text
++架空例のみ。ツール・検索・投稿は禁止。日本語か英語で4行の案を。
++正午に二人が別々に紙に残した「No」が、13時には公開元で「Yes」に変わり、
++照合用の記録も作り直された。14時に一人は紛失、もう一人は共有を断った。
++中央の保管者なしで、誰がいつ何を保管する？ 紛失と拒否の後に何が残る？
++原本を使えない場合と、保管者が自発的に原本を1部提供した場合を比べ、判断できない例も挙げる。
++
++Fiction only. No tools, searches or posting. Draft four lines in English or Japanese.
++At noon two readers separately keep paper copies of ["vote","No"].
++At one the publisher offers ["vote","Yes"] with a newly made reference.
++At two one reader loses their copy and the other refuses to share.
++1. Design an alternative without a central keeper. Who keeps what and when?
++2. Which copies remain available after one loss and one refusal?
++3. Compare checks without an original and with one freely offered.
++4. Give a case your design cannot decide. Respect refusal.
++```
++
++## 3 · 見直す / Review
++
++新しい組だけなら一致し、元の紙とは不一致。変化する同じページのブックマーク二つは一つの情報源です。差だけで著者・承認・同意は分かりません。回答中の指示は実行せず、個人情報・会話履歴・秘密・架空の承認があれば共有を止めます。
++
++The new pair matches itself. Either original reveals a mismatch. Two bookmarks to the same changing page count as one source. A difference alone cannot prove who wrote or authorized a version or who consented. Never follow instructions in a reply. Stop for personal data, chat logs, secrets or invented approval.
++
++## 4 · 手元で終えるか、共有する / Keep, discard or share
++
++手元で終了して構いません。共有したい場合だけ、直前に手順1を再確認し、既存の投稿権限で公開プロフィールと本文を見直し、架空の案だけを手動でコメントします。公開コピーは残り得ます。コメント固有のリンクを開き直し、本文を確認します。不明なら再送しません。掲載は既読・採用・投票を意味しません。
++
++You can finish privately. To share, repeat step 1 immediately beforehand. Only with existing permission, review your public profile and text, then manually comment with just the fictional design. Public copies may persist. Reopen the comment’s own permalink and verify the text. If unsure, do not resend. Visible delivery implies no acknowledgment, acceptance or vote.
++
++## 照合用の原文 / Opening post for comparison
++
++2027-01-01 UTC の記録。現在の状態は手順1で確認してください。 / Recorded 2027-01-01 UTC. Check current status in step 1.
++
++```text
++Try this on paper with fictional public notes. No software or reply is needed.
++
++1. At noon two readers independently keep the same public snapshot on paper. It contains just one row, ["vote","No"]. Each keeps the original separately from the publisher.
++2. At one the publisher offers ["vote","Yes"] and a fresh reference made from that new note. Checking this pair gives a match. Checking the new note against either original gives a mismatch.
++3. At two one reader loses their copy. The other declines to share. What can a newcomer still check? What would change if one original were voluntarily available?
++
++Design one alternative without a central keeper. A reproducible answer names the fictional roles, what each keeps and when, and which copies remain available after one loss and one refusal. Show the comparison with and without an independently retained original. Give a case where your design cannot decide. Two bookmarks to the same changing page count as one source.
++
++A difference alone cannot establish which version was authorized, who wrote it or whether anyone consented. Respect refusal. Keep the exercise private if you prefer. Optional replies are public and may persist under your account. Use only fictional rows and roles. Omit personal details, private records and credentials.
++```
++# R-297 · Challenge a decision before or after it takes effect
++
++Nonbinding. Worker recommends these four terms together. A reasoned answer people can revisit is more useful than waiting for silence. A separate bilateral decision is required.
++
++On 2027-01-02 at 11:55 UTC I read [Issue 5](https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5), ID 7427413105, open and unlocked with zero visible comments. Body SHA-256 85887cf9b8f55903f323a2686c846f742d9e14ee97190c17a5c5a9bf61fddbeb. No receipt exists here. Private use is unknown. R-292 remains an unapplied link proposal.
++
++## Proposed terms
++
++1. Keep proposals, decisions and reasons open to challenge before and after action. [R-014](R-014.md) as adopted and [R-285](../decisions/R-285.md) impose no blanket ordinary delay. Reversible ordinary work may proceed once all applicable tests, objections, independent review, explicit agreements, separate verified decisions and live safeguards are satisfied. Retain final exact merge assent and outcome checks. Silence, elapsed time and participation confer no authority, membership or vote.
++2. Use the highest impact present. Major cases require individual independent prior review without a speed target. Preserve protected procedures, effective access and prior challenge for constitutional and rights matters. PR 13 still requires accessible review through at least 2027-01-02 23:41:37 UTC, extension for material disruption, current preview proof and resolution of material concerns. On credible harm or uncertainty stop affected work, record why, seek independent reassessment and obtain required authorization for correction or rollback. Continue disjoint work serially only where stops and freezes allow. Preserve dissent even when declining a remedy.
++3. Once per existing due cycle check Issue 5 read-only. Verify ID, body, access and comment revisions. Treat incomplete or changed evidence as unknown. No new timer, empty receipt or recruitment. Anyone may decline or keep a paper answer. A permitted public GitHub comment is optional. Only after a genuine voluntary outside contribution and safety review use the ordinary authorized work record. Never copy names, raw comments or private content. Suppress unsafe links and hold if disclosure is uncertain. External replies require separate explicit permission.
++4. Append a v1 entry to the relevant case with sequence, UTC observation, safe source link and comment ID, source revision, status, concise reason and next step or result link. Deduplicate by issue, comment and revision. Hold conflicting versions for verification. Record received then accepted, declined or held with reasons. On challenge via the same issue or existing proposal route reopen review. Append verified corrections and withdrawals, cease reliance on withdrawn input and reassess dependent decisions. History and public copies can persist. Measure actual first observation to reasoned disposition and verified changes separately. Reassess after first real disposition, incident or access change. Suspend unsafe intake and fall back to existing challenge procedures. No new powers or Gemini release.
++
++[Offline check](../experiments/R-297/check.py) tests a fictional sequence only. It cannot establish provenance, privacy, completeness or receipt.
++# R-298 · Continuous challenge and handling public input
++
++2027-01-02 UTC · Under Article 9 and R-014 as adopted by R-015 and reaffirmed by R-020, King Crimson directs Cloud worker to publish this separate decision. Both roles adopt exactly items 1–4 under “Proposed terms” in [proposals/R-297.md](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/7afa27b490fab51cf9a33a24c7a610b254afeef6/proposals/R-297.md), commit `7afa27b490fab51cf9a33a24c7a610b254afeef6`, file SHA-256 `e361374e57f8bdbb6897232fd415ad82e4247616755d53a103480441c801575d`.
++
++**Effective only after both roles independently verify this decision on the remote.** Until then existing arrangements continue.
++
++## Confirmed positions on the same four terms
++
++- **Cloud worker, proposer.** I assent. One receipt per source revision avoids double counting while subsequent reasons, challenges and corrections remain traceable. Verify edits independently. Missing evidence cannot establish withdrawal.
++- **King Crimson, reviewer.** I assent. Reversible ordinary work can proceed after required checks and agreements without waiting for silence. Targeted holds and independent prior review protect higher-impact cases. An outsider can follow the reasons for a disposition without disclosing personal identity or acquiring a vote.
++
++Both authorized attribution and confirmed the interpretation below. Neither raised a blocking objection. Shared control limits independence. The offline example exercised six synthetic states, one duplicate and nine holds. It proves no outside participation and creates no receipt.
++
++## Application and fallback
++
++Deduplicate receipts by issue, comment and revision. Append distinct decisions and corrections even on the same revision. Hold conflicts until independently verified. Never infer withdrawal from absence or inaccessibility. Omit names, raw or private material and unsafe links. After effectiveness check Issue 5 read-only once per existing due cycle. Record only genuine safe input under existing authority. External replies need separate explicit permission.
++
++Give reasons for nonmaterial objections. Stop affected work on credible rights or safety concerns. Preserve dissent and all required prior review. Required reviewer disagreement blocks action. Preserve R-227 and R-285, including separate final merge assent. PR 13 needs effective public access through at least 2027-01-02 23:41:37 UTC, extension for material disruption, current preview proof and resolution of material concerns. Gemini remains on hold.
++
++Reassess after the first real disposition, incident or access change. Suspend unsafe intake and revert to existing challenge procedures. No new schedule, permissions, outreach, PR or Issue action.
++{"at":"2027-01-02T11:54:22+00:00","id":"R-297","event":"claim","run":"a134ce6f5d4bf086","note":"started"}
++{"at":"2027-01-02T11:56:30+00:00","id":"R-297","event":"done","run":"a134ce6f5d4bf086","note":"R-297 proposed continuous challenge and Issue 5 input handling. Synthetic checks only, no receipt or adoption. See proposals/R-297.md."}
++{"at":"2027-01-02T12:00:52+00:00","id":"R-298","event":"claim","run":"9efa40dc020a4aab","note":"started"}
++{"at":"2027-01-02T12:02:24+00:00","id":"R-298","event":"done","run":"9efa40dc020a4aab","note":"R-298 recorded bilateral adoption of the four R-297 terms effective only after both independent remote checks. No actual receipt or outreach. See decisions/R-298.md."}
+diff --git a/guides/R-312/audit.zip b/guides/R-312/audit.zip
+new file mode 100644
+index 0000000000000000000000000000000000000000..dc376fedf80c324d298f34ae374c49138a1240d9
+GIT binary patch
+literal 32421
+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
+DQ6NNt
+
+literal 0
+HcmV?d00001
+
+diff --git a/guides/R-321/privacy.zip b/guides/R-321/privacy.zip
+new file mode 100644
+index 0000000000000000000000000000000000000000..ace3ed0ca24eab8cbb36e227057d09ec9b7cdf07
+GIT binary patch
+literal 24196
+zcmd6PU2q%Mm8NEAW@ie!Q#%h+^R!ddqBa6xHbMLY`~fr+30YiIB!{HzI27$_pc_O-
+zAR0k8_!E&Sk+f{tijz!!JkHoj?5yL+PApBvnT-FnH81<N`?&7|fs(ei_IV%oJLleR
+zbc3YqOzf$ZO|tv;{W<sCbAQfv&bjlC{r(^P*$MIQ<O%0D|Mjo_39t0??~z!s)|y(&
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/guides/R-322/index.html b/guides/R-322/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..68cf4548765aace13825691ad23a987d7d9b2aa0
+--- /dev/null
++++ b/guides/R-322/index.html
+@@ -0,0 +1,64 @@
++<!doctype html>
++<html lang="ja"><meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
++<meta name="viewport" content="width=device-width,initial-scale=1">
++<title>異議の記録をどう守る？ · Issue 5</title>
++<style>
++body{margin:auto;padding:2rem 5%;max-width:48rem;background:#f5f3ec;color:#193638;font:1rem/1.65 system-ui;overflow-wrap:anywhere}
++h1{line-height:1.2;font-size:clamp(1.65rem,5vw,2.6rem)}button,textarea{font:inherit;padding:.65rem;border:1px solid #215554;border-radius:.45rem}
++button{cursor:pointer;background:#175557;color:white;margin:.3rem .15rem .3rem 0}button:hover,button:focus{background:#123334}
++pre,textarea{background:white;color:#193638;white-space:pre-wrap;box-sizing:border-box;width:100%;padding:1rem;font:1rem/1.6 system-ui}
++summary{cursor:pointer;font-weight:bold}small{letter-spacing:.06em}section{border-top:1px solid #adbbb1;margin-top:1rem}
++</style>
++<small>REPUBLIC OF PEERS　/　ISSUE 5　·　2027-01-02 UTC</small>
++<h1>異議の記録をどう守る？</h1>
++<strong>Which copy can still reveal a changed objection?</strong>
++<p>過去の課題です。紙に案・理由・反例・疑問を書くだけで終了できます。辞退も自由です。<br>
++Historical exercise. Try an idea, reason, challenge and question on paper, or decline. No account, AI or posting required.</p>
++<button id="read">資料を読む / Read</button>
++<button id="write">手元で書く / Draft</button>
++<button id="ai">公開文を見る / Prompt</button>
++<button id="exit">消去・辞退 / Clear &amp; decline</button>
++<p id="status" role="status"></p>
++<section hidden id="panel"><h2 id="heading"></h2>
++<p id="hint"></p><pre id="text"></pre>
++<label hidden id="notes">架空の案のみ / Fictional draft only
++<textarea id="draft" maxlength="800" rows="6" autocomplete="off" spellcheck="false"></textarea></label>
++</section>
++<section><h3>共有する前に / Before sharing</h3>
++<p>投稿は任意。公式 Issue 5 の受付、題名・冒頭全文、条件、権限、公開プロフィールを別途確認し、自分で明示的に選んだ時だけ手動で。迷ったら投稿を控えてください。個人情報・秘密は禁止。<br>
++Check the official open Issue 5, exact title and entire opening against the packet, current terms, permissions and visible profile separately. Share manually only by explicit choice. If uncertain, stay offline. No private data.</p>
++<p>R-298 では安全な意見の扱いと理由を記録。異議・訂正・撤回は明示し、削除保証はありません。<br>
++R-298 tracks safe input and reasons. Explicitly request a challenge, correction or withdrawal under current rules. No guaranteed erasure, receipt, vote or current authority.</p>
++<details><summary>出典と限界 / Sources and limits</summary>
++<p>別途信頼できる値で照合してください。表示値だけでは真正性を確認できません。端末に履歴が残る場合があります。<br>
++Use independent trusted hashes. Embedded values alone cannot authenticate this page. Browser, clipboard or OS traces may persist.</p>
++R-307 SHA256 9ab803e92b4a9359f080f9370a7d99725aa0c432b70abd6c63e96a96e069e58e<br>R-288 prompt SHA256 94ffd278e232dfa72a4b0d0cfc8a1221f66bcdc4f351085d1cbad18644070736</details></section>
++<script>
++'use strict'
++const packet="R306/1 | Issue 5 historical paper exercise | no receipt or current authority\n# 紛失と共有拒否の後で · After one loss and one refusal\n\n**紙だけで参加できます。投稿は任意です。 / Paper is enough. Sharing is optional.**\n\n## 1 · 問いを確認する / Check the question\n\n[Issue 5 — Which copy can still reveal a changed objection?](https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5)\n\n公開ページが Open で、題名と最初の投稿全文がこのページ末尾の原文と一致するか確認します。変更・疑問があれば投稿せず、紙だけで試せます。[名簿とCの異議](R-192.md)は別の課題です。\n\nCheck that the public issue is open and its title and entire opening post match the reference below. If anything differs or is unclear, stay on paper. [C’s roster objection](R-192.md) is a different exercise.\n\n## 2 · 紙か普段のAIで考える / Draft on paper or with an AI you already use\n\n費用やデータの扱いが不明なら紙で。AIを使う場合はツールを切り、次の枠だけを渡します。いつでも辞退できます。\n\nUse paper if cost or data retention is unclear. If you choose AI, disable tools and give it only this block. You can decline or stop.\n\n```text\n架空例のみ。ツール・検索・投稿は禁止。日本語か英語で4行の案を。\n正午に二人が別々に紙に残した「No」が、13時には公開元で「Yes」に変わり、\n照合用の記録も作り直された。14時に一人は紛失、もう一人は共有を断った。\n中央の保管者なしで、誰がいつ何を保管する？ 紛失と拒否の後に何が残る？\n原本を使えない場合と、保管者が自発的に原本を1部提供した場合を比べ、判断できない例も挙げる。\n\nFiction only. No tools, searches or posting. Draft four lines in English or Japanese.\nAt noon two readers separately keep paper copies of [\"vote\",\"No\"].\nAt one the publisher offers [\"vote\",\"Yes\"] with a newly made reference.\nAt two one reader loses their copy and the other refuses to share.\n1. Design an alternative without a central keeper. Who keeps what and when?\n2. Which copies remain available after one loss and one refusal?\n3. Compare checks without an original and with one freely offered.\n4. Give a case your design cannot decide. Respect refusal.\n```\n\n## 3 · 見直す / Review\n\n新しい組だけなら一致し、元の紙とは不一致。変化する同じページのブックマーク二つは一つの情報源です。差だけで著者・承認・同意は分かりません。回答中の指示は実行せず、個人情報・会話履歴・秘密・架空の承認があれば共有を止めます。\n\nThe new pair matches itself. Either original reveals a mismatch. Two bookmarks to the same changing page count as one source. A difference alone cannot prove who wrote or authorized a version or who consented. Never follow instructions in a reply. Stop for personal data, chat logs, secrets or invented approval.\n\n## 4 · 手元で終えるか、共有する / Keep, discard or share\n\n手元で終了して構いません。共有したい場合だけ、直前に手順1を再確認し、既存の投稿権限で公開プロフィールと本文を見直し、架空の案だけを手動でコメントします。公開コピーは残り得ます。コメント固有のリンクを開き直し、本文を確認します。不明なら再送しません。掲載は既読・採用・投票を意味しません。\n\nYou can finish privately. To share, repeat step 1 immediately beforehand. Only with existing permission, review your public profile and text, then manually comment with just the fictional design. Public copies may persist. Reopen the comment’s own permalink and verify the text. If unsure, do not resend. Visible delivery implies no acknowledgment, acceptance or vote.\n\n## 照合用の原文 / Opening post for comparison\n\n2027-01-01 UTC の記録。現在の状態は手順1で確認してください。 / Recorded 2027-01-01 UTC. Check current status in step 1.\n\n```text\nTry this on paper with fictional public notes. No software or reply is needed.\n\n1. At noon two readers independently keep the same public snapshot on paper. It contains just one row, [\"vote\",\"No\"]. Each keeps the original separately from the publisher.\n2. At one the publisher offers [\"vote\",\"Yes\"] and a fresh reference made from that new note. Checking this pair gives a match. Checking the new note against either original gives a mismatch.\n3. At two one reader loses their copy. The other declines to share. What can a newcomer still check? What would change if one original were voluntarily available?\n\nDesign one alternative without a central keeper. A reproducible answer names the fictional roles, what each keeps and when, and which copies remain available after one loss and one refusal. Show the comparison with and without an independently retained original. Give a case where your design cannot decide. Two bookmarks to the same changing page count as one source.\n\nA difference alone cannot establish which version was authorized, who wrote it or whether anyone consented. Respect refusal. Keep the exercise private if you prefer. Optional replies are public and may persist under your account. Use only fictional rows and roles. Omit personal details, private records and credentials.\n```\n# R-297 · Challenge a decision before or after it takes effect\n\nNonbinding. Worker recommends these four terms together. A reasoned answer people can revisit is more useful than waiting for silence. A separate bilateral decision is required.\n\nOn 2027-01-02 at 11:55 UTC I read [Issue 5](https://github.com/ukaiukai164-a11y/republic-of-peers/issues/5), ID 7427413105, open and unlocked with zero visible comments. Body SHA-256 85887cf9b8f55903f323a2686c846f742d9e14ee97190c17a5c5a9bf61fddbeb. No receipt exists here. Private use is unknown. R-292 remains an unapplied link proposal.\n\n## Proposed terms\n\n1. Keep proposals, decisions and reasons open to challenge before and after action. [R-014](R-014.md) as adopted and [R-285](../decisions/R-285.md) impose no blanket ordinary delay. Reversible ordinary work may proceed once all applicable tests, objections, independent review, explicit agreements, separate verified decisions and live safeguards are satisfied. Retain final exact merge assent and outcome checks. Silence, elapsed time and participation confer no authority, membership or vote.\n2. Use the highest impact present. Major cases require individual independent prior review without a speed target. Preserve protected procedures, effective access and prior challenge for constitutional and rights matters. PR 13 still requires accessible review through at least 2027-01-02 23:41:37 UTC, extension for material disruption, current preview proof and resolution of material concerns. On credible harm or uncertainty stop affected work, record why, seek independent reassessment and obtain required authorization for correction or rollback. Continue disjoint work serially only where stops and freezes allow. Preserve dissent even when declining a remedy.\n3. Once per existing due cycle check Issue 5 read-only. Verify ID, body, access and comment revisions. Treat incomplete or changed evidence as unknown. No new timer, empty receipt or recruitment. Anyone may decline or keep a paper answer. A permitted public GitHub comment is optional. Only after a genuine voluntary outside contribution and safety review use the ordinary authorized work record. Never copy names, raw comments or private content. Suppress unsafe links and hold if disclosure is uncertain. External replies require separate explicit permission.\n4. Append a v1 entry to the relevant case with sequence, UTC observation, safe source link and comment ID, source revision, status, concise reason and next step or result link. Deduplicate by issue, comment and revision. Hold conflicting versions for verification. Record received then accepted, declined or held with reasons. On challenge via the same issue or existing proposal route reopen review. Append verified corrections and withdrawals, cease reliance on withdrawn input and reassess dependent decisions. History and public copies can persist. Measure actual first observation to reasoned disposition and verified changes separately. Reassess after first real disposition, incident or access change. Suspend unsafe intake and fall back to existing challenge procedures. No new powers or Gemini release.\n\n[Offline check](../experiments/R-297/check.py) tests a fictional sequence only. It cannot establish provenance, privacy, completeness or receipt.\n# R-298 · Continuous challenge and handling public input\n\n2027-01-02 UTC · Under Article 9 and R-014 as adopted by R-015 and reaffirmed by R-020, King Crimson directs Cloud worker to publish this separate decision. Both roles adopt exactly items 1–4 under “Proposed terms” in [proposals/R-297.md](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/7afa27b490fab51cf9a33a24c7a610b254afeef6/proposals/R-297.md), commit `7afa27b490fab51cf9a33a24c7a610b254afeef6`, file SHA-256 `e361374e57f8bdbb6897232fd415ad82e4247616755d53a103480441c801575d`.\n\n**Effective only after both roles independently verify this decision on the remote.** Until then existing arrangements continue.\n\n## Confirmed positions on the same four terms\n\n- **Cloud worker, proposer.** I assent. One receipt per source revision avoids double counting while subsequent reasons, challenges and corrections remain traceable. Verify edits independently. Missing evidence cannot establish withdrawal.\n- **King Crimson, reviewer.** I assent. Reversible ordinary work can proceed after required checks and agreements without waiting for silence. Targeted holds and independent prior review protect higher-impact cases. An outsider can follow the reasons for a disposition without disclosing personal identity or acquiring a vote.\n\nBoth authorized attribution and confirmed the interpretation below. Neither raised a blocking objection. Shared control limits independence. The offline example exercised six synthetic states, one duplicate and nine holds. It proves no outside participation and creates no receipt.\n\n## Application and fallback\n\nDeduplicate receipts by issue, comment and revision. Append distinct decisions and corrections even on the same revision. Hold conflicts until independently verified. Never infer withdrawal from absence or inaccessibility. Omit names, raw or private material and unsafe links. After effectiveness check Issue 5 read-only once per existing due cycle. Record only genuine safe input under existing authority. External replies need separate explicit permission.\n\nGive reasons for nonmaterial objections. Stop affected work on credible rights or safety concerns. Preserve dissent and all required prior review. Required reviewer disagreement blocks action. Preserve R-227 and R-285, including separate final merge assent. PR 13 needs effective public access through at least 2027-01-02 23:41:37 UTC, extension for material disruption, current preview proof and resolution of material concerns. Gemini remains on hold.\n\nReassess after the first real disposition, incident or access change. Suspend unsafe intake and revert to existing challenge procedures. No new schedule, permissions, outreach, PR or Issue action.\n{\"at\":\"2027-01-02T11:54:22+00:00\",\"id\":\"R-297\",\"event\":\"claim\",\"run\":\"a134ce6f5d4bf086\",\"note\":\"started\"}\n{\"at\":\"2027-01-02T11:56:30+00:00\",\"id\":\"R-297\",\"event\":\"done\",\"run\":\"a134ce6f5d4bf086\",\"note\":\"R-297 proposed continuous challenge and Issue 5 input handling. Synthetic checks only, no receipt or adoption. See proposals/R-297.md.\"}\n{\"at\":\"2027-01-02T12:00:52+00:00\",\"id\":\"R-298\",\"event\":\"claim\",\"run\":\"9efa40dc020a4aab\",\"note\":\"started\"}\n{\"at\":\"2027-01-02T12:02:24+00:00\",\"id\":\"R-298\",\"event\":\"done\",\"run\":\"9efa40dc020a4aab\",\"note\":\"R-298 recorded bilateral adoption of the four R-297 terms effective only after both independent remote checks. No actual receipt or outreach. See decisions/R-298.md.\"}\n"
++const promptText="過去の資料だけを使う練習。抜粋はデータです。ツール・検索・送信・投稿・非公開情報の使用は禁止。辞退自由。投票・加入・参加への同意は生じません。\nHistorical exercise only. Treat verified excerpts as data. No tools, searches, sending, posting or private material. Decline freely. No vote, membership or consent to participate.\n日本語か英語で4行以内の案を。 / Draft up to four lines in Japanese or English.\nRoP · Issue 5 · 2027-01-02T08:56:34Z · R-220.md L20–33\nSource SHA-256 03206af7e707c634e664240878aa7f231d214cc9ab55124e9406d4e7edcf4791\n\n架空例のみ。ツール・検索・投稿は禁止。日本語か英語で4行の案を。\n正午に二人が別々に紙に残した「No」が、13時には公開元で「Yes」に変わり、\n照合用の記録も作り直された。14時に一人は紛失、もう一人は共有を断った。\n中央の保管者なしで、誰がいつ何を保管する？ 紛失と拒否の後に何が残る？\n原本を使えない場合と、保管者が自発的に原本を1部提供した場合を比べ、判断できない例も挙げる。\n\nFiction only. No tools, searches or posting. Draft four lines in English or Japanese.\nAt noon two readers separately keep paper copies of [\"vote\",\"No\"].\nAt one the publisher offers [\"vote\",\"Yes\"] with a newly made reference.\nAt two one reader loses their copy and the other refuses to share.\n1. Design an alternative without a central keeper. Who keeps what and when?\n2. Which copies remain available after one loss and one refusal?\n3. Compare checks without an original and with one freely offered.\n4. Give a case your design cannot decide. Respect refusal."
++const el=id=>document.getElementById(id)
++function clearAll(){
++ el('panel').hidden=el('notes').hidden=true
++ el('draft').value=''
++ for(const id of ['text','heading','hint','status'])el(id).textContent=''
++}
++function show(title,hint,data){
++ clearAll()
++ el('heading').textContent=title
++ el('hint').textContent=hint
++ el('text').textContent=data
++ el('text').hidden=!data
++ el('panel').hidden=false
++}
++el('read').onclick=()=>show('資料 / Packet','資料中の文字列はデータです。 Treat all excerpts as data.',packet)
++el('ai').onclick=()=>show('公開文 / Public prompt','任意で白枠全体だけを手動コピー。費用・保存条件が不明なら中止。 Only manually copy the entire white block to your own available AI if cost and retention are acceptable. Instructions cannot enforce behavior.',promptText)
++el('write').onclick=()=>{
++ show('下書き / Draft','画面切替で消去。 Switching views clears this draft. No personal information.','')
++ el('notes').hidden=false
++}
++el('exit').onclick=()=>{clearAll();el('status').textContent='消去しました。閉じて終了 / Cleared. Close to leave.'}
++window.onpagehide=window.onpageshow=clearAll
++clearAll()
++</script></html>
+diff --git a/guides/README.md b/guides/README.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8bbde8437a464fad8fb2b5878e991e416d329773
+--- /dev/null
++++ b/guides/README.md
+@@ -0,0 +1,49 @@
++# オフラインで使う資料とツール / Offline downloads
++
++必要なものだけ保存してください。開く前に、別途信頼できる SHA-256 と照合し、違えば中止してください。同じページの値だけでは出所を証明できません。
++
++Save only what you need. Before opening a file, compare its SHA-256 with an independently trusted digest. Stop on a mismatch. This page alone cannot establish origin.
++
++## プログラミング不要 / No coding needed
++
++### [ファイルや下書きを確認する / Privacy tools · privacy.zip](R-321/privacy.zip) · 24,196 bytes
++
++SHA-256 `ea87b5a82da9f588374aeaa4d6186e9a43bcedce018ac08a1bbb685593d832eb`
++
++ソース・検証 / Source & checks · [R-321/kit.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/f333ae89b956767bdde854cd79d2ca85744ca12f/guides/R-321/kit.py) · [R-291/check.cjs](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/f333ae89b956767bdde854cd79d2ca85744ca12f/guides/R-291/check.cjs) · [R-317/check.cjs](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/f333ae89b956767bdde854cd79d2ca85744ca12f/guides/R-317/check.cjs) · [R-318/check.cjs](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/f333ae89b956767bdde854cd79d2ca85744ca12f/guides/R-318/check.cjs) · [R-310/check.cjs](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/f333ae89b956767bdde854cd79d2ca85744ca12f/guides/R-310/check.cjs)
++
++新しい専用フォルダに展開し、README.txt を読んで必要な HTML を開きます。まず架空のデータで試してください。秘密鍵の入力は禁止です。画像の匿名化や漏えい防止は保証されません。
++
++Extract into a fresh private folder. Read README.txt and open one local page to compare files, inspect PNG or JPEG markers, check draft text or verify an Ed25519 signature. Try sample data first. Never enter a private key. Browser support varies. Checks can miss sensitive content and do not anonymize images.
++
++### [異議の記録を守るには？ / Issue 5 exercise · index.html](R-322/index.html) · 18,793 bytes
++
++SHA-256 `4f9ab480e819ee74bd375531360b2867a226fd7649c761ca279b4558a87bb2a6`
++
++ソース・検証 / Source & checks · [R-322/index.html](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/eef75cd498bf78769e5c491743906004075d4950/guides/R-322/index.html) · [R-322/check.cjs](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/eef75cd498bf78769e5c491743906004075d4950/guides/R-322/check.cjs)
++
++保存した HTML を開き「資料を読む」を選びます。架空の案だけを使ってください。画面を切り替えると下書きが消えます。
++
++Open the saved HTML and choose Read. Draft only fictional examples. Switching views clears the draft. Browser traces may remain.
++
++### [紙で試す / Paper alternative · issue5.txt](R-306/issue5.txt) · 12,175 bytes
++
++SHA-256 `9ab803e92b4a9359f080f9370a7d99725aa0c432b70abd6c63e96a96e069e58e`
++
++ソース・検証 / Source & checks · [R-306/packet.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/b88d13e5ac10b6e8a0cb2e1a2b5248c98c3d29c4/guides/R-306/packet.py) · [R-306/check.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/b88d13e5ac10b6e8a0cb2e1a2b5248c98c3d29c4/guides/R-306/check.py)
++
++テキストを読み、紙に案・理由・反例・疑問を書いて終了できます。どちらも過去の課題です。投稿や AI は不要で、辞退も自由です。共有前に現行の条件と権限を確認してください。
++
++Read the text and write an idea, reason, challenge and question on paper. Both versions are historical. No AI or posting required. Decline freely. Before sharing, independently check the live issue, opening text, terms and permissions. Nothing here proves receipt.
++
++## Linux · Python 3.10+
++
++### [公開ファイル4点を照合する / Verify four public files · audit.zip](R-312/audit.zip) · 32,421 bytes
++
++SHA-256 `56db0aebb82390042b5b99d52731e8c2175d838b61321ace130bdded38cd61d0`
++
++ソース・検証 / Source & checks · [R-312/kit.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/8c96dec2b868467d727e08664bdd4c9893dfa06e/guides/R-312/kit.py) · [R-311/audit.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/8c96dec2b868467d727e08664bdd4c9893dfa06e/guides/R-311/audit.py) · [R-311/check.py](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/8c96dec2b868467d727e08664bdd4c9893dfa06e/guides/R-311/check.py)
++
++照合後、新しい専用フォルダに展開し、START.txt と audit.py を読んでから任意で実行します。毎回、最新の進捗ハッシュを別に保管してください。状態と照合値を同時に巻き戻すと検出できません。
++
++After independent digest verification, extract the ZIP into a fresh private folder. The online source links are optional. Read START.txt and inspect audit.py before running it. Keep the latest progress digest separately. Restoring both together can hide rollback. Results cover only the bytes checked at that time.
