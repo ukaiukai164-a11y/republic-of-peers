@@ -1533,5 +1533,10 @@
     "id": "R-307",
     "task": "Offer the exact historical R-306 Issue 5 packet for direct paper reading without a source checkout or Python export. Only guides/R-306/issue5.txt and guides/R-306/README.md plus ordinary ledger.",
     "accept": "Publish unchanged 12175 public bytes SHA-256 9ab803e92b4a9359f080f9370a7d99725aa0c432b70abd6c63e96a96e069e58e after checking R-220, R-297, R-298, four events and privacy. Add minimal bilingual relative link with historical, optional paper, refusal and independent digest caveats. Verify exact export and isolated read, link and modeled steps saved. No reader changes, private data, live status, receipt, use or authority claim, external contact, PR/main, permissions or fees. Preserve R-227 and PR 13 and Gemini holds."
+  },
+  {
+    "id": "R-308",
+    "task": "Build an optional standalone offline preview of a fictional Issue 5 reply, isolated from R-287 private notes. Only guides/R-308/{index.html,check.cjs,README.md} and ordinary ledger.",
+    "accept": "Use the pinned R-307 historical question. Four blank bounded fields, explicit textContent preview of intended lines only, edit invalidation, clear and decline. No import of drafts, storage, network, auto-copy, posting or AI. Conservative warning or refusal for manipulated and secret-like examples without guaranteeing safety. Require separate live target, opening text, current terms, permission and personal choice checks before any voluntary manual sharing. Test exact output, empty, limits, unsafe examples and stale clearing via synthetic Node DOM. No receipt, consent, use or real browser claim. Preserve R-227, PR 13 and Gemini holds. No outreach, new rights or fees."
   }
 ]
