@@ -11,3 +11,17 @@ Verify the HTML independently and open offline without extensions or sync. Enter
 Each input file or pasted draft ≤65,536 UTF-8 bytes. Browser paste may convert line endings. Reject NUL and invalid encoding. Preserve file BOM for literal and diff fidelity. As required for searches, the revision cannot be blank even when comparing. An empty original file is allowed.
 
 Inputs, picker names and removed data may be visible. Clear cannot erase device history. No copying, sharing or edits to source files. Check consent and remaining sensitive material yourself. Run node check.cjs for synthetic simulated DOM tests. Native UI and actual use unverified.
+
+## R-339 · 不可視文字 / Selected controls
+
+修正後のみを集計します。原文の件数は含みません。表示順や字形が変わる場合があります。言語や絵文字に必要な文字もあり、検出は悪意や秘密の判定には使えません。
+
+Each occurrence in the unmodified revision contributes one count to its group.
+
+- Bidi uses U+061C, U+200E–200F, U+202A–202E and U+2066–2069.
+- Zero-width covers U+200B–200D and U+2060. A joined emoji can contribute a joiner.
+- FEFF counts U+FEFF anywhere, including a leading UTF-8 BOM retained from a file.
+
+Inserting U+200B between “pass” and “word” in the fictional marker “password:fiction” changes both marker and exact “password” hits from one to zero. The zero-width count rises to one. No text is stripped or normalized for these searches. Counts cannot determine intent or detect every disguise. Either draft may look misleading on reveal, even with zero counts for the revision.
+
+Original R-335 edition at commit `a0e5ea5015220a0ba7aa719a8369b018248df48d`.

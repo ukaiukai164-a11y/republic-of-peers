@@ -39,7 +39,7 @@ const secret='<img src=x> secret@example.invalid'
   ui.useTerms.checked=false;ui.useTerms.onchange()
   ui.show.onclick();assert.equal(report()+ui.minus.textContent+ui.plus.textContent,'')
   set('ignored',secret);await compare()
-  assert.match(report(),/Email  1/);assert.equal(report().split('\n').length,4)
+  assert.match(report(),/Email  1/);assert.equal(report().split('\n').length,7)
   assert(!report().includes('secret')&&ui.show.disabled)
   set('ignored','é');terms('e\u0301');await compare()
   assert.match(report(),/Term 1 → 0$/)
@@ -48,6 +48,32 @@ const secret='<img src=x> secret@example.invalid'
   set('','x'.repeat(65536));terms(Array(12).fill('x'.repeat(128)).join('\n'))
   await compare();assert.match(report(),/Term 12 → 65409$/)
   set('','a\n'.repeat(501));await compare();assert.match(report(),/Email  0/)
+  assert(html.indexOf('In either draft')>0 && html.indexOf('In either draft')<html.indexOf('id="show"'))
+  const cases=[
+    ['password:fiction',0,0,0,1],
+    ['pass\u200Bword:fiction',0,1,0,0],
+    ['pass\u202Eword\u202C:fiction',2,0,0,0],
+    ['👩\u200D💻',0,1,0,0],
+    ['あ🙂 العربية',0,0,0,0],
+    ['x\u061C\u200E\u200F\u202A\u202B\u202C\u202D\u202E\u2066\u2067\u2068\u2069',12,0,0,0],
+    ['x\u200B\u200C\u200D\u2060',0,4,0,0],
+    ['x\u200A\u2010\u202F\u2065\u206A\uFE0F',0,0,0,0],
+    [file(Buffer.from('\uFEFFx\uFEFF')),0,0,2,0],
+    ['x'.repeat(65533)+'\u2069',1,0,0,0]
+  ]
+  for(const [v,b,z,m,hits] of cases){
+    set('original\u202E\u200B\uFEFF',v);terms('password');await compare()
+    const expected=report()
+    assert.equal(expected.split('\n').slice(3).join('\n'),
+      '認証の目印 / Credential marker  '+hits+'\n双方向制御 / Bidi  '+b+
+      '\nゼロ幅 / Zero-width  '+z+'\nBOM / FEFF  '+m+'\n語句 Term 1 → '+hits)
+    enable('useDiff');await compare()
+    assert(report().startsWith(expected+'\n削除 Removed 1'))
+    assert.equal(ui.minus.textContent+ui.plus.textContent,'')
+    clear();assert.equal(report(),'')
+  }
+  set('','x'.repeat(65534)+'\u2069');await compare();assert.match(report(),/^確認不可/)
+  console.log('10 Unicode cases with and without diff, multibyte overflow, warning and clear passed')
   const invalid=[
     ['a','a\n'.repeat(501)],['a\n'.repeat(501),'a'],['a',' '],['a',file([255])],
     ['a','x'.repeat(65537)],['a','x','a\n'],['a','x','あ'.repeat(43)],
@@ -63,7 +89,7 @@ const secret='<img src=x> secret@example.invalid'
     ui.useDiff.onchange,ui.useTerms.onchange,clear,window.onpagehide,window.onpageshow]
   for(const change of actions){
     let finish
-    set({size:1,arrayBuffer:()=>new Promise(ok=>finish=ok)},'x')
+    set({size:1,arrayBuffer:()=>new Promise(ok=>finish=ok)},'x\u200B')
     enable('useDiff');terms('x')
     const pending=compare();change();finish(Uint8Array.of(120).buffer);await pending
     assert.equal(report()+ui.minus.textContent+ui.plus.textContent,'')

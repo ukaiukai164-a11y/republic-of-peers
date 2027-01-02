@@ -33,7 +33,9 @@ Searches cover the revised draft only. Zero hits cannot prove privacy or permiss
 <button id="compare">確認 / Scan</button><button id="clear">消去 / Clear</button>
 <output id="counts" aria-live="polite"></output>
 <p>注意：変更行には削除済みの秘密も表示されます。<br>Preview can expose removed secrets. Close the tab after clearing.</p>
-<button id="show" disabled>変更行を表示 / Reveal changes</button>
+<p id="warning">不可視文字の集計は修正後のみです。原文・修正後とも、差分の表示順や字形が変わる場合があります。言語や絵文字で必要な文字もあります。<br>
+Selected controls are counted only in the revision. In either draft they can change the apparent order or shape of text. Some are essential in languages and emoji.</p>
+<button id="show" aria-describedby="warning" disabled>変更行を表示 / Reveal changes</button>
 <button id="hide">隠す / Hide</button>
 <pre id="minus"></pre><pre id="plus"></pre>
 <script>
@@ -107,6 +109,11 @@ const rules=[
  ['秘密鍵ヘッダー / Key header',/-----BEGIN (?:(?:RSA|EC|DSA|OPENSSH|ENCRYPTED) )?PRIVATE KEY-----/g],
  ['認証の目印 / Credential marker',/\b(?:(?:api[_-]?key|access_token|password)[ \t]*[:=]|bearer[ \t]+\S|ghp_|github_pat_)/gi]
 ]
+const controls=[
+ ['双方向制御 / Bidi',/[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]/gu],
+ ['ゼロ幅 / Zero-width',/[\u200B-\u200D\u2060]/gu],
+ ['BOM / FEFF',/\uFEFF/gu]
+]
 function check(ok){if(!ok)throw Error()}
 function valid(s,max){
   check(s.length<=max && s.trim().length && !/[\0\uD800-\uDFFF]/u.test(s))
@@ -138,6 +145,7 @@ $('compare').onclick=async()=>{
     if(token!==epoch)return
     valid(text,65536)
     const report=rules.map(([label,re])=>label+'  '+(text.match(re)||[]).length)
+    for(const [label,re] of controls) report.push(label+'  '+(text.match(re)||[]).length)
     list.forEach((t,i)=>report.push('語句 Term '+(i+1)+' → '+count(text,t)))
     if(compare){
       result=diff(lines(old),lines(text))
