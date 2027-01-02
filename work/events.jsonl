@@ -665,3 +665,4 @@
 {"at":"2027-01-02T12:52:38+00:00","id":"R-307","event":"claim","run":"a73b1d39224d1a4f","note":"started"}
 {"at":"2027-01-02T12:54:22+00:00","id":"R-307","event":"done","run":"a73b1d39224d1a4f","note":"R-307 linked the exact historical Issue 5 text in guides/R-306/README.md. Direct reading skips source acquisition and Python export. No receipt or measured uptake."}
 {"at":"2027-01-02T12:57:06+00:00","id":"R-308","event":"claim","run":"48234ae2b445524c","note":"started"}
+{"at":"2027-01-02T13:00:33+00:00","id":"R-308","event":"done","run":"48234ae2b445524c","note":"R-308 added a standalone offline Issue 5 reply preview. Synthetic DOM tests passed including 17 refusals and three resets. No actual posting, native browser test or privacy guarantee. See guides/R-308/README.md."}

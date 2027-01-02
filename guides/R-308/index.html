@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four lines · Issue 5</title>
+<style>
+body{margin:0;background:#f5f4ed;color:#183935;font:17px/1.55 system-ui}
+main{max-width:42rem;margin:auto;padding:2rem 5%}
+small{font-weight:bold;letter-spacing:.12em;color:#855021}
+h1{font: bold 2.2rem Georgia;margin:.35em 0}
+label{display:block;margin:1rem 0;font-weight:600}
+textarea,pre{display:block;box-sizing:border-box;padding:.7rem;width:100%;border:1px solid #728982;border-radius:.4rem;font:inherit;background:white;color:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
+button{font:inherit;padding:.6rem 1rem;border:1px solid #12584c;border-radius:.4rem;background:transparent;color:#12584c;margin:.2rem}
+#preview{background:#12584c;color:white}
+pre:empty{display:none}
+</style>
+<main>
+<small>ISSUE 5 · HISTORICAL EXERCISE · 2027-01-02</small>
+<h1>Which copy can still reveal a changed objection?</h1>
+<p>At noon two readers keep “No” on paper. The publisher changes it to “Yes” and replaces the reference. One copy is lost. The other reader declines to share.</p>
+<p>Try a design without a central keeper. Fiction only. Never enter names, secrets or private notes. One line each, up to 160 UTF-16 units. You can use paper or decline.</p>
+<label>1 · Who keeps what, and when?<textarea id="a" rows="2" autocomplete="off" spellcheck="false"></textarea></label>
+<label>2 · What survives the loss and refusal?<textarea id="b" rows="2" autocomplete="off" spellcheck="false"></textarea></label>
+<label>3 · Compare no original with one freely offered.<textarea id="c" rows="2" autocomplete="off" spellcheck="false"></textarea></label>
+<label>4 · What remains undecidable?<textarea id="d" rows="2" autocomplete="off" spellcheck="false"></textarea></label>
+<button id="preview">Preview locally</button>
+<button id="reset">Clear and decline</button>
+<p role="status" id="status"></p>
+<pre id="out"></pre>
+<p>Nothing is sent. Screening can miss private data. No approval, consent or receipt. Stop here if unsure.</p>
+<p>Before any voluntary manual copy, independently check the live republic-of-peers Issue 5, open status, title and full opening post against R-307, current terms, permissions and your public profile. Review every line yourself. Only copy the four lines if you choose. Public copies can persist.</p>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const fields = ['a','b','c','d'].map(el);
+function invalidate(){
+  el('out').textContent = '';
+  el('status').textContent = '';
+}
+function reset(){
+  invalidate();
+  for(const field of fields) field.value = '';
+}
+for(const field of fields) field.oninput = field.onchange = invalidate;
+el('reset').onclick = reset;
+window.onpagehide = window.onpageshow = reset;
+reset();
+el('preview').onclick = () => {
+  invalidate();
+  const lines = fields.map(field => field.value);
+  const reject = () => { el('status').textContent = 'Check all four lines. Use short plain fictional text or stay on paper.'; };
+  if(lines.some(t => !t.trim() || t.length > 160 || t !== t.trim())) return reject();
+  const text = lines.join(' ').normalize('NFKC');
+  const compact = text.replace(/\s/gu,'');
+  if(lines.some(t => !/[\p{L}\p{N}]/u.test(t)) ||
+     /[\p{C}\p{M}\p{Zl}\p{Zp}\u2800\u115f\u1160\u3164\uffa0@&#<>[\]\\]/u.test(lines.join('') + text) ||
+     /https?:|www\.|password|secret|apikey|bearer|token|privatekey|gh[pousr]_|sk-|[0-9]{7}/i.test(compact) || /[a-z0-9]{40}/i.test(text)) return reject();
+  el('out').textContent = lines.join('\n');
+  el('status').textContent = 'Local preview only. Inspect these lines for personal details.';
+};
+</script></html>
