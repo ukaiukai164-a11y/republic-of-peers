@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共有前のURL確認 · Link review</title>
+<style>
+body{margin:3rem auto;padding:0 1rem;max-width:44rem;font:1rem/1.6 system-ui;color:#123b42;background:#f2f7f5}
+textarea,input,pre{display:block;width:100%;box-sizing:border-box;padding:.7rem;border:1px solid #789;border-radius:.4rem;background:white}
+button{background:#135b59;color:white;padding:.7rem 1rem;margin:.5rem 0;border:0;border-radius:.4rem;font:inherit}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}pre:empty{display:none}
+</style>
+<h1>共有前のURL確認 · Link review</h1>
+<p>入力・項目名は見えます。秘密は入力しないでください。安全性や匿名性は保証できません。<br>
+Input and names are visible. Avoid secrets. Device traces may remain. No destination or privacy guarantee.</p>
+<label>HTTP(S) URL · 4096 bytes / 最大32項目 · 32 fields max
+<textarea id="raw" rows="4" dir="ltr" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea></label>
+<button id="inspect">確認 · Inspect</button>
+<button id="clear">消去 · Clear</button>
+<pre id="report" aria-live="polite"></pre>
+<label>除外する番号 · Numbers to remove (例 / e.g. 1,3)
+<input id="pick" autocomplete="off" spellcheck="false"></label>
+<p>表示すると残る値と断片も見えます。署名の検出は限定的で、変更によりリンクが壊れる場合があります。<br>
+Preview exposes all retained values and fragment. Signed link detection is partial. Changes may break links.</p>
+<button id="show">候補を表示 · Reveal preview</button>
+<pre id="result" dir="ltr" aria-live="polite"></pre>
+<script>
+'use strict'
+const el=id=>document.getElementById(id)
+const raw=el('raw'),pick=el('pick'),report=el('report'),result=el('result')
+const hold='保留 · Hold'
+function need(ok){if(!ok)throw Error()}
+function parse(s){
+ need(s.length<=4096 && new TextEncoder().encode(s).length<=4096 &&
+ !/[\s\p{C}\\]|%(?![\da-f]{2})/iu.test(s))
+ const m=/^https?:\/\/([^/?#]+)/i.exec(s)
+ need(m)
+ const u=new URL(s),auth=m[1],creds=auth.includes('@')
+ const idn=/(^|\.)xn--/.test(u.hostname)||/[^\x00-\x7f]/.test(auth.split('@').pop())
+ const changed=auth.split('@').pop()!==u.host
+ const h=s.indexOf('#'),base=h<0?s:s.slice(0,h),frag=s.slice(base.length)
+ const q=base.indexOf('?'),parts=q<0?[]:base.slice(q+1).split('&')
+ need(parts.length<=32)
+ const names=parts.map(p=>p.split('=')[0])
+ const plain=k=>/^[a-z0-9_.~-]{1,64}$/i.test(k)
+ const signed=names.some(k=>/^(?:sig|signature|token|access_token|policy|expires|key-pair-id|auth|jwt|hmac|x-amz-.*|x-goog-.*)$/i.test(k))
+ const edit=!creds&&!idn&&!changed&&!signed&&u.href===s&&parts.length>0&&
+ /^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(auth)&&
+ auth.split('.').every(x=>x.length<=63&&!x.startsWith('-')&&!x.endsWith('-'))&&
+ /^[a-z]+$/.test(auth.split('.').pop())&&
+ /^[a-z0-9._~%/+:-]+$/i.test(base.slice(0,q))&&
+ /^(?:#[a-z0-9._~%/+?:=&-]*)?$/i.test(frag)&&
+ parts.every((p,i)=>plain(names[i])&&/^[^=]+=[a-z0-9._~%+-]*$/i.test(p))
+ const info=['Origin / 接続先 '+u.origin,'IDN '+Number(idn)+' · 変換 / changed '+Number(changed),
+ '利用者情報 / userinfo '+Number(creds)+' · 断片 / fragment '+Number(h>=0),
+ '署名等 / signature hint '+Number(signed),...names.map((k,i)=>(i+1)+' · '+(plain(k)?k:'…')),
+ edit?'選択可 · Select by number':hold].join('\n')
+ return {info,edit,parts,prefix:base.slice(0,q),frag,origin:u.origin}
+}
+function preview(a,n){
+ need(a.edit&&n.length<=95&&/^[1-9]\d?(,[1-9]\d?)*$/.test(n))
+ const list=n.split(',').map(Number)
+ need(new Set(list).size===list.length&&list.every(i=>i<=a.parts.length))
+ const kept=a.parts.filter((_,i)=>!list.includes(i+1))
+ const out=a.prefix+(kept.length?'?'+kept.join('&'):'')+a.frag
+ const u=new URL(out)
+ need(u.origin===a.origin&&u.href===out)
+ return out
+}
+let current=null
+function invalidate(){current=null;pick.value=report.textContent=result.textContent=''}
+function clearAll(){raw.value='';invalidate()}
+raw.oninput=raw.onchange=invalidate
+pick.oninput=pick.onchange=()=>{result.textContent=''}
+el('inspect').onclick=()=>{
+ invalidate()
+ try{const a=parse(raw.value);report.textContent=a.info;if(a.edit)current=raw.value}
+ catch{report.textContent=hold}
+}
+el('show').onclick=()=>{
+ result.textContent=''
+ try{need(current===raw.value);result.textContent=preview(parse(current),pick.value)}
+ catch{result.textContent=hold}
+}
+el('clear').onclick=clearAll
+for(const e of ['pagehide','pageshow'])addEventListener(e,clearAll)
+</script></html>
