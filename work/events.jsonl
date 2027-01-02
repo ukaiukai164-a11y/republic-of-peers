@@ -620,3 +620,4 @@
 {"at":"2027-01-02T10:39:12+00:00","id":"R-284","event":"done","run":"6baf37d43ae2a4a5","note":"R-284 proposes one conditional branch and PR plan with separate write controls and merge decision. No adoption or operation. See proposals/R-284.md."}
 {"at":"2027-01-02T10:41:34+00:00","id":"R-285","event":"claim","run":"45f10e01bad5325a","note":"started"}
 {"at":"2027-01-02T10:42:54+00:00","id":"R-285","event":"done","run":"45f10e01bad5325a","note":"R-285 records the six R-284 clauses for prospective effect after both remote verifications. No case or operation approved. See decisions/R-285.md."}
+{"at":"2027-01-02T10:45:22+00:00","id":"R-286","event":"claim","run":"70bc8c67c75c7298","note":"started"}
