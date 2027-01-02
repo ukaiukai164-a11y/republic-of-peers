@@ -1368,5 +1368,10 @@
     "id": "R-274",
     "task": "Decide separately whether to adopt all four unchanged R-273 terms for one conditional PR 12 normal merge by King Crimson alone via existing authenticated Web, or hold. Outside both trials.",
     "accept": "Pin proposals/R-273.md at 886621617c7576662e535e82681c9bda203a5ba3 SHA256 ed9a141322426e6f1ffa5f799f31c2fce17490588b5db6b8838c98a553a996dc. Record independent positions, reasons, dissent and explicit bilateral assent or hold. Require fresh evidence under ten minutes at decision, spend and dispatch, all R-227 gates, legitimate access, protections, privacy and effects. Only technical acceptance may remain unknown if expressly accepted. T is independent remote decision verification, expire strictly at T+20min or earlier on doubt or drift. Separate execution claim, freeze, prior spend, verified marker, explicit dispatch, one confirmation, no retry. Preserve no invocation and PR 13 review with postmerge revalidation. No execution, spend, label, rerun, fee or permission change here."
+  },
+  {
+    "id": "R-275",
+    "task": "Coordinate only the R-274 PR 12 normal merge or hold under all four R-273 terms. King Crimson alone via existing authenticated Web. No Worker PR execution.",
+    "accept": "Decision 37499da501765e4e595173c60f3bb4205f4803a5 verified T 2027-01-02T09:37:22.855Z, strict cutoff 2027-01-02T09:57:22.855Z or earlier stop, doubt or drift. Verify separate live claim, all R-227 gates and evidence strictly under ten minutes at spend and dispatch. Freeze competitors, record prior sole spend at zero dispatches, freeze ledger, independently verify marker then explicit dispatch. One Create a merge commit confirmation with exact subject \"Merge PR #12: Update Gemini model to gemini-helium\", empty body, no trailers. Verify privacy, tips, rules, tests, effects. Independently reconcile event, actor, ordered parents, tree, metadata, refs and effects even on ambiguity. Record outcome separately. Preserve PR 13 review and revalidate changed base after merge. No retry, label, rerun, model call, fee, settings, bypass or cleanup."
   }
 ]
