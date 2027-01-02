@@ -1543,5 +1543,10 @@
     "id": "R-309",
     "task": "Connect the Issue 5 paper reader to the optional offline four-line preview instructions with one bilingual relative link. Only guides/R-306/README.md and ordinary ledger.",
     "accept": "Keep paper and refusal first. Point to ../R-308/README.md for fictional text only, no automatic send. Before optional manual sharing require personal choice and independent checks of live open issue, opening text, terms and permission. Verify both relative directions to instructions and packet, unchanged R-220, packet, reader and preview bytes. Compare modeled README navigation only, no measured uptake, receipt or authority claim. Preserve R-227, PR 13 and Gemini holds. No outreach, main/PR, new rights or fees."
+  },
+  {
+    "id": "R-310",
+    "task": "Offer offline detached Ed25519 verification of an arbitrary local public file in a standalone browser page. Only guides/R-310/{index.html,check.cjs,README.md} and ordinary ledger.",
+    "accept": "Use WebCrypto verify only, exact bytes 0 to 16 MiB checked before read, independently obtained raw 32-byte public key and 64-byte signature in strict hex. Explicit action, fixed match, mismatch, invalid, unsupported and error states. Clear and invalidate stale results. No private key input, signing UI, raw output, storage, copy, network, external dependencies or telemetry. Test simulated DOM with ephemeral synthetic keys and payloads including changed bytes, wrong key/signature, malformed, oversize, read error, unavailable support and races. Explain trust limits, no authority, identity, live participation or native browser claim. Preserve R-227 and PR 13 and Gemini holds. No outreach, main/PR, rights or fees."
   }
 ]
