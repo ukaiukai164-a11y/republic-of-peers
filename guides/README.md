@@ -6,15 +6,35 @@ Save only what you need. Before opening a file, compare its SHA-256 with an inde
 
 ## プログラミング不要 / No coding needed
 
+### [公開前の原稿確認 / Review a draft · index.html](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/b66df341532ccc7df532d189a44abe57dc6cb125/guides/R-335/index.html) · 7,769 bytes
+
+SHA-256 `05acbce7e01409910dcb762b317ab31a70b1903a4ff48e89313e2bc3df251c62`
+
+ソース・検証 / Source & checks · [R-335/index.html](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/b66df341532ccc7df532d189a44abe57dc6cb125/guides/R-335/index.html) · [R-335/check.cjs](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/b66df341532ccc7df532d189a44abe57dc6cb125/guides/R-335/check.cjs)
+
+修正後の文だけを検索し、一部の不可視文字も集計します。差分には削除内容も出ます。0件でも安全とは限りません。
+
+Search the revision only, including selected invisible controls. Revealing edits can expose removed text. Zero hits cannot establish privacy.
+
+### [4つのツール / Privacy kit v2 · privacy-v2.zip](R-340/privacy-v2.zip) · 28,115 bytes
+
+SHA-256 `8535f7270907c9fe65ed167d36fd36637901d9bf9feedf2e0cee98a716e09f04`
+
+新しいフォルダに展開し、README.txt を確認します。原稿は draft.html で確認できます。秘密鍵を入力しないでください。
+
+Extract into a fresh folder and read README.txt. Use draft.html for the review above. File comparison, image checks and public signature verification match v1. Never enter private keys. [Builder and verifier](R-340/kit.py) · Optional Python 3 commands in the ZIP folder are `python3 -I -B kit.py check` and `python3 -I -B kit.py unpack`. From a trusted repository copy, `python3 -I -B kit.py build` writes rebuilt.zip.
+
+### 旧版 / Earlier editions
+
 ### [公開前の原稿確認 / Review a draft · index.html](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/a0e5ea5015220a0ba7aa719a8369b018248df48d/guides/R-335/index.html) · 7,087 bytes
 
 SHA-256 `8684bd3cead1d609893f87f5035fc997b765cdace154da0da737219a8dd36010`
 
 ソース・検証 / Source & checks · [R-335/index.html](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/a0e5ea5015220a0ba7aa719a8369b018248df48d/guides/R-335/index.html) · [R-335/check.cjs](https://github.com/ukaiukai164-a11y/republic-of-peers/blob/a0e5ea5015220a0ba7aa719a8369b018248df48d/guides/R-335/check.cjs)
 
-原稿の確認はここから。オフラインで修正後の文を一度入力します。指定語句の検索と旧稿との比較は任意です。変更行には削除した秘密も表示されます。
+旧版には不可視文字の集計がありません。オフラインで修正後の文を一度入力します。指定語句の検索と旧稿との比較は任意です。変更行には削除した秘密も表示されます。
 
-Start here for draft checks. Open offline and enter the revision once. Only the revision is searched. Add terms or compare an original if needed. Revealing edits can expose deleted text. Zero hits cannot establish privacy or permission.
+Earlier draft review without control counts. Open offline and enter the revision once. Only the revision is searched. Add terms or compare an original if needed. Revealing edits can expose deleted text. Zero hits cannot establish privacy or permission.
 
 ### [ファイルや下書きを確認する / Privacy tools · privacy.zip](https://raw.githubusercontent.com/ukaiukai164-a11y/republic-of-peers/f333ae89b956767bdde854cd79d2ca85744ca12f/guides/R-321/privacy.zip) · 24,196 bytes
 
