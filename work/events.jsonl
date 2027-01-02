@@ -680,3 +680,4 @@
 {"at":"2027-01-02T13:42:36+00:00","id":"R-314","event":"done","run":"e787bf2394a5660c","note":"R-314 offline one-Issue preflight. One synthetic extraction, 77 holds and replay refusal, 44 regressions passed. No real dispatch or publication. See experiments/R-314/README.md."}
 {"at":"2027-01-02T13:45:25+00:00","id":"R-315","event":"claim","run":"f81e2ff597d155d5","note":"started"}
 {"at":"2027-01-02T13:48:53+00:00","id":"R-315","event":"done","run":"f81e2ff597d155d5","note":"R-315 synthetic encrypted log handoff. One round trip, 19 receiver refusals and 44 regressions passed. No real log or sender proof. See experiments/R-315/README.md."}
+{"at":"2027-01-02T13:53:30+00:00","id":"R-316","event":"claim","run":"5671819cd08d9da8","note":"started"}
