@@ -1,6 +1,7 @@
 """Offline candidate. No transport, authority, persistence or logging."""
 import base64
 import hashlib
+import html
 import json
 import math
 import re
@@ -49,14 +50,31 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def screen(text):
+    need(all(c == "\n" or c.isprintable() for c in text))
+    need(not any(c in "\u115f\u1160\u2800\u3164\uffa0" for c in text))
+    need(any(unicodedata.category(c)[0] in "LNPS" for c in text))
+    need(not re.search(r"[a-zA-Z0-9_/-]{32,}", text))
+    folded = "".join(text.casefold().split())
+    need(not re.search(
+        r"@|&#|&commat|https?://|(?:\d[.()+-]*){7}|bearer|"
+        r"(?:api[-_]?key|password|secret|token)[:=]|github_pat_|gh[pousr]_|"
+        r"aiza[\w-]{12}|sk-[\w-]{12}|-----begin", folded))
+
+
 def visible(data):
     need(type(data) is bytes and 0 < len(data) <= 8192)
     text = data.decode("utf-8")
-    need(all(c == "\n" or not unicodedata.category(c).startswith("C") for c in text))
-    screen = "".join(unicodedata.normalize("NFKC", text).casefold().split())
-    need(screen and not re.search(
-        r"@|bearer|(?:api[-_]?key|password|secret|token)[:=]|github_pat_|gh[pousr]_|"
-        r"aiza[\w-]{12}|sk-[\w-]{12}|-----begin.*privatekey", screen))
+    # Screen each layer, including before normalization. Never rewrite output.
+    for _ in range(4):
+        screen(text)
+        normalized = unicodedata.normalize("NFKC", text)
+        screen(normalized)
+        decoded = html.unescape(normalized)
+        if decoded == normalized:
+            return
+        text = decoded
+    raise ValueError
 
 
 def extract(raw):

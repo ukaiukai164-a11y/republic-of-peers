@@ -51,6 +51,19 @@ def tests():
     for x, y in [("＠", "person"), ("api_", "key=value"), ("gh", "p_example"),
                  ("a", "\u202e"), ("x", "\0"), ("", "界"*3000), (" ", "\n")]:
         bad.append(raw(fixture(dict(text=x), hidden, dict(text=y))))
+    for x, y in [("&#", "64;person"), ("&#x", "40;person"), ("&amp;", "#64;person"),
+                 ("&amp;amp;com", "mat;person"), ("＆＃", "６４；person"),
+                 ("&", "Tab;A"), ("&amp;", "ZeroWidthSpace;"), ("&", "nbsp;"),
+                 ("&amp;amp;", "amp;amp;lt;"), ("& #", "64"), ("&", "commat"),
+                 ("https&colon;", "//example.invalid"), ("123-", "4567"),
+                 ("to", "ken&equals;example"), ("a"*16, "b"*16),
+                 (" ", "\u2800"), ("\u115f", " "), ("\u1160", "\u3164"),
+                 ("\uffa0", "\n"), ("\ufe0f", "\u0301"), ("&amp;", "lrm;")]:
+        bad.append(raw(fixture(dict(text=x), hidden, dict(text=y))))
+    for x, y in [(" 拒否します。", "\n反対です。 "), ("No, ", "I disagree."),
+                 ("A &amp;", " B"), ("Version ", "2027"), ("Cafe", "\u0301")]:
+        value = (x+y).encode()
+        assert extract(raw(fixture(dict(text=x), hidden, dict(text=y)))) == (value, digest(value))
     for sample in bad:
         assert extract(sample) is None
     cases = 0
@@ -68,6 +81,15 @@ def tests():
         def check(obs=pin, p=proof, payload=data):
             return simulate(phase, pin, obs, p, 100, payload)
         assert check() == "FIXTURE_ONLY"
+        if phase == "publish":
+            for key in ("reviewed", "review_destination"):
+                assert check(p=dict(proof, **{key:"changed"})) == "HOLD"
+                cases += 1
+            unsafe = b"&amp;#64;example"
+            bound = dict(pin, hash=digest(unsafe))
+            evidence = dict(proof, reviewed=digest(unsafe), binding=bound)
+            assert simulate(phase, bound, bound, evidence, 100, unsafe) == "HOLD"
+            cases += 1
         for key in proof:
             assert check(p={k:v for k,v in proof.items() if k != key}) == "HOLD"
             cases += 1
@@ -92,4 +114,4 @@ if __name__ == "__main__":
     with redirect_stdout(sink), redirect_stderr(sink):
         rejected, holds = tests()
     assert not sink.getvalue()
-    print("4 legacy defects, 1 signature case,", rejected, "parser holds, 2 synthetic matches,", holds, "phase holds")
+    print("4 legacy defects, 1 signature case, 5 exact text cases,", rejected, "parser holds, 2 synthetic matches,", holds, "phase holds")
