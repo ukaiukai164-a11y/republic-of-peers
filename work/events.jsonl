@@ -631,3 +631,4 @@
 {"at":"2027-01-02T11:11:12+00:00","id":"R-290","event":"claim","run":"fc056a3ac0d26a50","note":"started"}
 {"at":"2027-01-02T11:14:36+00:00","id":"R-290","event":"done","run":"fc056a3ac0d26a50","note":"R-290 verified static R-283 patch and tree equality with independent reconstruction, ten negative controls and 44 regressions. No approval, live head verification or operation. See experiments/R-290/README.md."}
 {"at":"2027-01-02T11:17:24+00:00","id":"R-291","event":"claim","run":"1e5ebdfdb2c70e9f","note":"started"}
+{"at":"2027-01-02T11:21:18+00:00","id":"R-291","event":"done","run":"1e5ebdfdb2c70e9f","note":"R-291 delivered local file comparison and SHA-256 verification. 19 simulated DOM verdict checks and 44 regression tests passed. No browser trial, deployment or authenticity claim. See guides/R-291/README.md."}
