@@ -1743,5 +1743,10 @@
     "id": "R-349",
     "task": "Stage only proposals/R-349.patch and reviews/R-349.md as a standalone offline distribution alternative to R-324 and overlapping R-303 discovery, preserving earlier records.",
     "accept": "Five candidate paths only on disposable main 7d92: bilingual README retaining R-192 with Issue 5 and pinned R-298 links, guides/README.md and exact R-346 privacy-v3.zip, R-348 participant.zip and historical R-328 source-kit.zip. Verify local archive links, trusted bytes, MIT, provenance, blobs, trees, tests, binary apply and reverse on main and isolated prospective R-276 tree. No stacking, protected edits, live refs, PR, Issue, outreach, model, fees or rights. Keep R-227, Gemini and PR 13 review and preview holds. Local tests confer no approval. Rebuild against actual effective base and require separate decisions."
+  },
+  {
+    "id": "R-350",
+    "task": "Add guides/R-350/{verify.py,check.py,README.md} for portable offline verification of public queue and event extensions using a retained small checkpoint and independently trusted destination pins across variable cuts.",
+    "accept": "Python stdlib, no Git or repository runtime for verification. Read bounded regular files only, reject links, duplicate keys, bad schema, missing, reordered, altered, rollback and wrong pins. Verify exact previous queue bytes with closing suffix restored and exact event prefix, counts and both complete new SHA256 pins. Distinguish unchanged from extended. Emit only counts, status and portable next checkpoint, never raw notes. Test separate folders/processes over real 666 to 748 to 750 event cuts and damaged inputs, measure retained bytes. No authority, freshness, Git ancestry or semantic approval inference. No network, private inputs or live actions. Preserve R-227 and holds."
   }
 ]
