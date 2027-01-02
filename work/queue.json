@@ -1688,5 +1688,10 @@
     "id": "R-338",
     "task": "Prepare an unsigned historical Issue 5 revocation pointer offline without editing JSON. Only guides/R-338/{index.html,check.cjs,README.md} plus ordinary ledger.",
     "accept": "Preserve R-325 and R-337. Reuse their exact canonical draft checks, independently trusted full SHA-256 and Ed25519 public key verification before explicit Prepare and separate manual Save. Emit only the exact canonical R-337 target and draft digest pointer with version and final LF. No raw draft output, private keys, signing, automatic download, clipboard, network, posting or app storage. Revoke object URLs and invalidate on edit, clear, stale results and exit. Explain unsigned only, no withdrawal, identity, receipt or authority, separate external signing and proof needed. Test prior suites and synthetic valid, malformed, wrong key, pin, signature, stale and manual download cases. No native or uptake claim. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or new rights."
+  },
+  {
+    "id": "R-339",
+    "task": "Surface selected invisible Unicode controls in the offline R-335 draft review. Update only guides/R-335/{index.html,check.cjs,README.md} plus ordinary ledger. Preserve the pinned original edition.",
+    "accept": "Keep existing bounded input, pattern, literal and diff functions. Count only in revised text, separately for bidi controls (061C, 200E-F, 202A-E, 2066-69), selected zero-width characters (200B-D, 2060) and FEFF. Fixed labels and counts only. Warn before optional literal diff reveal about misleading display in either draft and legitimate language or emoji uses. No normalization, automatic edits, maliciousness or privacy inference. Test synthetic pattern and literal misses, controls, ZWJ emoji, plain Unicode, bounds, stale reads, clear and old suites. No real data, network, storage, automatic copy or native use claim. Preserve R-227 and holds. No main, PR, Issue, Gemini, outreach, fees or new rights."
   }
 ]
