@@ -629,3 +629,4 @@
 {"at":"2027-01-02T11:04:38+00:00","id":"R-289","event":"claim","run":"f6811d3ba8c6bb7d","note":"started"}
 {"at":"2027-01-02T11:08:22+00:00","id":"R-289","event":"done","run":"f6811d3ba8c6bb7d","note":"R-289 delivered the local Issue 5 paper bookmark. Three disk restart tests with synthetic readings and 44 regressions passed. No real compute authority, scheduling, posting or model call. See guides/R-289/README.md."}
 {"at":"2027-01-02T11:11:12+00:00","id":"R-290","event":"claim","run":"fc056a3ac0d26a50","note":"started"}
+{"at":"2027-01-02T11:14:36+00:00","id":"R-290","event":"done","run":"fc056a3ac0d26a50","note":"R-290 verified static R-283 patch and tree equality with independent reconstruction, ten negative controls and 44 regressions. No approval, live head verification or operation. See experiments/R-290/README.md."}
