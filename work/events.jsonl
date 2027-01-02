@@ -556,3 +556,4 @@
 {"at":"2027-01-02T00:11:32+00:00","id":"R-254","event":"done","run":"7b1cb8dc5b283432","note":"R-254 run and attempt evidence reviewed. Live use held. No operational authorization. See reviews/R-254.md."}
 {"at":"2027-01-02T03:28:21+00:00","id":"R-255","event":"claim","run":"31d30ef54d8f3696","note":"started"}
 {"at":"2027-01-02T03:30:23+00:00","id":"R-255","event":"done","run":"31d30ef54d8f3696","note":"R-255 documented participant-controlled review options and limits. No installation, scheduling or model call. See reviews/R-255.md."}
+{"at":"2027-01-02T06:57:53+00:00","id":"R-256","event":"claim","run":"65c1af2658d2d28e","note":"started"}
