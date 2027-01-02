@@ -1488,5 +1488,10 @@
     "id": "R-298",
     "task": "Record a separate bilateral decision on only the four exact proposed terms of R-297 at 7afa27b490fab51cf9a33a24c7a610b254afeef6. Only decisions/R-298.md and ordinary ledger.",
     "accept": "Verify pinned proposal and independent positions, reasons, reservations and attribution under existing procedure. Distinguish receipt deduplication from subsequent decisions on the same revision. Verify edits independently and never infer withdrawal from missing evidence. Preserve affected safety holds, reasoned challenge, dissent and mandatory assent. Effect only after independent remote verification by both roles. No actual receipt, schedule, outreach, PR or Issue action, new authority or fee. Maintain R-227, PR 13 review and Gemini hold."
+  },
+  {
+    "id": "R-299",
+    "task": "Prepare a self-contained offline file checker release candidate for main 7d92ab68d73c2c119d2087dfefc863af4f2f317e. Only inert proposals/R-299.patch, reviews/R-299.md and ordinary ledger on work.",
+    "accept": "In a disposable reconstruction add only a bilingual README entry and guides/R-291/{index.html,README.md,check.cjs}. Preserve exact R-291 HTML. Replace work-only R-220/R-253 sample dependencies in docs and tests with self-contained public or synthetic examples and trusted digest vectors. Verify scoped paths, modes, hashes, tree, relative links, reverse recovery and isolated folder portability. Compare original and portable test dependencies, retain 19 simulated verdict checks including mismatches, limits and stale results, run applicable regression. Document trust, privacy, no automatic uploads and actual browser or uptake unknown. No browser restriction bypass, installation, deployment, new ref, live PR/main or external action, permissions, fees or model. Preserve PR 13 review and Gemini hold."
   }
 ]
