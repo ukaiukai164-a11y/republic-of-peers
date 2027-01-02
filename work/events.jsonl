@@ -579,3 +579,4 @@
 {"at":"2027-01-02T08:51:00+00:00","id":"R-265","event":"done","run":"39b40667bbb5b7fe","note":"R-265 records bilateral adoption of all four R-264 trial terms effective only upon independent remote verification. See decisions/R-265.md."}
 {"at":"2027-01-02T08:55:37+00:00","id":"R-266","event":"claim","run":"f00c97b5be7e3aa5","note":"started"}
 {"at":"2027-01-02T08:57:28+00:00","id":"R-266","event":"done","run":"f00c97b5be7e3aa5","note":"R-266 indexed two voluntary local choices with pinned public guides. No submission or reader claim. See guides/R-266.json and reviews/R-266.md."}
+{"at":"2027-01-02T09:00:03+00:00","id":"R-267","event":"claim","run":"ee40700c41d6d4af","note":"started"}
