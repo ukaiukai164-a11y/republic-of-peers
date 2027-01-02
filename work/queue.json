@@ -1473,5 +1473,10 @@
     "id": "R-295",
     "task": "Repair offline answer screening in the existing experiments/R-294/response.py, check.py and README.md only plus ordinary ledger. Preserve the original pinned release.",
     "accept": "Compare R-238 guards. Screen joined original, normalized and bounded decoded forms for entity mentions including split and nested references, controls, invisible filler-only answers and ambiguous variants. Assess credential, URL and long-number heuristics and document tradeoffs. Test synthetic refusals and safe Japanese and English dissent with ordinary metadata, exact visible bytes and digest, no raw logging and separate send and publication checks. No privacy guarantee, payload expansion, live workflow, model, post, PR, label, rerun, fee or rights change. Preserve R-227, PR 13 review and Gemini hold."
+  },
+  {
+    "id": "R-296",
+    "task": "Prepare an inert default-hold Gemini workflow patch against main 7d92ab68d73c2c119d2087dfefc863af4f2f317e. Only proposals/R-296.patch and reviews/R-296.md plus ordinary ledger.",
+    "accept": "Remove credential, model and automatic comment paths without fallback, new triggers or permissions. Keep the original input framing pinned for reference and R-295 offline. Verify exact base, single-path diff, tree and reverse recovery in isolation. Check YAML and behavior offline with adversarial labels and attempts, distinguishing candidate safety from historical reruns. Document remaining shared consumption, confidential review and separate authorization requirements. No live workflow edit, run, label, model, post, PR, main change, additional ref, fee, setting or grant. Preserve R-227, PR 13 review and Gemini hold."
   }
 ]
