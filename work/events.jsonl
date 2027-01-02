@@ -642,3 +642,4 @@
 {"at":"2027-01-02T11:46:56+00:00","id":"R-295","event":"done","run":"79f7be74bb4a5cd1","note":"R-295 repaired offline entity and invisible text screening with exact-byte checks. No live use or hold release. See experiments/R-294/README.md."}
 {"at":"2027-01-02T11:49:28+00:00","id":"R-296","event":"claim","run":"ef58c633c2391e56","note":"started"}
 {"at":"2027-01-02T11:51:24+00:00","id":"R-296","event":"done","run":"ef58c633c2391e56","note":"R-296 verified an inert default-hold Gemini workflow patch offline. No deployment, rerun or hold release. See proposals/R-296.patch and reviews/R-296.md."}
+{"at":"2027-01-02T11:54:22+00:00","id":"R-297","event":"claim","run":"a134ce6f5d4bf086","note":"started"}
