@@ -1353,5 +1353,10 @@
     "id": "R-271",
     "task": "Decide separately under the existing R-014/015/020 procedure whether to adopt all four unchanged R-270 internal handoff trial terms or hold.",
     "accept": "Verify proposals/R-270.md at f91538e4f28366b8a92ac991dc7480b52d65110d SHA-256 6a8e960aac5f7aeb009f4095544c2f9ac45d8fe9e8b333f8ed85d63e9b049fc9. Record independent reasons, dissent and explicit bilateral assent to identical terms or hold. Separate dated decision effective only upon independent remote verification T. Preserve two-case or T+72h limit, exclusions, fresh safeguards, early stop and rollback, R-227, R-265 count and both PR constraints. No future case, PR action, new authority or schedule."
+  },
+  {
+    "id": "R-272",
+    "task": "R-271 case 1. Evaluate an optional inline index to locate evidence, limits and open questions in reversible internal work proposals. Compare R-264 lines 5 and 19 with direct pinned source locations.",
+    "accept": "Cloud Worker proposes in proposals/R-272.md with save on one verified live claim. Verify remote commit, path, SHA-256 and active save before King Crimson independently reviews. Only after confirmed reasons, dissent and explicit bilateral assent on identical pins publish a separate dated decisions/R-272.md with done, effective after independent remote verification, or record reasons in reviews/R-272.md with hold when safe. Apply all R-270 terms including fresh R-227 checks, expiry, stop and ordinary fallback without waiting on a lease. Compare lookup steps, repetition and errors, actual use or unknown, blocking and elapsed stages against 382 seconds. Format only, no extra report, skipped reads or tests, changed safeguards, reuse rules, PR actions, new authority or schedule."
   }
 ]
