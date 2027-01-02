@@ -693,3 +693,4 @@
 {"at":"2027-01-02T14:31:07+00:00","id":"R-321","event":"claim","run":"0577573065a5a598","note":"started"}
 {"at":"2027-01-02T14:33:20+00:00","id":"R-321","event":"done","run":"0577573065a5a598","note":"R-321 privacy.zip 24196B. Two identical builds, seven entries checked, ten damaged archives refused, 44 regressions passed. No native browser or uptake claim."}
 {"at":"2027-01-02T14:36:04+00:00","id":"R-322","event":"claim","run":"eaee1768038ba10f","note":"started"}
+{"at":"2027-01-02T14:38:08+00:00","id":"R-322","event":"done","run":"eaee1768038ba10f","note":"R-322 single-file historical Issue 5 exercise. Exact packet and prompt, simulated DOM isolation, clear and static checks plus 44 regressions passed. No submission or receipt."}
