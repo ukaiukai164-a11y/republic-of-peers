@@ -1478,5 +1478,10 @@
     "id": "R-296",
     "task": "Prepare an inert default-hold Gemini workflow patch against main 7d92ab68d73c2c119d2087dfefc863af4f2f317e. Only proposals/R-296.patch and reviews/R-296.md plus ordinary ledger.",
     "accept": "Remove credential, model and automatic comment paths without fallback, new triggers or permissions. Keep the original input framing pinned for reference and R-295 offline. Verify exact base, single-path diff, tree and reverse recovery in isolation. Check YAML and behavior offline with adversarial labels and attempts, distinguishing candidate safety from historical reruns. Document remaining shared consumption, confidential review and separate authorization requirements. No live workflow edit, run, label, model, post, PR, main change, additional ref, fee, setting or grant. Preserve R-227, PR 13 review and Gemini hold."
+  },
+  {
+    "id": "R-297",
+    "task": "Propose continuous public challenge and a practical first-input disposition process for Issue 5. Only proposals/R-297.md and experiments/R-297/check.py plus ordinary ledger. Nonbinding pending separate decision.",
+    "accept": "Check R-014 and R-285. No blanket ordinary delay after verified gates and assent. Preserve risk-based independent prior review, protected rights and PR 13 access period and preview hold. Address objections before and after, affected holds, authorized correction or rollback and disjoint work. Pin live Issue 5 ID 7427413105 and dated status. Propose one read per existing due cycle, minimal versioned public-safe receipt, disposition, reason, next step, link, correction, challenge and withdrawal. Test offline with clearly synthetic events only. Distinguish observable comments from uptake, consent or votes. No personal or private text, false receipt, adoption, outreach, posting, new schedule, grant, fee, PR or Issue change. Maintain R-227 and Gemini hold."
   }
 ]
